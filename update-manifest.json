@@ -1,6 +1,6 @@
 {
-  "version": "0.9.52",
-  "sha": "1616346d566e88d45518a82c1ee377d12d8998b4",
+  "version": "0.9.53",
+  "sha": "0025498e478252950133c2e1fc66bf2ce87c7c67",
   "files": [
     {
       "path": "assets/bg-blackout.jpg",
@@ -19,8 +19,8 @@
     },
     {
       "path": "assets/blackout/README.txt",
-      "size": 6501,
-      "sha256": "77c705832be735f4daa8e003024a638f211fb86a8e7092a30769e16affa08cdb"
+      "size": 6537,
+      "sha256": "86be8f8b93a29e73d117883c28e38d2b2aa03267cd6573be7b9cce0323b6ba24"
     },
     {
       "path": "assets/blackout/configs/Zomboid/Lua/keysB42.ini",
@@ -64,8 +64,8 @@
     },
     {
       "path": "assets/blackout/install-map.json",
-      "size": 2752,
-      "sha256": "141ae928285c3312eca5b57b7a329cf748a051d1e416709833cb4867d87e2a2d"
+      "size": 2766,
+      "sha256": "6ebed9e1c6c1c0f65c15c93eb507c32ecf846e05323369826fdc95c36283dc60"
     },
     {
       "path": "assets/blackout/lang/language.en.txt",
@@ -76,36 +76,6 @@
       "path": "assets/blackout/lang/language.hu.txt",
       "size": 12,
       "sha256": "5acf1a3ef3f479ea16466c2a5eda7480e445f8abedd18fec35c9aadff9245060"
-    },
-    {
-      "path": "assets/blackout/local_mods/PZOPatchPhobosZReVaccinStub/42/media/scripts/characters/PCP_ZReVaccinStubs.txt",
-      "size": 2444,
-      "sha256": "4a88dfcb4caabcb6255e67fecadf9eba915d18fff27f2ad594df371e67581c3a"
-    },
-    {
-      "path": "assets/blackout/local_mods/PZOPatchPhobosZReVaccinStub/42/mod.info",
-      "size": 578,
-      "sha256": "f5f99de90aa5ea6f2467b91244999392f6e59ee9bd933516d8e4273d10267763"
-    },
-    {
-      "path": "assets/blackout/local_mods/PZOPatchPhobosZReVaccinStub/README.md",
-      "size": 1906,
-      "sha256": "c661a41f0f09d0aabcc6617ce2c2b49fcc4684c84200e103f25f839f43f21e0b"
-    },
-    {
-      "path": "assets/blackout/local_mods/PZOPatchPhobosZReVaccinStub/mod.info",
-      "size": 576,
-      "sha256": "9e5102275191c6540fa0653176ff1e07185f29946007f00e1f4734dac720fc35"
-    },
-    {
-      "path": "assets/blackout/local_mods/PZOPatchPhobosZReVaccinStub/patch.json",
-      "size": 1174,
-      "sha256": "ef57edd6d90bc191573635685e53a6f1a7bdf68b9b93d153c812a9a13416320b"
-    },
-    {
-      "path": "assets/blackout/local_mods/PZOPatchPhobosZReVaccinStub/raw/common/media/scripts/characters/PCP_ZReVaccinStubs.txt",
-      "size": 1962,
-      "sha256": "b1b91e9332d6f8ed876a7536fa85c2087d6005faa21b9f6d596bff0e8af69a95"
     },
     {
       "path": "assets/blackout/mods.txt",
@@ -175,7 +145,7 @@
     {
       "path": "package.json",
       "size": 865,
-      "sha256": "cf524ea4283b5d9f5ad35a25d058eb8c786646428c285b805d1e199b08dc6d1e"
+      "sha256": "3b15448fffaf8b33e3a5621c2ffb7f2625af457395ce76f9a5088bdb3b7679f8"
     },
     {
       "path": "preload.js",
@@ -199,8 +169,8 @@
     },
     {
       "path": "src/blackout.js",
-      "size": 26280,
-      "sha256": "345f83c68bb937e03db3310e7dcd0737cbfaa7f08a2832baf146295c621b2c4d"
+      "size": 26345,
+      "sha256": "115d68289e34754a0bca67c01ddf9e527e0241ea811b33121f550392e4015fd2"
     },
     {
       "path": "src/collection.js",
