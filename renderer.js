@@ -2,9 +2,9 @@ const bridge = window.api || null;
 const browserMode = !bridge;
 
 // Melyik játékmódban vagyunk:
-//   'eotl'     = End of The Living szerver (alap)
-//   'blackout' = Blackout Protocol – New Era egyjátékos modpack
-let gameMode = 'eotl';
+//   'blackout' = Blackout Protocol – New Era egyjátékos modpack (ez a főoldal)
+//   'eotl'     = End of The Living szerver (a MULTIPLAYER gombbal)
+let gameMode = 'blackout';
 
 const $ = (sel) => document.querySelector(sel);
 
@@ -200,6 +200,20 @@ function render(st) {
             detail: bo && bo.configInstalled
               ? `pz_modlist_settings.cfg a játékban – ${bo.configEnabled} mod engedélyezve, sandbox preset és billentyűk bemásolva`
               : blackoutConfigDetail(bo),
+          },
+          {
+            // A játék Mods fülén a preset neve látszik: ha a pakk presetje
+            // nincs a fájlban, a játékos csak a saját presetjeit látja.
+            ok: bo && bo.presetFound ? true : null,
+            warn: !!(bo && bo.configInstalled && !bo.presetFound),
+            label: 'Blackout preset',
+            detail: bo && bo.presetFound
+              ? `„${bo.configProfile || 'Blackout Protocol'}” – ${bo.presetMods} mod a pz_modlist_settings.cfg-ben, a játék Mods fülén kiválasztható`
+              : bo && Array.isArray(bo.presetNames) && bo.presetNames.length
+                ? `Nincs „Blackout Protocol” a pz_modlist_settings.cfg-ben (most: ${bo.presetNames
+                    .slice(0, 4)
+                    .join(', ')}) – zárd be a játékot, és indítsd újra a launchert`
+                : 'Nincs „Blackout Protocol” a pz_modlist_settings.cfg-ben – a launcher a játék indításakor írja be',
           },
         ]
       : [
@@ -2042,6 +2056,9 @@ function sampleStatus() {
       configInstalled: true,
       configProfile: 'Blackout Protocol',
       configEnabled: 719,
+      presetFound: true,
+      presetMods: 719,
+      presetNames: [],
       configMissing: [],
       configFiles: 10,
       configAt: Date.now(),
@@ -2203,6 +2220,9 @@ async function applyGamePath(dir) {
 
 async function init() {
   wireEvents();
+  // A főoldal mindig a Blackout Protocol egyjátékos modpack – a többjátékos
+  // szerverre a MULTIPLAYER gombbal lehet átváltani.
+  applyMode();
   if (browserMode) {
     renderBrowserPreview();
     return;
@@ -2219,19 +2239,6 @@ async function init() {
     bridge
       .setUiLang(window.eotlI18n ? window.eotlI18n.lang : 'hu')
       .catch(() => {});
-  }
-  // Az induló mód attól függ, melyiket használja többet a játékos: az
-  // egyjátékost sűrűn játszóknál Blackout, a többjátékosoknál a szerver mód jön be.
-  try {
-    if (bridge.getDefaultMode) {
-      const res = await bridge.getDefaultMode();
-      if (res && res.mode && res.mode !== gameMode) {
-        gameMode = res.mode;
-        applyMode();
-      }
-    }
-  } catch {
-    /* marad a gyári alap */
   }
   await refresh();
 

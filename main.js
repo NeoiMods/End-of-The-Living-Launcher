@@ -1347,15 +1347,11 @@ ipcMain.handle('discord:widget', async (e, mode) => {
   }
 });
 
-// Melyik mód legyen az induló? Amelyiket a játékos többször indította.
-// Egyenlőségnél a legutóbbi, ha az sincs: a többjátékos (szerver) mód.
+// A launcher főoldala mindig a Blackout Protocol egyjátékos modpack. A
+// többjátékos szerverre a felületen a MULTIPLAYER gombbal lehet átváltani,
+// ezért az induló mód nem függ a korábbi használattól.
 function defaultMode() {
-  const use = (cfg && cfg.modeUse) || {};
-  const eotl = Number(use.eotl) || 0;
-  const blackout = Number(use.blackout) || 0;
-  if (blackout > eotl) return 'blackout';
-  if (eotl > blackout) return 'eotl';
-  return cfg && cfg.lastMode === 'blackout' ? 'blackout' : 'eotl';
+  return 'blackout';
 }
 
 // Egy indítás rögzítése: ebből tudjuk, melyik módot használja többet.

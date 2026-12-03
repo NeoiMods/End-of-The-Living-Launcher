@@ -61,12 +61,11 @@ const CONFIG_SENTINELS = [
   'Lua/keysB42.ini',
   'Lua/saved_builds.txt',
   'Sandbox Presets/Neoi-Suggested.cfg',
-  'mods/PZOPatchPhobosZReVaccinStub/mod.info',
 ];
 
-// A térkép által előállított fájlok (ezek a pakk fájában nem biztos, hogy ilyen
-// úton megvannak, ezért ezeket mindig számon kérjük).
-const PACK_SENTINELS_ALWAYS = new Set(['mods/PZOPatchPhobosZReVaccinStub/mod.info']);
+// Helyi mod nincs a csomagban: a PZO patch modok (PZOPatchPhobosZReVaccinStub,
+// PZOPatchKeyRingKnox) a Steam workshopról jönnek, ezért a Zomboid/mods alatt
+// nem kérhetőek számon – a játék a workshop mappából tölti be őket.
 
 // --------------------------------------------------------------- alap adatok
 
@@ -107,12 +106,33 @@ function profileOf(zomboidDir) {
   return { file, found: !!line, mods, mtime };
 }
 
+// A játék preset-listája (a pz_modlist_settings.cfg sornevei). Csak a naplóhoz
+// kell: ha a pakk profilja hiányzik, ebből derül ki, mi látszik helyette a
+// játék Mods fülén (a launcher a játékos presetjeihez nem nyúl).
+function presetNames(zomboidDir) {
+  let text = '';
+  try {
+    text = fs.readFileSync(path.join(zomboidDir, 'Lua', PROFILE_FILE), 'utf8');
+  } catch {
+    return [];
+  }
+  const names = [];
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.replace(/\r$/, '');
+    if (!line || line.startsWith('!fav!')) continue;
+    const i = line.indexOf(':');
+    const name = i > 0 ? line.slice(0, i).trim() : '';
+    if (name && !names.includes(name)) names.push(name);
+  }
+  return names;
+}
+
 // A config csomag állapota a játék mappájában (az ellenőrző listához). A profil
 // megléte önmagában nem elég: a mod lista, a presetek és a billentyűk is kellenek.
 function configStatus() {
   const zomboidDir = paths.zomboidDir();
   const st = profileOf(zomboidDir);
-  const wanted = CONFIG_SENTINELS.filter((rel) => fs.existsSync(path.join(PACK_TREE, rel)) || PACK_SENTINELS_ALWAYS.has(rel));
+  const wanted = CONFIG_SENTINELS.filter((rel) => fs.existsSync(path.join(PACK_TREE, rel)));
   const missing = wanted.filter((rel) => !fs.existsSync(path.join(zomboidDir, rel)));
   return {
     bundled: fs.existsSync(INSTALL_MAP),
@@ -177,6 +197,11 @@ function summary(cfg) {
     configFiles: st.files,
     configAt: st.configAt,
     configFile: st.file,
+    // A „Blackout Protocol” preset a játék saját preset-listájában
+    // (pz_modlist_settings.cfg): a játék Mods fülén ezt a nevet látja a játékos.
+    presetFound: st.found,
+    presetMods: st.enabled,
+    presetNames: st.found ? [] : presetNames(paths.zomboidDir()),
   };
 }
 
@@ -394,8 +419,11 @@ function resolveTarget(target, { zomboidDir, gameDir }) {
 // !fav! sor) marad, csak ezt az egy sort írjuk be/frissítjük.
 function mergePresetLine(dest, srcBuf) {
   const srcText = srcBuf.toString('utf8');
-  const our = (srcText.split(/\r?\n/).find((l) => l.startsWith(PROFILE_NAME + ':')) || '').trim();
-  if (!our) return srcBuf;
+  const raw = (srcText.split(/\r?\n/).find((l) => l.startsWith(PROFILE_NAME + ':')) || '').trim();
+  if (!raw) return srcBuf;
+  // A játék minden id után `;`-t ír – ugyanígy adjuk át, hogy a sorunk pontosan
+  // olyan legyen, mint amit a Mod Manager ment.
+  const our = raw.endsWith(';') ? raw : raw + ';';
 
   let text = '';
   try {
@@ -702,6 +730,9 @@ function applyConfig({
     onLog(`✓ ${profile.mods.length} mod engedélyezve a(z) „${PROFILE_NAME}” profil szerint`);
   } else {
     onLog(`✗ A ${PROFILE_FILE} nem tartalmazza a(z) „${PROFILE_NAME}” profilt.`);
+    const other = presetNames(zomboidDir);
+    if (other.length) onLog(`• A játékban most ezek a presetek vannak: ${other.join(', ')}`);
+    onLog('• Zárd be a játékot, és indítsd újra a launchert – a játék bezáráskor felülírja ezt a fájlt.');
   }
 
   const after = configStatus();
@@ -739,6 +770,7 @@ module.exports = {
   applyConfig,
   configStatus,
   profileOf,
+  presetNames,
   repairDisabledMods,
   installMap,
   mergePresetLine,
