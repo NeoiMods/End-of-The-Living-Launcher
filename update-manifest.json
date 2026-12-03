@@ -1,6 +1,6 @@
 {
-  "version": "0.9.55",
-  "sha": "bdf41eddf81816bfb5aaff908a1bfce257ca7275",
+  "version": "0.9.56",
+  "sha": "2fdcf440c91b3f3d7ce656ec4b70bf62a8d11a0e",
   "files": [
     {
       "path": "assets/bg-blackout.jpg",
@@ -129,8 +129,8 @@
     },
     {
       "path": "main.js",
-      "size": 51246,
-      "sha256": "31659b61f73cb89f79f9bcb8b1ac2fc798f4d7ed63f8c2a5028eaca2ca8c15e8"
+      "size": 51481,
+      "sha256": "457a262065729938c470e8c7c27e959e7a6695802d3392d9b550030e8a4216c4"
     },
     {
       "path": "news-blackout.json",
@@ -145,7 +145,7 @@
     {
       "path": "package.json",
       "size": 865,
-      "sha256": "932541a9fa8c9547c29b7abc670d9108a96fe0d9d67af52b60c534862caf1467"
+      "sha256": "527e541b23ecba158a38c23cc6603e5b913d2df1118f7ab1e5f9995e3d6d762b"
     },
     {
       "path": "preload.js",
@@ -169,8 +169,8 @@
     },
     {
       "path": "src/blackout.js",
-      "size": 27759,
-      "sha256": "d055b1e4d1285c576e133b347ce5975bf94c1909f669eea0c0df20a16a6edd88"
+      "size": 28590,
+      "sha256": "7506816e444c63147d1d0135024e150404e393319f7e576b3f0e132d9658a148"
     },
     {
       "path": "src/collection.js",
@@ -259,8 +259,8 @@
     },
     {
       "path": "src/setup.js",
-      "size": 19780,
-      "sha256": "ac65349c18660fd4413475a135602e259cc1330953fd6bd6c9c8a0aa95754874"
+      "size": 20093,
+      "sha256": "a0f26acd5618c3457310a00737b92221f1d40537a03d25eecbde436d22525408"
     },
     {
       "path": "src/shortcut.js",
