@@ -1,21 +1,21 @@
 {
   "format": 1,
   "pack": "Blackout Protocol",
-  "generated": "2026-11-18",
+  "generated": "2026-12-03",
   "items": [
     {
       "source": "mods.txt",
       "target": "%USERPROFILE%\\Zomboid\\mods\\default.txt",
       "merge": "replace",
       "backup": true,
-      "note": "global active list, 671 mods in load order"
+      "note": "global active list, 787 mods in load order"
     },
     {
       "source": "configs/Zomboid/Lua/pz_modlist_settings.cfg",
       "target": "%USERPROFILE%\\Zomboid\\Lua\\pz_modlist_settings.cfg",
       "merge": "preset-line",
       "backup": true,
-      "note": "Mod Manager preset 'Blackout Protocol' = same 671 order as default.txt"
+      "note": "Mod Manager preset 'Blackout Protocol' = same 787 order as default.txt"
     },
     {
       "source": "configs/Zomboid/Sandbox Presets/Neoi-Suggested.cfg",
@@ -61,7 +61,7 @@
       "source": "workshop_ids.txt",
       "target": "steam://url/CommunityFilePage/<id> loop",
       "merge": "n/a",
-      "note": "574 workshop items to subscribe"
+      "note": "574 workshop items to subscribe (incl. the 17 Neoi items)"
     },
     {
       "source": "local_mods/*",

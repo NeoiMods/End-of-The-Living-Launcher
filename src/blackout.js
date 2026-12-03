@@ -3,14 +3,14 @@
 // Ugyanaz a mechanika, mint a szerver kollekciónál (feliratkozás a Steam
 // Workshop kollekcióra, várakozás a letöltésre), plusz a modpack szerzőjének
 // config csomagja: a launcherhez mellékelt `assets/blackout` mappa a
-// BLACKOUT PROTOCOL v2 csomag, benne az `install-map.json` fájllal. A
+// BLACKOUT PROTOCOL v3 csomag, benne az `install-map.json` fájllal. A
 // telepítés ezt a térképet követi (forrás → cél, felülírási mód):
 //
 //   * presets (mod preset, trait presetek, sandbox preset) EGYESÍTVE kerülnek
 //     be: a játékos saját presetjei soha nem tűnnek el, a miénk melléjük
 //     kerül (a "Blackout Protocol" mod preset sora, a NeoiUltimate trait
 //     preset, a Neoi-Suggested sandbox preset),
-//   * a mod lista (mods/default.txt) a pakk 671 modos sorrendjére áll – így a
+//   * a mod lista (mods/default.txt) a pakk 787 modos sorrendjére áll – így a
 //     játékba belépve azonnal a pakk modjai aktívak,
 //   * a billentyűk (keysB42.ini), a ZombieBuddy jóváhagyások
 //     (.zombie_buddy/mod_approvals.json) és a játék indítója
