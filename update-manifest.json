@@ -1,6 +1,6 @@
 {
-  "version": "0.9.51",
-  "sha": "4572f93f3f0aa3218537881d9f1d14cd254699b0",
+  "version": "0.9.52",
+  "sha": "1616346d566e88d45518a82c1ee377d12d8998b4",
   "files": [
     {
       "path": "assets/bg-blackout.jpg",
@@ -175,7 +175,7 @@
     {
       "path": "package.json",
       "size": 865,
-      "sha256": "822358a507d84a526353ba79fef7e735cade46dbf8fee2fcf86f3c5c69aa00c1"
+      "sha256": "cf524ea4283b5d9f5ad35a25d058eb8c786646428c285b805d1e199b08dc6d1e"
     },
     {
       "path": "preload.js",
