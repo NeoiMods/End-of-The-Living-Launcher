@@ -3,6 +3,11 @@
   "source": "git",
   "files": [
     {
+      "name": "BLACKOUT PROTOCOLv3.zip",
+      "size": 312923,
+      "sha": "7d65930c30c76979e95eaac580f04f8065784380"
+    },
+    {
       "name": "ETO.zip.part001",
       "size": 94371840,
       "sha": "9f8ff86471eacd3b3310e03c1b355ce33899500f"
@@ -26,11 +31,6 @@
       "name": "Viewpoint-nightly-0.1.7-rc4.zip",
       "size": 36391025,
       "sha": "287e125295f6147e06a10ee9354ca3270ca16b4a"
-    },
-    {
-      "name": "BLACKOUT PROTOCOLv3.zip",
-      "size": 312923,
-      "sha": "7d65930c30c76979e95eaac580f04f8065784380"
     }
   ]
 }
