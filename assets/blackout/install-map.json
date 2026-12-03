@@ -8,14 +8,14 @@
       "target": "%USERPROFILE%\\Zomboid\\mods\\default.txt",
       "merge": "replace",
       "backup": true,
-      "note": "global active list, 787 mods in load order"
+      "note": "global active list, 709 mods in load order"
     },
     {
       "source": "configs/Zomboid/Lua/pz_modlist_settings.cfg",
       "target": "%USERPROFILE%\\Zomboid\\Lua\\pz_modlist_settings.cfg",
       "merge": "preset-line",
       "backup": true,
-      "note": "Mod Manager preset 'Blackout Protocol' = same 787 order as default.txt"
+      "note": "Mod Manager preset 'Blackout Protocol' = same 709 order as default.txt"
     },
     {
       "source": "configs/Zomboid/Sandbox Presets/Neoi-Suggested.cfg",
@@ -61,7 +61,7 @@
       "source": "workshop_ids.txt",
       "target": "steam://url/CommunityFilePage/<id> loop",
       "merge": "n/a",
-      "note": "574 workshop items to subscribe (incl. the 17 Neoi items)"
+      "note": "544 workshop items to subscribe"
     }
   ],
   "excluded_on_purpose": [
@@ -72,10 +72,6 @@
     {
       "file": "%USERPROFILE%\\Zomboid\\Lua\\modOptions.ini",
       "why": "101 KB of per-mod (MCM) settings - not requested; mods fall back to their defaults without it"
-    },
-    {
-      "file": "local_mods/PZOPatchPhobosZReVaccinStub",
-      "why": "workshopon is megvan (3850065537) - a helyi masolat duplikalt mod ID-t okozna"
     }
   ]
 }

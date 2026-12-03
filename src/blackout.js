@@ -10,7 +10,7 @@
 //     be: a játékos saját presetjei soha nem tűnnek el, a miénk melléjük
 //     kerül (a "Blackout Protocol" mod preset sora, a NeoiUltimate trait
 //     preset, a Neoi-Suggested sandbox preset),
-//   * a mod lista (mods/default.txt) a pakk 787 modos sorrendjére áll – így a
+//   * a mod lista (mods/default.txt) a pakk 709 modos sorrendjére áll – így a
 //     játékba belépve azonnal a pakk modjai aktívak,
 //   * a billentyűk (keysB42.ini), a ZombieBuddy jóváhagyások
 //     (.zombie_buddy/mod_approvals.json) és a játék indítója
