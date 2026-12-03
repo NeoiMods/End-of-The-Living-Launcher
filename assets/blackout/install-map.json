@@ -62,12 +62,6 @@
       "target": "steam://url/CommunityFilePage/<id> loop",
       "merge": "n/a",
       "note": "574 workshop items to subscribe (incl. the 17 Neoi items)"
-    },
-    {
-      "source": "local_mods/*",
-      "target": "%USERPROFILE%\\Zomboid\\mods\\<name>",
-      "merge": "replace",
-      "backup": false
     }
   ],
   "excluded_on_purpose": [
@@ -78,6 +72,10 @@
     {
       "file": "%USERPROFILE%\\Zomboid\\Lua\\modOptions.ini",
       "why": "101 KB of per-mod (MCM) settings - not requested; mods fall back to their defaults without it"
+    },
+    {
+      "file": "local_mods/PZOPatchPhobosZReVaccinStub",
+      "why": "workshopon is megvan (3850065537) - a helyi masolat duplikalt mod ID-t okozna"
     }
   ]
 }

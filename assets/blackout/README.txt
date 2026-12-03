@@ -8,7 +8,6 @@ mods.txt                                  <- a betöltési sorrend (787 mod), ez
 mods - for Zomboid-mods-default.txt       <- ugyanaz, beszédes névvel (globális lista)
 workshop_ids.txt                          <- 574 workshop elem, amire fel kell iratkozni (benne a 17 Neoi elem is)
 modlist.json                              <- gépi manifest: sorrend, név, workshop id, célok
-local_mods/PZOPatchPhobosZReVaccinStub/   <- a csomagban szállított patch mod (a többi Neoi helyi mod a Zomboid\mods mappában van)
 
 configs/                                  <- a launcher által telepítendő beállítások
   install-map.json                        <- gépileg olvasható forrás -> cél lista (ez alapján másoljon a launcher)
@@ -70,12 +69,14 @@ FONTOS: MI NINCS BENNE ÉS MIÉRT
 - modOptions.ini (MCM beállítások) -> nincs benne; enélkül a modok alapértelmezett
   értékeken indulnak. Ha kell, külön csomagoljuk.
 - A mentés maga (Saves\...) nincs benne, csak a modlista.
+- Helyi mod nincs a csomagban: a PZOPatchPhobosZReVaccinStub is a Workshopról jön
+  (3850065537), mert a helyi másolat duplikált mod ID-t okozna.
 - ZombieBuddy.jar, PZOptimEngine.jar, zbNative.dll, pzo_native64.dll -> nincsenek benne.
 
 ISMERT KORLATOK / FIGYELMEZTETÉSEK
 ----------------------------------
 1) A mods.txt csak SORREND + bekapcsolt lista, modot nem telepít. A workshop elemekre fel kell
-   iratkozni (workshop_ids.txt), a local_mods-ot a Zomboid\mods alá kell másolni.
+   iratkozni (workshop_ids.txt). Helyi mod nincs a csomagban.
 2) ProjectZomboid64.bat / .json CSAK akkor indul el, ha a játék mappájában ott van:
    ZombieBuddy.jar, PZOptimEngine.jar, zbNative.dll, pzo_native64.dll.
    Ezek nincsenek a csomagban! Ha a launcher nem telepíti őket, a .bat/.json használhatatlan.
@@ -94,8 +95,8 @@ ISMERT KORLATOK / FIGYELMEZTETÉSEK
    SpnCharCustom                <- TombBodyCustom
    FancyHandwork                <- VVA_slowdoors
 8) 1 ütköző pár, mindkettő aktív: duffel_backpack <-> twistdufflebag.
-9) 4 mod id két workshop elemben is létezik (PZVoxelStudioViewpoint, FixedLightOnBeltAF,
-   SPNCC, SPNCCDetails) -> a modlist.json a választott (legfrissebb) mappát adja meg modonként.
+9) 5 mod id két workshop elemben is létezik (PZVoxelStudioViewpoint, FixedLightOnBeltAF,
+   SPNCC, SPNCCDetails, NeoiHorrorView: 3850066593 és 3850057852) -> a modlist.json a választott (legfrissebb) mappát adja meg modonként.
 10) NINCS WORKSHOP ID (9 mod): TacHold Complete, marzguns, dalechieftainrv, gridrv, gridrvhost,
     modperformanceprofiler42, mzinteriorshotpursuit, ALifeStandingNPCsCarFix (és a
     modPerformanceProfiler42 duplikált írásmód). Ezeket a launchernek kézzel kell kezelnie,
