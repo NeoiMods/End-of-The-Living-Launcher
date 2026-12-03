@@ -15,8 +15,8 @@
 //   * a billentyűk (keysB42.ini), a ZombieBuddy jóváhagyások
 //     (.zombie_buddy/mod_approvals.json) és a játék indítója
 //     (ProjectZomboid64.bat/.json) felülíródnak (mentés készül róluk),
-//   * a handmade patch mod (PZOPatchPhobosZReVaccinStub) a Zomboid\mods alá
-//     kerül.
+//   * helyi mod nincs a csomagban: a PZOPatchPhobosZReVaccinStub is workshopról
+//     jön (3850065537), mert a helyi másolat duplikált mod ID-t okozna.
 //
 // A bemásolás minden egyjátékos indítás előtt lefut, a felülírt fájlokról
 // mentés készül (%USERPROFILE%\Zomboid\eotl-backup-*).
