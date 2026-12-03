@@ -205,6 +205,28 @@ function summary(cfg) {
   };
 }
 
+// A pakk saját modlistája (assets/blackout/mods.txt). A Steam kollekció
+// időnként kevesebb workshop elemet tartalmaz, mint a pakk – az ilyen modok
+// nem kapcsolhatók ki „kollekción kívüli” címszóval.
+function packModIds() {
+  try {
+    const raw = fs.readFileSync(path.join(PACK_ROOT, 'mods.txt'), 'utf8');
+    const out = [];
+    for (const line of raw.split(String.fromCharCode(10))) {
+      const text = line.replace(String.fromCharCode(13), '').trim();
+      if (!text) continue;
+      const eq = text.indexOf('=');
+      if (eq < 0 || text.slice(0, eq).trim() !== 'mod') continue;
+      let id = text.slice(eq + 1).trim();
+      if (id.endsWith(',')) id = id.slice(0, -1).trim();
+      if (id) out.push(id);
+    }
+    return out;
+  } catch {
+    return [];
+  }
+}
+
 // --------------------------------------------------------------- telepítés
 
 // Feliratkozás + letöltés + engedélyezés, majd a config csomag bemásolása.
@@ -237,6 +259,7 @@ async function install({
     openSubscribe,
     openSteamClient,
     skips: { download: new Map(), mods: new Set() },
+    keepIds: packModIds(),
   });
 
   // A Viewpoint NIGHTLY ALAPBÓL nem települ (ez a játékos döntése az
@@ -771,6 +794,7 @@ module.exports = {
   configStatus,
   profileOf,
   presetNames,
+  packModIds,
   repairDisabledMods,
   installMap,
   mergePresetLine,

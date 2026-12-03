@@ -56,6 +56,9 @@ async function runSetup({
   openSubscribe,
   openSteamClient,
   skips,
+  // A Blackout pakk saját modlistája: ezek akkor is engedélyezve maradnak,
+  // ha a Steam kollekció épp nem tartalmazza a workshop elemüket.
+  keepIds = [],
   // Szerveres (többjátékos) telepítés: a Viewpoint NIGHTLY (rc4) is felkerül.
   // A ZombieBuddy mindkét módban a hivatalos telepítővel jön.
   serverInstall = false,
@@ -258,6 +261,7 @@ async function runSetup({
   // az Optimalizálás panelről telepített Viewpoint NIGHTLY.
   const allowed = new Set(enabledIds.map((id) => String(id).toLowerCase()));
   for (const id of launcherManagedIds(userDataDir)) allowed.add(id);
+  for (const id of keepIds) allowed.add(String(id).toLowerCase());
 
   // Ha a kollekció listája hiányosan jött le (Steam 429 / API tartalék), nem
   // kapcsolunk ki semmit: egy csonka listából tömegesen tűnnének el a modok.
@@ -412,7 +416,7 @@ function launcherManagedIds(userDataDir) {
 // Induláskor: a Steam workshop mappából derítjük ki, melyik mod tartozik a
 // kollekció egyik eleméhez, és a többi bekapcsolt modot kikapcsoljuk. Ha a
 // kollekció vagy a workshop mappa nem olvasható, nem nyúlunk a mod listához.
-function pruneToCollection({ cfg, userDataDir, libs, onLog = () => {}, zomboidDir = null }) {
+function pruneToCollection({ cfg, userDataDir, libs, onLog = () => {}, zomboidDir = null, keepIds = [] }) {
   // FONTOS: a szerver kollekció (cfg.collection) mellett az egyjátékos Blackout
   // modpack (cfg.blackout.collection) elemei is engedélyezettek. Korábban csak a
   // szerver kollekció számított, ezért minden launcher-frissítés után a
@@ -443,6 +447,7 @@ function pruneToCollection({ cfg, userDataDir, libs, onLog = () => {}, zomboidDi
     return { removed: [], skipped: true, reason: 'a Steam workshop mappa nem olvasható' };
   }
   for (const id of launcherManagedIds(userDataDir)) allowed.add(id);
+  for (const id of keepIds) allowed.add(String(id).toLowerCase());
   return pruneOutsideMods({ zomboidDir: zomboidDir || paths.zomboidDir(), allowed, onLog });
 }
 
