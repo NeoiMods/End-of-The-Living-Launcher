@@ -154,6 +154,10 @@ async function filterAvailable(items, { log = () => {} } = {}) {
       for (const it of chunk) alive.add(String(it.id));
     }
   }
+  // Ami Steamen törölt/elrejtett, de a gépen még ott van a letöltött mappája,
+  // az a játékhoz továbbra is kell: ezt nem dobjuk ki a listából.
+  const local = localItemIds(items);
+  for (const id of local) alive.add(id);
   const removed = items.filter((it) => !alive.has(String(it.id)));
   if (removed.length) {
     const list = removed.slice(0, 5).map((r) => (r.title && r.title !== r.id ? `${r.title} (${r.id})` : r.id));
@@ -164,6 +168,25 @@ async function filterAvailable(items, { log = () => {} } = {}) {
     );
   }
   return items.filter((it) => alive.has(String(it.id)));
+}
+
+// A kollekció azon elemeinek azonosítói, amelyek letöltött mappája megvan
+// valamelyik Steam-könyvtárban. Lazy require: a paths.js-sel nem alakul körkörös függés.
+function localItemIds(items) {
+  const found = new Set();
+  try {
+    const paths = require('./paths');
+    const workshop = require('./workshop');
+    const steam = paths.findSteamPath();
+    const libs = steam ? paths.parseLibraryPaths(steam) : [];
+    if (!libs.length) return found;
+    for (const it of items) {
+      if (workshop.itemDir(libs, it.id)) found.add(String(it.id));
+    }
+  } catch {
+    // Ha a helyi ellenőrzés nem fut le, a Steam-válasz marad az egyetlen forrás.
+  }
+  return found;
 }
 
 // A kollekció-objektumra alkalmazott szűrés (a törölt elemek kiesnek).

@@ -391,7 +391,7 @@
     ['nincs launcher-változás', 'no launcher change'],
 
                 // ---- 0.9.46 (szóközre végződő kulcsok sablonként) ----
-    ["a 800+ mod letöltését, engedélyezi őket, bemásolja a modpack config fájlját,{s}", "waits for the 800+ mods to download, enables them, copies the modpack config, {s}"],
+    ["a 709 mod letöltését, engedélyezi őket, bemásolja a modpack config fájlját,{s}", "waits for the 709 mods to download, enables them, copies the modpack config, {s}"],
     ["Nem sikerült kiolvasni a mod listát:{s}", "Could not read the mod list: {s}"],
     ["Az újdonságok most nem érhetők el ({s}", "News is unavailable right now ({s}"],
     ["Hiba a keresés közben:{s}", "Search failed: {s}"],
@@ -515,7 +515,7 @@
     ["Hiba a keresés közben: ", "Search failed: "],
     ["A launcher feliratkozik a teljes Steam kollekcióra, kivárja a letöltést,", "The launcher subscribes to the whole Steam collection, waits for the download,"],
     ["A launcher feliratkozik a Blackout Protocol kollekcióra (3814595736), kivárja", "The launcher subscribes to the Blackout Protocol collection (3814595736), waits"],
-    ["a 800+ mod letöltését, engedélyezi őket, bemásolja a modpack config fájlját,", "for the 800+ mods to download, enables them, copies the modpack config file,"],
+    ["a 709 mod letöltését, engedélyezi őket, bemásolja a modpack config fájlját,", "for the 709 mods to download, enables them, copies the modpack config file,"],
     ["A launcherhez mellékelt Blackout config csomag hiányzik (assets/blackout).", "The Blackout config package bundled with the launcher is missing (assets/blackout)."],
     ["✓ Modpack config a helyén: {n} fájl a játék Zomboid mappájában", "✓ Modpack config in place: {n} files in the game’s Zomboid folder"],
     ["Steam Workshop kollekció", "Steam Workshop collection"],

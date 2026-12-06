@@ -545,13 +545,13 @@ const MODE_UI = {
     a: 'BLACKOUT',
     of: 'PROTOCOL',
     b: 'NEW ERA',
-    sub: '847 ITEM • 800+ MOD',
+    sub: '709 ITEM • 709 MOD',
     phase: 'SINGLE-PLAYER',
     modeButton: 'MULTIPLAYER',
     panel: 'EGYJÁTÉKOS MODPACK',
     note:
       'A launcher feliratkozik a Blackout Protocol kollekcióra (3814595736), kivárja ' +
-      'a 800+ mod letöltését, engedélyezi őket, bemásolja a modpack config fájlját, ' +
+      'a 709 mod letöltését, engedélyezi őket, bemásolja a modpack config fájlját, ' +
       'majd a játék a főmenübe indul – a mentést a játékban indítsd.',
   },
 };
@@ -639,7 +639,7 @@ function switchMode(mode) {
   applyMode();
   appendLog(
     mode === 'blackout'
-      ? '• Egyjátékos mód: Blackout Protocol – New Era (847 item, 800+ mod).'
+      ? '• Egyjátékos mód: Blackout Protocol – New Era (709 item, 709 mod).'
       : '• Visszaváltás: End of The Living szerver.'
   );
   // A figyelmeztetés minden belépésnél felugrik, amíg „ne mutasd többet” nincs bekapcsolva.
@@ -2046,8 +2046,8 @@ function sampleStatus() {
     blackout: {
       name: 'Blackout Protocol – New Era',
       collectionId: '3814595736',
-      total: 847,
-      downloaded: 847,
+      total: 709,
+      downloaded: 709,
       enabledCount: 719,
       listEnabled: 719,
       listMissing: 0,
