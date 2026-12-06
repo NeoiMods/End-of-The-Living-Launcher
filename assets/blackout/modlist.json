@@ -3821,7 +3821,7 @@
     },
     {
       "id": "PZOPatchPhobosZReVaccinStub",
-      "name": "NeoiPatchPhobosZReVaccinStub",
+      "name": "NeoiPatches",
       "source": "workshop",
       "workshop": "3850065537"
     },
