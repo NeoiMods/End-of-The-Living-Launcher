@@ -1,6 +1,6 @@
 {
   "version": "0.9.60",
-  "sha": "1e2cf381e98117b59a579340526f4b68cf701ddf",
+  "sha": "3cf3a133ad05280d745cc7b07c0f8a7a75098165",
   "files": [
     {
       "path": "assets/bg-blackout.jpg",
@@ -79,8 +79,8 @@
     },
     {
       "path": "assets/blackout/modlist.json",
-      "size": 140205,
-      "sha256": "304b6221a4b0487fd8e3fc480f859edc2b45b7cbacf33142027760a057c1cf9d"
+      "size": 140188,
+      "sha256": "e1fa94e8808eec47d01570b64a795c29720f3eb9d7d0a76881230f0510d52d57"
     },
     {
       "path": "assets/blackout/mods - for Zomboid-mods-default.txt",
