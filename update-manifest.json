@@ -1,6 +1,6 @@
 {
-  "version": "0.9.56",
-  "sha": "2fdcf440c91b3f3d7ce656ec4b70bf62a8d11a0e",
+  "version": "0.9.57",
+  "sha": "b6c9be869897027ef293405984a1ac79801e4158",
   "files": [
     {
       "path": "assets/bg-blackout.jpg",
@@ -109,23 +109,23 @@
     },
     {
       "path": "i18n-content.js",
-      "size": 106715,
-      "sha256": "ebe986006eb2f144c1c9becc129dee32068132b164b4b31a104042f357da5ccb"
+      "size": 106711,
+      "sha256": "655740713126cac6c5b5f81a2616b9a777412860dd07170d02a807ab7f66b83a"
     },
     {
       "path": "i18n-logs.js",
-      "size": 74471,
-      "sha256": "e4796bf0708a81f68555c390d981566b3a41cd395651b04ad2b674a5e6441cd9"
+      "size": 74467,
+      "sha256": "c80d2b88425e9052ffd3934e9f311aab72b339f4a69db5aa2bd5a1f05b8efa75"
     },
     {
       "path": "i18n.js",
-      "size": 40420,
-      "sha256": "c85163abfba59fbb0eac1c00639372faabba76336cf7d35a40f555e39535fe48"
+      "size": 40410,
+      "sha256": "fbc55d95b94ac666e956a5de1b59c2b3f4adb7f57e43c477f763f02fb5926a42"
     },
     {
       "path": "index.html",
-      "size": 26037,
-      "sha256": "05490ab49cd6685306ddfaa9dbfe4d335703a4b735c8c6344d01a035bfff2eef"
+      "size": 26036,
+      "sha256": "db9e019ee241ef7fc9d0de3d57855bc5e2304c180e42e8b137165ecb2718e0a5"
     },
     {
       "path": "main.js",
@@ -145,7 +145,7 @@
     {
       "path": "package.json",
       "size": 865,
-      "sha256": "527e541b23ecba158a38c23cc6603e5b913d2df1118f7ab1e5f9995e3d6d762b"
+      "sha256": "622b804549566107948b19164c4e50087ff0d6241de78789aefb65655466b644"
     },
     {
       "path": "preload.js",
@@ -154,8 +154,8 @@
     },
     {
       "path": "renderer.js",
-      "size": 80320,
-      "sha256": "00f834e3251262c12814c699814b5739df7e1965edc9a5fe9f1522853e3e8266"
+      "size": 80317,
+      "sha256": "7207bbb19f9bd0a783a0e3f2065b602fb5d6b975c7d08d85bbfeb612ccbb4d52"
     },
     {
       "path": "src/a2s.js",
@@ -174,8 +174,8 @@
     },
     {
       "path": "src/collection.js",
-      "size": 9450,
-      "sha256": "99d2cef4c64b77b35396c9a56a76a4d9e65da2aa62c7dc6e34c345af1a992046"
+      "size": 10375,
+      "sha256": "bbaece1d58a5e12b223c3d61d693019594c8a8186777a052f755307bd0b31fae"
     },
     {
       "path": "src/config.js",
