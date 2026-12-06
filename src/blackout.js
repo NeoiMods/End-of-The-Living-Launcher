@@ -8,8 +8,9 @@
 //
 //   * presets (mod preset, trait presetek, sandbox preset) EGYESÍTVE kerülnek
 //     be: a játékos saját presetjei soha nem tűnnek el, a miénk melléjük
-//     kerül (a "Blackout Protocol" mod preset sora, a NeoiUltimate trait
-//     preset, a Neoi-Suggested sandbox preset),
+//     kerül (a "Blackout REWORK" mod preset sora, a NeoiUltimate trait preset,
+//     a Neoi-Suggested sandbox preset); a régi "Blackout Protocol" presetsort
+//     töröljük (mentés készül róla), hogy csak egy pakk-preset maradjon,
 //   * a mod lista (mods/default.txt) a pakk 709 modos sorrendjére áll – így a
 //     játékba belépve azonnal a pakk modjai aktívak,
 //   * a billentyűk (keysB42.ini), a ZombieBuddy jóváhagyások
@@ -37,6 +38,12 @@ const NAME = 'Blackout Protocol – New Era';
 const WORKSHOP_URL = `https://steamcommunity.com/sharedfiles/filedetails/?id=${COLLECTION_ID}`;
 const PROFILE_NAME = 'Blackout REWORK';
 const PROFILE_FILE = 'pz_modlist_settings.cfg';
+
+// A 0.9.59 előtti csomag presetsora. Telepítéskor ezt eldobjuk, hogy mindenkinél
+// csak a „Blackout REWORK” maradjon: a régi sor 693 rendezetlen bejegyzést
+// tartalmazott (duplikátumokkal), és ha valaki véletlenül azt választja a játék
+// Mods fülén, a pakk nem a beállított sorrendben töltődik be. Mentés készül róla.
+const LEGACY_PRESET_NAMES = ['Blackout Protocol'];
 const PACK_ROOT = path.join(__dirname, '..', 'assets', 'blackout');
 const PACK_TREE = path.join(PACK_ROOT, 'configs', 'Zomboid');
 const INSTALL_MAP = path.join(PACK_ROOT, 'install-map.json');
@@ -438,27 +445,46 @@ function resolveTarget(target, { zomboidDir, gameDir }) {
   return path.normalize(out);
 }
 
+const escapeRe = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
 // A „Blackout REWORK” mod preset sora: a játékos többi presetje (és a
-// !fav! sor) marad, csak ezt az egy sort írjuk be/frissítjük.
-function mergePresetLine(dest, srcBuf) {
+// !fav! sor) marad, csak ezt az egy sort írjuk be/frissítjük. A régi
+// (LEGACY_PRESET_NAMES) presetsorokat eközben eldobjuk.
+function mergePresetLine(dest, srcBuf, stats = null) {
   const srcText = srcBuf.toString('utf8');
   const raw = (srcText.split(/\r?\n/).find((l) => l.startsWith(PROFILE_NAME + ':')) || '').trim();
-  if (!raw) return srcBuf;
   // A játék minden id után `;`-t ír – ugyanígy adjuk át, hogy a sorunk pontosan
   // olyan legyen, mint amit a Mod Manager ment.
-  const our = raw.endsWith(';') ? raw : raw + ';';
+  const our = raw ? (raw.endsWith(';') ? raw : raw + ';') : '';
+  const dropped = stats && Array.isArray(stats.dropped) ? stats.dropped : null;
 
   let text = '';
   try {
     text = fs.readFileSync(dest, 'utf8');
   } catch {
-    return Buffer.from(our + '\r\n', 'utf8');
+    return our ? Buffer.from(our + '\r\n', 'utf8') : srcBuf;
   }
+  if (!text) return our ? Buffer.from(our + '\r\n', 'utf8') : srcBuf;
+
   const nl = text.includes('\r\n') ? '\r\n' : '\n';
-  const re = new RegExp('^' + PROFILE_NAME.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ':.*$', 'm');
-  const next = re.test(text)
-    ? text.replace(re, our)
-    : text.replace(/\r?\n*$/, nl) + our + nl;
+  let next = text;
+  if (our) {
+    const re = new RegExp('^' + escapeRe(PROFILE_NAME) + ':.*$', 'm');
+    next = re.test(next)
+      ? next.replace(re, our)
+      : next.replace(/\r?\n*$/, nl) + our + nl;
+  }
+
+  // A régi presetsor(ok) törlése – a sorvégét is magával viszi, így nem marad üres sor.
+  for (const name of LEGACY_PRESET_NAMES) {
+    if (name === PROFILE_NAME) continue;
+    let hit = false;
+    next = next.replace(new RegExp('^' + escapeRe(name) + ':[^\\r\\n]*(?:\\r?\\n|$)', 'gm'), () => {
+      hit = true;
+      return '';
+    });
+    if (hit && dropped) dropped.push(name);
+  }
   return Buffer.from(next, 'utf8');
 }
 
@@ -661,8 +687,12 @@ function applyConfig({
     let next = buf;
     try {
       if (job.merge === 'preset-line') {
-        next = mergePresetLine(dest, buf);
+        const presetStats = { dropped: [] };
+        next = mergePresetLine(dest, buf, presetStats);
         merged.push(path.basename(dest));
+        for (const name of presetStats.dropped) {
+          onLog(`✓ Régi „${name}” mod presetsor törölve – csak a „${PROFILE_NAME}” marad.`);
+        }
       } else if (job.merge === 'append-missing') {
         next = mergeAppendMissing(dest, buf);
         merged.push(path.basename(dest));
