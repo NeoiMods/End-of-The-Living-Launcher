@@ -196,7 +196,7 @@ app.whenReady().then(() => {
         userDataDir: app.getPath('userData'),
         libs,
         onLog: log,
-        // Egyjátékos (Blackout) módban a pakk saját 709-es listája a mérvadó:
+        // Egyjátékos (Blackout) módban a pakk saját 611-es listája a mérvadó:
         // a kollekcióból kimaradó elemek modjai nem kapcsolhatók ki.
         keepIds: cfg.lastMode === 'blackout' ? blackout.packModIds() : [],
       });

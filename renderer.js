@@ -190,8 +190,8 @@ function render(st) {
             detail: !boListEnabled
               ? 'A modok még nincsenek engedélyezve – a launcher a játék indításakor állítja be őket'
               : boListMissing
-                ? `${boListEnabled} mod aktív a default.txt-ben, ${boListMissing} hiányzik a(z) „${bo.configProfile || 'Blackout Protocol'}” profilból – a játék indításakor pótolja`
-                : `${boListEnabled} mod aktív a(z) „${bo.configProfile || 'Blackout Protocol'}” profil szerint`,
+                ? `${boListEnabled} mod aktív a default.txt-ben, ${boListMissing} hiányzik a(z) „${bo.configProfile || 'Blackout REWORK'}” profilból – a játék indításakor pótolja`
+                : `${boListEnabled} mod aktív a(z) „${bo.configProfile || 'Blackout REWORK'}” profil szerint`,
           },
           {
             ok: bo && bo.configInstalled ? true : null,
@@ -208,12 +208,12 @@ function render(st) {
             warn: !!(bo && bo.configInstalled && !bo.presetFound),
             label: 'Blackout preset',
             detail: bo && bo.presetFound
-              ? `„${bo.configProfile || 'Blackout Protocol'}” – ${bo.presetMods} mod a pz_modlist_settings.cfg-ben, a játék Mods fülén kiválasztható`
+              ? `„${bo.configProfile || 'Blackout REWORK'}” – ${bo.presetMods} mod a pz_modlist_settings.cfg-ben, a játék Mods fülén kiválasztható`
               : bo && Array.isArray(bo.presetNames) && bo.presetNames.length
-                ? `Nincs „Blackout Protocol” a pz_modlist_settings.cfg-ben (most: ${bo.presetNames
+                ? `Nincs „Blackout REWORK” a pz_modlist_settings.cfg-ben (most: ${bo.presetNames
                     .slice(0, 4)
                     .join(', ')}) – zárd be a játékot, és indítsd újra a launchert`
-                : 'Nincs „Blackout Protocol” a pz_modlist_settings.cfg-ben – a launcher a játék indításakor írja be',
+                : 'Nincs „Blackout REWORK” a pz_modlist_settings.cfg-ben – a launcher a játék indításakor írja be',
           },
         ]
       : [
@@ -545,13 +545,13 @@ const MODE_UI = {
     a: 'BLACKOUT',
     of: 'PROTOCOL',
     b: 'NEW ERA',
-    sub: '709 ITEM • 709 MOD',
+    sub: '521 ITEM • 611 MOD',
     phase: 'SINGLE-PLAYER',
     modeButton: 'MULTIPLAYER',
     panel: 'EGYJÁTÉKOS MODPACK',
     note:
       'A launcher feliratkozik a Blackout Protocol kollekcióra (3814595736), kivárja ' +
-      'a 709 mod letöltését, engedélyezi őket, bemásolja a modpack config fájlját, ' +
+      'a 611 mod letöltését, engedélyezi őket, bemásolja a modpack config fájlját, ' +
       'majd a játék a főmenübe indul – a mentést a játékban indítsd.',
   },
 };
@@ -639,7 +639,7 @@ function switchMode(mode) {
   applyMode();
   appendLog(
     mode === 'blackout'
-      ? '• Egyjátékos mód: Blackout Protocol – New Era (709 item, 709 mod).'
+      ? '• Egyjátékos mód: Blackout Protocol – New Era (521 item, 611 mod).'
       : '• Visszaváltás: End of The Living szerver.'
   );
   // A figyelmeztetés minden belépésnél felugrik, amíg „ne mutasd többet” nincs bekapcsolva.
@@ -2046,18 +2046,18 @@ function sampleStatus() {
     blackout: {
       name: 'Blackout Protocol – New Era',
       collectionId: '3814595736',
-      total: 709,
-      downloaded: 709,
-      enabledCount: 719,
-      listEnabled: 719,
+      total: 521,
+      downloaded: 521,
+      enabledCount: 611,
+      listEnabled: 611,
       listMissing: 0,
       listExtra: 0,
       configBundled: true,
       configInstalled: true,
-      configProfile: 'Blackout Protocol',
-      configEnabled: 719,
+      configProfile: 'Blackout REWORK',
+      configEnabled: 611,
       presetFound: true,
-      presetMods: 719,
+      presetMods: 611,
       presetNames: [],
       configMissing: [],
       configFiles: 10,

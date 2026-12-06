@@ -366,6 +366,210 @@
       "workshop_id": 3830796987,
       "jar_hash": "dcddf7b3a777d96647d057c1cdc0823bfe6c68dc1c5f9e56eb2d08cb0cd76d9e",
       "decision": true
+    },
+    {
+      "id": "OldPoint",
+      "workshop_id": 3815999052,
+      "jar_hash": "927bb0419a6d8d3fb4aca5b243575f5bc20092d93ed76a30f2c2d45096ac0c26",
+      "decision": true
+    },
+    {
+      "id": "ViewpointALife",
+      "workshop_id": 3822854313,
+      "jar_hash": "e11292c784031fe130b8dd0adf64c832be276a91c4ae850004ef452c91e5f975",
+      "decision": true
+    },
+    {
+      "id": "ViewpointBodycam",
+      "workshop_id": 3818432217,
+      "jar_hash": "400094de73b112dd0999b0282cae0b8fedbd8e9cc2c65c6a31073550f711821e",
+      "decision": true
+    },
+    {
+      "id": "ViewpointWorkingTVs",
+      "workshop_id": 3821610732,
+      "jar_hash": "fc630310015131ec65885c5745938e7a2c9f99aba8ff3bf14110551d8ad20f6f",
+      "decision": true
+    },
+    {
+      "id": "ViewpointRealisticGunSmoke",
+      "workshop_id": 3832914606,
+      "jar_hash": "773958e8ee1ec6a44cbc9e18687bb0bb47ecb76b3b1b32aab7856ae6c1797fbe",
+      "decision": true
+    },
+    {
+      "id": "ViewpointInteriors",
+      "workshop_id": 3826550325,
+      "jar_hash": "1959d6316766095952648b8f63827a68828e7d624e23b9565e3759daa08770c2",
+      "decision": true
+    },
+    {
+      "id": "MZInteriorsSteering",
+      "workshop_id": 3826175971,
+      "jar_hash": "ee6c9b01f062e65abd1a09e26ccd6cc1ba10e41306bf75f6e9bffe20f22b44b7",
+      "decision": true
+    },
+    {
+      "id": "PZCustomIntros",
+      "workshop_id": 3830292718,
+      "jar_hash": "54c5e8430b48c5cd82109e2e3cb09d9a901273879845eb1be1a9e269c041c3c7",
+      "decision": true
+    },
+    {
+      "id": "ProjectReflectionsV2",
+      "workshop_id": 3835034413,
+      "jar_hash": "ea70c0bb33ab5d9c08e37eeebeb0665da38b89213dc5bdfad04132de6268c91e",
+      "decision": true
+    },
+    {
+      "id": "ZombiMZInteriorsBridge",
+      "workshop_id": 3832217878,
+      "jar_hash": "452e89cfae3ba9f7c51eaeb2fa84baaddd55a79280a259baf9909e3e90a0a103",
+      "decision": true
+    },
+    {
+      "id": "RealLimbs",
+      "workshop_id": 3827957976,
+      "jar_hash": "db854b889eddedea72c4082098d635cce26c1963de5b88004b63b5fda7bc84db",
+      "decision": true
+    },
+    {
+      "id": "EscapeFromZomboidFirearms",
+      "workshop_id": 3824755284,
+      "jar_hash": "451e58c8c4de36e8b6c89df10feb719f54e0e99e5831c6feeaf52a63693a7555",
+      "decision": true
+    },
+    {
+      "id": "NeoiHorrorView",
+      "workshop_id": 3850066593,
+      "jar_hash": "59ccb5b9d581db224624460cca03136f0e744f24e02722373321465cf992755f",
+      "decision": true
+    },
+    {
+      "id": "VP3DBase",
+      "workshop_id": 3848691055,
+      "jar_hash": "1b2580857bbd36f88263759663e159a4d350a7f35fc0899a8fefce5fbb60068d",
+      "decision": true
+    },
+    {
+      "id": "RealRecoil",
+      "workshop_id": 3846002272,
+      "jar_hash": "beae9b3b274e5ba6b5facfa07260f05ee1b533dfe628fabaa70b77a2a606ed02",
+      "decision": true
+    },
+    {
+      "id": "VRAMSteady",
+      "workshop_id": 3819844505,
+      "jar_hash": "9b7b83479d915333702f0bfe1b2a0db885be05dcffa30a2c7eb2b8a63dbd94cf",
+      "decision": true
+    },
+    {
+      "id": "SmartTextureLeakFix",
+      "workshop_id": 3821525282,
+      "jar_hash": "a836e463a5563ce2d3630cd3edf1d1f65091dd35910a638cb7ac405d90658d27",
+      "decision": true
+    },
+    {
+      "id": "CamRecorder",
+      "workshop_id": 3840702720,
+      "jar_hash": "5e0322df9ecf528d0d591818184023321c1db14c5cbb258acd6030e23dda89c6",
+      "decision": true
+    },
+    {
+      "id": "InteractionsWalkieTalkies",
+      "workshop_id": 3840622578,
+      "jar_hash": "37be5d36fc64e0662ec9aa3e798f78f0ea7fb37eb6dc8469de98a240d364bc88",
+      "decision": true
+    },
+    {
+      "id": "ViewpointBloodFX",
+      "workshop_id": 3811472160,
+      "jar_hash": "3d15d3ce3b1783434cfa3bcb9424cbc7e442886426e07d81b5e6d40bc946f0e3",
+      "decision": true
+    },
+    {
+      "id": "KINETIC_RealMotion",
+      "workshop_id": 3842195043,
+      "jar_hash": "dcb51c9a15c4174c2b34676898c4a0d31eff1de223a6ea1bec7755f6e1125468",
+      "decision": true
+    },
+    {
+      "id": "ProjectViewpointADS",
+      "workshop_id": 3812612054,
+      "jar_hash": "56c802cd04ffc6b9388aa2c550f2dbde555997949cfedfd0bedf872fa44bb84e",
+      "decision": true
+    },
+    {
+      "id": "PVADSViewpointFix",
+      "workshop_id": 3841449867,
+      "jar_hash": "94e7850e693c312e5490a5132dd256c9a21121689197d0bd84020ea00e7c8e32",
+      "decision": true
+    },
+    {
+      "id": "EFZPvadsBridge",
+      "workshop_id": 3827714676,
+      "jar_hash": "2bf8c490f7bc1239888296f5af3efffdb67d5bf064dd50a51469f76c94e4a388",
+      "decision": true
+    },
+    {
+      "id": "ViewpointImmersiveWeathers",
+      "workshop_id": 3822754688,
+      "jar_hash": "1a92dd1db60ea89301a4b8c89fdb0b05ce90048ad8894ccb783b765596aa1564",
+      "decision": true
+    },
+    {
+      "id": "ViewpointRollingHills",
+      "workshop_id": 3815630947,
+      "jar_hash": "e6c1ffda7722e446affae976dac4c1e3a31c9835e035f57ab9b941aa408ee846",
+      "decision": true
+    },
+    {
+      "id": "RollingHillsPhysics",
+      "workshop_id": 3817555882,
+      "jar_hash": "67016a170eeeeec87092636d8c680d41606d439019a0c6cf94eee311ad722a26",
+      "decision": true
+    },
+    {
+      "id": "RoadHeadlightsLocal",
+      "workshop_id": 3825697513,
+      "jar_hash": "6aa773d4b612cd5f149b72f1eeaded274bfb8b654edc9f1a45c42726fbe720d0",
+      "decision": true
+    },
+    {
+      "id": "ViewpointFreeAim",
+      "workshop_id": 3820063546,
+      "jar_hash": "1a0e03029f7497936d1e3922806605d76e119c67e3b3f61fba91eb0a847409aa",
+      "decision": true
+    },
+    {
+      "id": "VVCViewpoint",
+      "workshop_id": 3824354252,
+      "jar_hash": "e9b9075541f78fd4f5c669c5d915248a7b7f21d4e9f581c7b0c119e572404beb",
+      "decision": true
+    },
+    {
+      "id": "VLS-ISO-VP",
+      "workshop_id": 3837617201,
+      "jar_hash": "1838776b08dd079052fea701a59e06d7c65276eab92d3a5567919b28cffb0476",
+      "decision": true
+    },
+    {
+      "id": "VisibleVehicleCorpses",
+      "workshop_id": 3832452920,
+      "jar_hash": "8a07ff9ece5f940b41d94c268504f2f1ebb66854bbcd55a5731c7411aecc9fce",
+      "decision": true
+    },
+    {
+      "id": "VisibleVehicleCorpsesVanilla",
+      "workshop_id": 3832452920,
+      "jar_hash": "96dd6a115077ae1942377adae553625771c8a075e04da6a8768869647a35f5c2",
+      "decision": true
+    },
+    {
+      "id": "EscapeFromZomboidFirearms",
+      "workshop_id": 3824755284,
+      "jar_hash": "7a5e15ce33bd7945aeb39f3eebcacfe45e97558e73b4aab63bf7d4c07d246bc2",
+      "decision": true
     }
   ]
 }

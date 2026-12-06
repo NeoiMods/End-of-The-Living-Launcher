@@ -35,7 +35,7 @@ const workshop = require('./workshop');
 const COLLECTION_ID = '3814595736';
 const NAME = 'Blackout Protocol – New Era';
 const WORKSHOP_URL = `https://steamcommunity.com/sharedfiles/filedetails/?id=${COLLECTION_ID}`;
-const PROFILE_NAME = 'Blackout Protocol';
+const PROFILE_NAME = 'Blackout REWORK';
 const PROFILE_FILE = 'pz_modlist_settings.cfg';
 const PACK_ROOT = path.join(__dirname, '..', 'assets', 'blackout');
 const PACK_TREE = path.join(PACK_ROOT, 'configs', 'Zomboid');
@@ -197,7 +197,7 @@ function summary(cfg) {
     configFiles: st.files,
     configAt: st.configAt,
     configFile: st.file,
-    // A „Blackout Protocol” preset a játék saját preset-listájában
+    // A „Blackout REWORK” preset a játék saját preset-listájában
     // (pz_modlist_settings.cfg): a játék Mods fülén ezt a nevet látja a játékos.
     presetFound: st.found,
     presetMods: st.enabled,
@@ -438,7 +438,7 @@ function resolveTarget(target, { zomboidDir, gameDir }) {
   return path.normalize(out);
 }
 
-// A „Blackout Protocol” mod preset sora: a játékos többi presetje (és a
+// A „Blackout REWORK” mod preset sora: a játékos többi presetje (és a
 // !fav! sor) marad, csak ezt az egy sort írjuk be/frissítjük.
 function mergePresetLine(dest, srcBuf) {
   const srcText = srcBuf.toString('utf8');

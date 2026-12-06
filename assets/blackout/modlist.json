@@ -1,0 +1,5458 @@
+{
+  "pack": "Blackout Protocol",
+  "generated": "2026-12-06",
+  "game": {
+    "title": "Project Zomboid",
+    "build": "42",
+    "app_id": 108600
+  },
+  "mod_count": 611,
+  "load_order": [
+    "ModLoadOrderSorter_b42",
+    "ModManager",
+    "ATakeABathAndShowerDepthMap",
+    "NeoiUltimateFPS",
+    "CarryingCapacityTweakB42",
+    "HBVCEFb42",
+    "Horse",
+    "HorseUtilityAddon",
+    "LIF",
+    "LivingBooksFramework",
+    "MoodleFramework",
+    "NeatUI_Framework",
+    "RCStructureFramework",
+    "restore_utilities",
+    "restore_utilities_AiwRL",
+    "UnifiedCarryWeightFramework",
+    "ETO_P",
+    "TombBodyTexNUDE",
+    "AuthenticZBackpacks+",
+    "bigbearlake42",
+    "Constown42",
+    "MountCrowCityVanilla",
+    "NellisAFB",
+    "OtrB42",
+    "PIE42",
+    "RaccoonCityB42",
+    "RavenCreekB42",
+    "SZ_Bunker_3",
+    "SZ_Checkpoint1",
+    "SZ_Checkpoint5",
+    "SZ_Checkpoint8",
+    "SZ_Louisville_Military_Complex",
+    "SZ_MarchRidge_ResearchFacility",
+    "SZ_Muldraugh_Traindepot_EVAC",
+    "SZ_MuldraughCrossroads_Checkpoint",
+    "SZ_North_Checkpoint",
+    "SZ_Riverside_Checkpoint_1",
+    "SZ_Riverside_Checkpoint_2",
+    "SZ_The_Mall",
+    "SZ_Westpoint_Bridge_Checkpoint",
+    "VilaZMap",
+    "damnlib",
+    "04dodgeRam",
+    "67gt500",
+    "68firebird",
+    "70barracuda",
+    "70dodge",
+    "70roadRunner",
+    "74amgeneralM151A2",
+    "74amgeneralM151A2extra",
+    "77firebird",
+    "78amgeneralM35A2",
+    "78amgeneralM35A2extra",
+    "78amgeneralM49A2C",
+    "78amgeneralM50A3",
+    "78amgeneralM62",
+    "78lamboCountach",
+    "80manKat1",
+    "82jeepJ10",
+    "82jeepJ10t",
+    "82oshkoshM911",
+    "82porsche911",
+    "83amgeneralM923",
+    "83amgeneralM923extra",
+    "83gmcGseriesVans",
+    "83gmcVanduraATeam",
+    "86chevyCUCV",
+    "86fordE150",
+    "86fordE150dnd",
+    "86fordE150expanded",
+    "86fordE150mm",
+    "86fordE150pd",
+    "86oshkoshP19A",
+    "87fordB700",
+    "87fordF700ArmoredPartsCompatibility",
+    "89fordBronco",
+    "90fordF350ambulance",
+    "91range",
+    "92amgeneralM998",
+    "92amgeneralM998extra",
+    "92fordCVPI",
+    "92nissanGTR",
+    "93mustangSSP",
+    "[B42] 815Tatra",
+    "tsarslib",
+    "[B42] Tatrapan",
+    "AMGeneralTankerFunctionality",
+    "ATT_Hauler",
+    "autotsartrailers",
+    "B42FRUsedCarsAnimAlpha",
+    "CarFixVVA",
+    "damnlibGlass",
+    "DotolWaterTankTrucks",
+    "DotolWaterTankTrucks_KI5_Addon",
+    "DotolWaterTankTrucks_KI5_M50A3_Addon",
+    "FarmTrailer",
+    "FBArmor",
+    "fhqMotoriousZone",
+    "fhqMotoriousZoneRealNames",
+    "FoldThoseRearSeats",
+    "isoContainers",
+    "JullesLiquidTankers",
+    "KI5campers",
+    "KI5trailers",
+    "Lada2107Survivor",
+    "LV200Airliner",
+    "LV93BusinessJet",
+    "MZInteriors",
+    "ProjectALifeNPCs",
+    "Rottten_69Min",
+    "rSemiTruck",
+    "rSemiTruckhM911",
+    "RVTrailerTypeB42",
+    "Swatpack_by_Slobodskoy",
+    "ViewpointInteriors",
+    "ViewpointVehicleFixes",
+    "VVA_PikamyDelight",
+    "Wingsmith",
+    "1970WHITEFREIGHTLINERCOE",
+    "AccessorySkillBonuses",
+    "SPNCC",
+    "TombBody",
+    "TombBodyCustom",
+    "AddSlopFaces",
+    "AddSlopFacesMale",
+    "alicesWeaponSling",
+    "alicesWeaponSlingRadialMenu",
+    "ALifeNpcMap",
+    "AmmoLootDropB42",
+    "AmmoLootDropBox",
+    "AmmoLootDropGunsOfMarzB42",
+    "AmmoLootDropGunsOfMarzB42Box",
+    "AmmoLootDropGunsOfMarzB42Magazine",
+    "AmmoLootDropGunsOfMarzB42Weapon",
+    "AmmoLootDropMagazine",
+    "AmmoLootDropWeapon",
+    "AnimalCrates",
+    "AnimalCratesCompanionSupport",
+    "animaldungtocompostb42",
+    "ArcadiaSpriteConfigCompat_B42",
+    "ARMOR_WEARING_SKILL",
+    "ATA_Petyarbuilt",
+    "AuDmodBetterHeadSmashSoundsB42",
+    "AuDmodDismantleElectronicSoundB42",
+    "AuDmodMechanicSoundB42",
+    "AuDmodTransferItemsSoundsB42",
+    "AuDmodTrueAlertSoundsB42",
+    "AutoFPS60",
+    "AutoKeyRing",
+    "AutomaticRefuelingB42",
+    "B42_FIX_KI5_Hood_Trunk_and_etc",
+    "B42CDRH",
+    "BalaclavaSlot",
+    "BarricadeTheDoor",
+    "BetterStomp",
+    "Bigsalt",
+    "Bigsalt_Bigitem",
+    "Bigsalt_DriedFood",
+    "BreakBigRocks",
+    "BulletproofHelmet",
+    "CarEnterExitFix",
+    "CaseinWoodGlueProductionB42",
+    "CashForGas",
+    "CDViewpointNameTags",
+    "ChestRigWebbing",
+    "ChestRigWebbing_Dual_Slot",
+    "CHRainWash",
+    "ChuckleberryFinnAlertSystem",
+    "ContainerCapacityIndicator",
+    "ContextMenuCleanup",
+    "ContextMenuIconsCore",
+    "Crawl",
+    "CrowbarScrewdriverEntry",
+    "disinfectantcologne",
+    "DismantleAllElectronics",
+    "duffel_backpack",
+    "dustinguished_bolt_cutters",
+    "DynamicGearRattling",
+    "SWMG",
+    "ZombieBuddy",
+    "EscapeFromZomboidFirearms",
+    "EFZ_HotBrass_Support",
+    "EFZGroundModels",
+    "EFZPvadsBridge",
+    "EinarAnimalHitboxes",
+    "errorMagnifier",
+    "EvolvingTraitsWorld",
+    "Expanded_Belt_B42",
+    "FarmingQOL",
+    "FeedThatAnimal",
+    "FittedBarricadesViewpoint",
+    "FittedSheetsViewpoint",
+    "FixedLightOnBeltAF",
+    "ForceWearLoadedBags",
+    "Fox_Butcher_Fix",
+    "FurniturePushPull",
+    "GasMaskAttach",
+    "GlassGreenhouse",
+    "GridZone",
+    "GunMakerB42",
+    "HalfWeightMaterials",
+    "HorsePatch3d",
+    "HotBrassViewpoint",
+    "HydeCoUnderGroundViewpoint",
+    "IIOITM_MoreStories",
+    "ImmersiveBlackouts",
+    "Viewpoint",
+    "ImmersiveDriving",
+    "IntegralSuppressorConversionB42",
+    "InteractionsAmmoCheck",
+    "InteractionsWalkieTalkies",
+    "ItemListViewerRevamped",
+    "Ivmakk_BoilingEggs",
+    "KafeenasCannabisViewpoint",
+    "KentuckyCleanup",
+    "KentuckyMineralTools",
+    "KentuckyWorkstationSalvage",
+    "KeyFob",
+    "KillCount",
+    "KINETIC_RealMotion",
+    "KRCoreOS",
+    "TchernoLib",
+    "LeanAndLie",
+    "LGMainsWater",
+    "LightNailsAndScrews",
+    "LongTermPreservationExtended",
+    "LongTermPreservationExtendedBSS",
+    "LongTermPreservationExtendedHCB",
+    "LongTermPreservationExtendedHM",
+    "LongTermPreservationExtendedKW",
+    "LongTermPreservationExtendedTPT",
+    "LT",
+    "MineLimestone",
+    "ModConfigMenu",
+    "ModernStatusHUD_Remaster",
+    "MZInteriorsISO",
+    "Neat_Building_AddonXP",
+    "Neat_Crafting",
+    "Neat_Crafting_AddonXP",
+    "NellisAFBFix",
+    "NellisAFBFixZombiesLV",
+    "NeoiBallistics",
+    "NeoiCodex",
+    "NeoiHorrorView",
+    "NeoiInterop",
+    "NeoiPatchExpandedBeltHotbar",
+    "NeoiRealisticAudio",
+    "NeoiStoppingPower",
+    "NeoiStormBridges",
+    "NeoiStormFX",
+    "NoMoreSicknessInsideVehicle",
+    "notDeadYet",
+    "OCsPacking",
+    "OGCheeseMaking",
+    "OGCookingExpanded",
+    "OneCleanStab",
+    "PersistentPlayerCorpses",
+    "PFHDTrueCargo",
+    "PhobosIndustrialPathology",
+    "PhobosLib",
+    "PlayerDogTags42",
+    "PopCanRecycling",
+    "Project_Cook",
+    "ProjectALifeTeamVoices",
+    "ProjectReflectionsV2",
+    "PropaneRefuel",
+    "Proper_Infected_Wounds_b42",
+    "PRV_SafehouseExitFix",
+    "PushVehicle",
+    "PZOPatchKeyRingKnox",
+    "PZOPatchPhobosZReVaccinStub",
+    "QuailityOfLifeFeaturesMP",
+    "RadialBarricade",
+    "RadioVoices",
+    "Railings3D",
+    "RainKillsFire",
+    "ReactiveSE",
+    "RealisticDoorImpacts",
+    "RealRecoil",
+    "RebalancedPropMoving",
+    "RecipeTracker",
+    "RedsQuickRead",
+    "ReloadBackAgain",
+    "Removechocolates",
+    "RepairAnyClothes",
+    "ResearchLabInternProfession",
+    "ReverseLights",
+    "RollingHillsPhysics",
+    "RoosterCrow",
+    "RVInteriorExpansion",
+    "RVInteriorExpansionPart2",
+    "RVmilitaryaddon",
+    "SalvageWorks",
+    "SandboxSettings",
+    "SimpleContextMenuIcons",
+    "SitReadFaster",
+    "SkillBookExpansionB42",
+    "SkillCraftBoostB42",
+    "SLBatteryPack",
+    "SMBStreetNames",
+    "Snowman",
+    "SPNCCDetails",
+    "SporchiTreeSeeds",
+    "StandardizedVehicleUpgrades3Core",
+    "StarlitLibrary",
+    "StaticObjectControl",
+    "Survival_Diaries",
+    "SurvivalDiariesB4219Fix",
+    "TacticalFlashlightAnimationB42",
+    "TakeABathAndShowerNew",
+    "TakeMoreBricks",
+    "TerziMasasi_TWA",
+    "TerziMasasi_VGE",
+    "TerziMasasi_VOE",
+    "TheyKnewContinued_AZBP",
+    "TheyKnewContinued_ZVV",
+    "tofmodoptionsfix",
+    "TooltipLib",
+    "TotalWeightRebalance",
+    "twistcamping",
+    "twistdufflebag",
+    "twistdufflebag_authenticz",
+    "twistimso",
+    "twistonfireisboring",
+    "twistrecovery",
+    "twisttool",
+    "TwoWeaponsOnBack",
+    "UnclearEatStackButton",
+    "undying_optimizer",
+    "vac_mod_b42_19",
+    "vac_transplant_crop",
+    "VB_DaysGone_Counter",
+    "VehicleGroundGuard",
+    "VehicleTrunkCraftingSurface",
+    "ViewpointAdvancedThrowables",
+    "ViewpointALife",
+    "ViewpointBloodFX",
+    "ViewpointBodycam",
+    "ViewpointFences3D",
+    "ViewpointFreeAim",
+    "ViewpointGoMGunplayPatch",
+    "GunsOfMarz",
+    "ViewpointOfMarz",
+    "ViewpointPZOCompatibility",
+    "ViewpointRadialCursor",
+    "ViewpointRealisticGunSmoke",
+    "ViewpointRollingHills",
+    "ViewpointTrueBallistics",
+    "ViewpointVehicleTopSpeed",
+    "VisibleHelicopterEvent",
+    "VisibleVehicleCorpses",
+    "VisibleVehicleCorpsesCore",
+    "VisibleVehicleCorpsesMZ",
+    "VisibleVehicleCorpsesVanilla",
+    "VMZNEW",
+    "VSUIKI5",
+    "VVA_cullseats",
+    "VVA_snapDoors",
+    "WasherRags",
+    "WildMaker",
+    "WireToNails42",
+    "WorkingClayPot",
+    "XCarDismantle",
+    "xPhoneSoundPack",
+    "YAPZLib",
+    "YeastCultivationB42",
+    "ZDVTBCompat",
+    "ZeroWeightKeys_B42",
+    "ZomboidRichPresence",
+    "ZVirusVaccine42BETA",
+    "CompanionDogs",
+    "CompanionCat",
+    "CompanionDogsDoberman",
+    "CompanionDogsLabrador",
+    "CompanionDogsMalinois",
+    "CVI",
+    "CVLS",
+    "DetailedModelsGloves",
+    "HydeCoBeavers",
+    "HydeCoFrogs",
+    "HydeCoSquirrels",
+    "JoesBags",
+    "KnoxInventoryBeta",
+    "LiveWristwatch",
+    "MilitaryPonchosRELOADED",
+    "PeixesBRExpansion",
+    "PZCrossbows",
+    "PZMagPouches",
+    "RealisticBackpacksB42",
+    "SVRPClassicBows",
+    "TombBodyCompat",
+    "TombWardrobeALT",
+    "VanillaGearExpanded",
+    "VanillaOutfitsExpanded",
+    "VisibleHolsterBelt",
+    "VisibleHolsterBeltTomb",
+    "1299328280/ToadTraits",
+    "AfterTheBeep",
+    "AuDmodCanRepairDoorsB42",
+    "BB4213_Achievements",
+    "BloodyWounds",
+    "CamRecorder",
+    "Chinook",
+    "ClothingLine",
+    "DirtyHands",
+    "ElyonLib",
+    "EURY_ANIMALCARE",
+    "FightZ",
+    "flipvehicleplustrailer",
+    "FunctionalAppliances2",
+    "FunctionalGutters",
+    "GunToolKitMod",
+    "HydeCoBees",
+    "HydeCoOrchard",
+    "HydeCoUnderGround",
+    "ItIsOfInterestToMe",
+    "Ivmakk_MilkThemAll",
+    "KafeenasCannabisB42",
+    "KeyGlowB42",
+    "KRSolarOS",
+    "LastCupCoffee",
+    "LifestyleInstrumentsOnly",
+    "LivestockPanelPlus",
+    "MeatCookingLevels",
+    "ModLoadOrderSorterExtension",
+    "ModManagerExtension",
+    "ModManagerExtensionZB",
+    "MPOptimizer",
+    "N3WOMapOverhaul",
+    "Neat_Building",
+    "NeatCrafting_ShowAllRecipes_Addon",
+    "NeatLockpicking",
+    "NeatUI_CharacterInfo",
+    "NeatUI_Mechanics",
+    "NeatUI_XPDrop",
+    "NeoiBracingStance",
+    "NeoiRealisticRecoil",
+    "NeoiStorm",
+    "OldPoint",
+    "PalmPilots",
+    "PixelStrikeIndicator",
+    "PK42Psychopath",
+    "ProjectALifeJimmy",
+    "ProjectRPGExpanded",
+    "ProjectWriting",
+    "PropaneExchangeCabinet",
+    "PZCustomIntros",
+    "Railroader",
+    "RealisticDash",
+    "RealisticVehicleMechanics",
+    "ReloadAllAmmo",
+    "stanks_suicide",
+    "SurvivorQuirks",
+    "TDS_IDCards",
+    "TheyKnewContinued",
+    "TrueSmoking",
+    "twistbettercharacterinfo",
+    "twistdwimc",
+    "twistonfirebetterfishing",
+    "twisttrapping",
+    "twisttrappingvanilla",
+    "UH1",
+    "VB_CommonSense",
+    "VehicleSafety",
+    "ViewpointWorkingTVs",
+    "ZombieBloodCamouflage",
+    "ZomboidDrugzz",
+    "1299328280/ToadTraitsDisablePrepared",
+    "1299328280/ToadTraitsDisableSpec",
+    "AddSlopFacesNeckFixTombBodyTexNUDE",
+    "AnimalBarns",
+    "B42Horticulture",
+    "B42Survival",
+    "BabyAnimalFood",
+    "BadSadsOutbreakSmokers",
+    "UnofficialMappersCommunityTilePack",
+    "BarricadesRebuilt",
+    "BartenderCocktails",
+    "batman_TimberChainsaw",
+    "BetterFireExtinguishers",
+    "BicycleMod",
+    "CaffeineMakesSense",
+    "CarRoofFix",
+    "CasualtiesUndead",
+    "cctvbase",
+    "CHFatTallowSoap",
+    "CompanionCatAdditionalBreed",
+    "CompostFromVegetation",
+    "CutThatTree",
+    "DCI",
+    "Dry&Cure",
+    "dustinguished_cleaning_wipes",
+    "EFzFWorkbench",
+    "EFZWeaponStand",
+    "electronicdoorlock",
+    "ExtendedBurnTreatment",
+    "FittedBarricades",
+    "FittedSheets",
+    "FreshBoxPortions",
+    "FunctionalCarLift",
+    "FunctionalCarWash",
+    "GasPumpIndicator",
+    "GetSaltFromSaltLicks",
+    "GrapplingRope",
+    "GraveIntentions",
+    "GRM-MyOwnWell",
+    "GunsOfMarzRetextured",
+    "GunsOfYor",
+    "HandsOnInteractionsVP",
+    "HandsOnViewpointCamera",
+    "HBAmmoCraft",
+    "HDsGasBurner",
+    "ImmersiveLore",
+    "ImprovisedSilencers",
+    "Injured",
+    "InspectYourWeapon",
+    "InspectYourWeaponViewpoint",
+    "InteractiveTailoring",
+    "ItemCondition_KingEJ",
+    "JoesPowerStations",
+    "JullesPortableLadders",
+    "JumboStumpsDoneRight",
+    "JumperCables",
+    "KickScooterMod",
+    "KnoxAntidote",
+    "KnoxMycology",
+    "KnoxWeatherReceiver",
+    "KnoxWildlife",
+    "KRSolarOSFuel",
+    "KRSolarOSLights",
+    "LEDFlashlight",
+    "LevelFurniture",
+    "LimitedPropaneSupply",
+    "LockInteriors",
+    "MakeScrews",
+    "MaskToggleUI",
+    "MassiveMilitaryContainer",
+    "melos_tiles_for_miles_pack",
+    "MetalSpearB42",
+    "MissingSkillBooks",
+    "ModLoadOrderSorterExtensionZB",
+    "MoreDamagedObjects",
+    "Mulch",
+    "MZInteriorsPetyarbuilt",
+    "MZInteriorsSteering",
+    "NightVisionChucked",
+    "OptionsSearch",
+    "OxyRefill",
+    "PAR",
+    "PhobosChemistryPathways",
+    "PNV",
+    "PROJECTRVInterior42",
+    "ProjectRVInteriorRebase",
+    "ProjectRVInteriorRebaseExpansion1",
+    "ProjectRVInteriorRebaseExpansion2",
+    "ProjectRVInteriorRebaseMilitaryExpansion1",
+    "ProjectViewpointADS",
+    "ProjectViewpointStars",
+    "PVADSViewpointFix",
+    "PZMagReload",
+    "PZVoxelStudioViewpoint",
+    "RCMilitaryTentsMod",
+    "RealLimbs",
+    "RealVending",
+    "RedbullSlobodskoy",
+    "RoadHeadlightsLocal",
+    "ServingPlates42",
+    "SimpleSuppressors",
+    "Siowar_distiller",
+    "SkateboardMod",
+    "SkillRecoveryJournal",
+    "SmartTextureLeakFix",
+    "SnackTime89",
+    "SolarFloodlight",
+    "StackableChairs",
+    "StandardizedVehicleUpgrades3V",
+    "SubmarineZR1Alternative",
+    "SuporteFuzis",
+    "SurvivorBriefing",
+    "TaintedWaterIsBad",
+    "TedFoodExpansion",
+    "TerziMasasi",
+    "TienCoolers",
+    "Tuna_GunRacks",
+    "Tuna_EquipmentRacks",
+    "UH1Viewpoint",
+    "UnifiedCarts",
+    "UsefulPallets",
+    "VanillaVehiclesAnimated",
+    "VanillaVehiclesAnimated_SVU",
+    "ViewpointDeathCam",
+    "ViewpointEmissiveEyes",
+    "ViewpointHorseSolid",
+    "ViewpointImmersiveMap",
+    "ViewpointImmersiveWeathers",
+    "ViewpointVanillaSteering",
+    "ViewpointVehicleInteriorFix",
+    "ViewpointVisibleLoot",
+    "VisibleVehicleCouplingB42",
+    "VLS-ISO-VP",
+    "VP3DBase",
+    "VRAMSteady",
+    "VVA_transparentWindows",
+    "VVCViewpoint",
+    "waterpipes",
+    "waterpipesviewpoint",
+    "Werkzeuggurtel",
+    "xPhone",
+    "ZGlassCutter",
+    "ZombiMZInteriorsBridge",
+    "ZomboTester"
+  ],
+  "mods": [
+    {
+      "id": "ModLoadOrderSorter_b42",
+      "name": "Mod Load Order Sorter [b42]",
+      "source": "workshop",
+      "workshop": "3423660713"
+    },
+    {
+      "id": "ModManager",
+      "name": "[B42] Mod Manager (Legacy)",
+      "source": "workshop",
+      "workshop": "3567084868"
+    },
+    {
+      "id": "ATakeABathAndShowerDepthMap",
+      "name": "Take A Bath And Shower: DepthMap fix",
+      "source": "workshop",
+      "workshop": "3592172476"
+    },
+    {
+      "id": "NeoiUltimateFPS",
+      "name": "Neoi - Ultimate FPS",
+      "source": "workshop",
+      "workshop": "3850063946"
+    },
+    {
+      "id": "CarryingCapacityTweakB42",
+      "name": "Carrying Capacity Tweak B42+MP",
+      "source": "workshop",
+      "workshop": "3634740886"
+    },
+    {
+      "id": "HBVCEFb42",
+      "name": "Hot Brass - Visible Casing Ejection Framework [B42.15]",
+      "source": "workshop",
+      "workshop": "3610677934"
+    },
+    {
+      "id": "Horse",
+      "name": "Horse Mod",
+      "source": "workshop",
+      "workshop": "3661336777"
+    },
+    {
+      "id": "HorseUtilityAddon",
+      "name": "Horse Utility Add-on",
+      "source": "workshop",
+      "workshop": "3784003967"
+    },
+    {
+      "id": "LIF",
+      "name": "Location Identifier Framework",
+      "source": "workshop",
+      "workshop": "3473144811"
+    },
+    {
+      "id": "LivingBooksFramework",
+      "name": "Living Books Framework",
+      "source": "workshop",
+      "workshop": "3768770868"
+    },
+    {
+      "id": "MoodleFramework",
+      "name": "MoodleFramework",
+      "source": "workshop",
+      "workshop": "3396446795"
+    },
+    {
+      "id": "NeatUI_Framework",
+      "name": "NeatUI_Framework",
+      "source": "workshop",
+      "workshop": "3508537032"
+    },
+    {
+      "id": "RCStructureFramework",
+      "name": "RC Structure Framework",
+      "source": "workshop",
+      "workshop": "3718883428"
+    },
+    {
+      "id": "restore_utilities",
+      "name": "Restore Utilities - B42 Beta",
+      "source": "workshop",
+      "workshop": "3409422147"
+    },
+    {
+      "id": "restore_utilities_AiwRL",
+      "name": "Restore Utilities Submod - Automatic in-world repair locations",
+      "source": "workshop",
+      "workshop": "3409422147"
+    },
+    {
+      "id": "UnifiedCarryWeightFramework",
+      "name": "Unified Carry Weight Framework",
+      "source": "workshop",
+      "workshop": "3682045254"
+    },
+    {
+      "id": "ETO_P",
+      "name": "Every Texture Optimized: Maximum Performance",
+      "source": "workshop",
+      "workshop": "3119788162"
+    },
+    {
+      "id": "TombBodyTexNUDE",
+      "name": "Tomb's Player Body - Textures [NUDE]",
+      "source": "workshop",
+      "workshop": "3429790870"
+    },
+    {
+      "id": "AuthenticZBackpacks+",
+      "name": "Authentic Z - Backpacks+",
+      "source": "workshop",
+      "workshop": "2335368829"
+    },
+    {
+      "id": "bigbearlake42",
+      "name": "Big Bear Lake",
+      "source": "workshop",
+      "workshop": "3816175183"
+    },
+    {
+      "id": "Constown42",
+      "name": "Constown B42",
+      "source": "workshop",
+      "workshop": "3480990544"
+    },
+    {
+      "id": "MountCrowCityVanilla",
+      "name": "Mount Crow City: Vanilla (B42)",
+      "source": "workshop",
+      "workshop": "3500846812"
+    },
+    {
+      "id": "NellisAFB",
+      "name": "Nellis Air Force Base",
+      "source": "workshop",
+      "workshop": "3783433804"
+    },
+    {
+      "id": "OtrB42",
+      "name": "Over the River [B42] (跨海大桥城市)",
+      "source": "workshop",
+      "workshop": "3820936959"
+    },
+    {
+      "id": "PIE42",
+      "name": "PIE42-v027-2025-06",
+      "source": "workshop",
+      "workshop": "3507117617"
+    },
+    {
+      "id": "RaccoonCityB42",
+      "name": "RaccoonCityB42",
+      "source": "workshop",
+      "workshop": "3388468313"
+    },
+    {
+      "id": "RavenCreekB42",
+      "name": "Raven Creek B42",
+      "source": "workshop",
+      "workshop": "3484263516"
+    },
+    {
+      "id": "SZ_Bunker_3",
+      "name": "[B42] SZ Bunker 3 (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_Checkpoint1",
+      "name": "[B42] SZ Checkpoint 1 (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_Checkpoint5",
+      "name": "[B42] SZ Checkpoint 5 (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_Checkpoint8",
+      "name": "[B42] SZ Checkpoint 8 (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_Louisville_Military_Complex",
+      "name": "[B42] SZ Louisville Military Complex (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_MarchRidge_ResearchFacility",
+      "name": "[B42] SZ Marchridge Research Facility (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_Muldraugh_Traindepot_EVAC",
+      "name": "[B42] SZ Muldraugh Traindepot EVAC (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_MuldraughCrossroads_Checkpoint",
+      "name": "[B42] SZ Muldraugh Crossroads Checkpoint (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_North_Checkpoint",
+      "name": "[B42] SZ North Checkpoint (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_Riverside_Checkpoint_1",
+      "name": "[B42] SZ Riverside Checkpoint 1 (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_Riverside_Checkpoint_2",
+      "name": "[B42] SZ Riverside Checkpoint 2 (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_The_Mall",
+      "name": "[B42] SZ The Mall (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "SZ_Westpoint_Bridge_Checkpoint",
+      "name": "[B42] SZ Westpoint Bridge Checkpoint (MAP)",
+      "source": "workshop",
+      "workshop": "3733167464"
+    },
+    {
+      "id": "VilaZMap",
+      "name": "Vila Z",
+      "source": "workshop",
+      "workshop": "3524981481"
+    },
+    {
+      "id": "damnlib",
+      "name": "that DAMN Library",
+      "source": "workshop",
+      "workshop": "3171167894"
+    },
+    {
+      "id": "04dodgeRam",
+      "name": "'04 Dodge RAM",
+      "source": "workshop",
+      "workshop": "3846879111"
+    },
+    {
+      "id": "67gt500",
+      "name": "'67 Shelby GT500 + Eleanor",
+      "source": "workshop",
+      "workshop": "3026723485"
+    },
+    {
+      "id": "68firebird",
+      "name": "'68 Pontiac Firebird",
+      "source": "workshop",
+      "workshop": "3258343790"
+    },
+    {
+      "id": "70barracuda",
+      "name": "'70 Plymouth Barracuda",
+      "source": "workshop",
+      "workshop": "2913633066"
+    },
+    {
+      "id": "70dodge",
+      "name": "'70 Dodge Challenger",
+      "source": "workshop",
+      "workshop": "2873290424"
+    },
+    {
+      "id": "70roadRunner",
+      "name": "'70 Plymouth Road Runner",
+      "source": "workshop",
+      "workshop": "3642935062"
+    },
+    {
+      "id": "74amgeneralM151A2",
+      "name": "'74 AM General M151A2 MUTT",
+      "source": "workshop",
+      "workshop": "2785549133"
+    },
+    {
+      "id": "74amgeneralM151A2extra",
+      "name": "'74 AM General M151A2 MUTT Extra Textures",
+      "source": "workshop",
+      "workshop": "2785549133"
+    },
+    {
+      "id": "77firebird",
+      "name": "'77 Pontiac Firebird",
+      "source": "workshop",
+      "workshop": "3346905070"
+    },
+    {
+      "id": "78amgeneralM35A2",
+      "name": "'78 AM General M35 Series Trucks",
+      "source": "workshop",
+      "workshop": "2799152995"
+    },
+    {
+      "id": "78amgeneralM35A2extra",
+      "name": "'78 AM General M35 Series Trucks Extra Textures",
+      "source": "workshop",
+      "workshop": "2799152995"
+    },
+    {
+      "id": "78amgeneralM49A2C",
+      "name": "'78 AM General M49A2C",
+      "source": "workshop",
+      "workshop": "2799152995"
+    },
+    {
+      "id": "78amgeneralM50A3",
+      "name": "'78 AM General M50A3 Water Tanker",
+      "source": "workshop",
+      "workshop": "2799152995"
+    },
+    {
+      "id": "78amgeneralM62",
+      "name": "'78 AM General M62 Wrecker",
+      "source": "workshop",
+      "workshop": "2799152995"
+    },
+    {
+      "id": "78lamboCountach",
+      "name": "'78 Lamborghini Countach",
+      "source": "workshop",
+      "workshop": "3726526329"
+    },
+    {
+      "id": "80manKat1",
+      "name": "'80 MAN KAT1",
+      "source": "workshop",
+      "workshop": "3248388837"
+    },
+    {
+      "id": "82jeepJ10",
+      "name": "'82 Jeep J10",
+      "source": "workshop",
+      "workshop": "2886832257"
+    },
+    {
+      "id": "82jeepJ10t",
+      "name": "'82 Jeep J10 Mellow Yellow",
+      "source": "workshop",
+      "workshop": "2886832257"
+    },
+    {
+      "id": "82oshkoshM911",
+      "name": "'82 Oshkosh M911",
+      "source": "workshop",
+      "workshop": "2618213077"
+    },
+    {
+      "id": "82porsche911",
+      "name": "'82 Porsche 911",
+      "source": "workshop",
+      "workshop": "3379334330"
+    },
+    {
+      "id": "83amgeneralM923",
+      "name": "'83 AM General M923 Hillbilly",
+      "source": "workshop",
+      "workshop": "2811383142"
+    },
+    {
+      "id": "83amgeneralM923extra",
+      "name": "'83 AM General M923 Hillbilly Extra Textures",
+      "source": "workshop",
+      "workshop": "2811383142"
+    },
+    {
+      "id": "83gmcGseriesVans",
+      "name": "'83 GMC G-Series Vans",
+      "source": "workshop",
+      "workshop": "3799732653"
+    },
+    {
+      "id": "83gmcVanduraATeam",
+      "name": "'83 GMC Vandura A-Team Van",
+      "source": "workshop",
+      "workshop": "3799732653"
+    },
+    {
+      "id": "86chevyCUCV",
+      "name": "'86 Chevrolet CUCVs + M101A2 Trailer",
+      "source": "workshop",
+      "workshop": "3428008364"
+    },
+    {
+      "id": "86fordE150",
+      "name": "'86 Ford Econoline E150",
+      "source": "workshop",
+      "workshop": "2870394916"
+    },
+    {
+      "id": "86fordE150dnd",
+      "name": "'86 Ford Econoline E150 Mutt Cutts van",
+      "source": "workshop",
+      "workshop": "2870394916"
+    },
+    {
+      "id": "86fordE150expanded",
+      "name": "'86 Ford Econoline E150 Expanded",
+      "source": "workshop",
+      "workshop": "2870394916"
+    },
+    {
+      "id": "86fordE150mm",
+      "name": "'86 Ford Econoline E150 Mystery Machine",
+      "source": "workshop",
+      "workshop": "2870394916"
+    },
+    {
+      "id": "86fordE150pd",
+      "name": "'86 Ford Econoline E150 Payday Escape Van",
+      "source": "workshop",
+      "workshop": "2870394916"
+    },
+    {
+      "id": "86oshkoshP19A",
+      "name": "'86 Oshkosh P19A + Military Trailers",
+      "source": "workshop",
+      "workshop": "2566953935"
+    },
+    {
+      "id": "87fordB700",
+      "name": "'87 Ford B700/F700 Trucks",
+      "source": "workshop",
+      "workshop": "3110911330"
+    },
+    {
+      "id": "87fordF700ArmoredPartsCompatibility",
+      "name": "87 Ford F700 Armored Parts Compatibility",
+      "source": "workshop",
+      "workshop": "3774304190"
+    },
+    {
+      "id": "89fordBronco",
+      "name": "'89 Ford Bronco",
+      "source": "workshop",
+      "workshop": "2886833398"
+    },
+    {
+      "id": "90fordF350ambulance",
+      "name": "'90 Ford F350 Ambulance Type 1",
+      "source": "workshop",
+      "workshop": "2952802178"
+    },
+    {
+      "id": "91range",
+      "name": "'91 RANGE ROVER Classic",
+      "source": "workshop",
+      "workshop": "2409333430"
+    },
+    {
+      "id": "92amgeneralM998",
+      "name": "'92 AM General M998 + M101A3 Trailer",
+      "source": "workshop",
+      "workshop": "2642541073"
+    },
+    {
+      "id": "92amgeneralM998extra",
+      "name": "'92 AM General M998 + M101A3 Trailer Extra Textures",
+      "source": "workshop",
+      "workshop": "2642541073"
+    },
+    {
+      "id": "92fordCVPI",
+      "name": "'92 Ford Crown Victoria Police Interceptor",
+      "source": "workshop",
+      "workshop": "2962175696"
+    },
+    {
+      "id": "92nissanGTR",
+      "name": "'92 NISSAN Skyline GT-R (R32)",
+      "source": "workshop",
+      "workshop": "2846036306"
+    },
+    {
+      "id": "93mustangSSP",
+      "name": "'93 Ford Mustang",
+      "source": "workshop",
+      "workshop": "3001592312"
+    },
+    {
+      "id": "[B42] 815Tatra",
+      "name": "[B42] Tatra_815",
+      "source": "workshop",
+      "workshop": "3404869345"
+    },
+    {
+      "id": "tsarslib",
+      "name": "Tsar's Common Library",
+      "source": "workshop",
+      "workshop": "3402491515"
+    },
+    {
+      "id": "[B42] Tatrapan",
+      "name": "[B42] Tatrapan",
+      "source": "workshop",
+      "workshop": "3402789975"
+    },
+    {
+      "id": "AMGeneralTankerFunctionality",
+      "name": "AM General Tanker Functionality",
+      "source": "workshop",
+      "workshop": "3790021065"
+    },
+    {
+      "id": "ATT_Hauler",
+      "name": "Autotsar Trailers - Hauler v.1.01 [B42]",
+      "source": "workshop",
+      "workshop": "3412003257"
+    },
+    {
+      "id": "autotsartrailers",
+      "name": "Autotsar Trailers",
+      "source": "workshop",
+      "workshop": "3402493701"
+    },
+    {
+      "id": "B42FRUsedCarsAnimAlpha",
+      "name": "Filibuster Rhymes' Certified Used Cars!",
+      "source": "workshop",
+      "workshop": "3683878228"
+    },
+    {
+      "id": "CarFixVVA",
+      "name": "CarFix - VVA Door Animations Patch",
+      "source": "workshop",
+      "workshop": "3841545642"
+    },
+    {
+      "id": "damnlibGlass",
+      "name": "that DAMN Glass",
+      "source": "workshop",
+      "workshop": "3171167894"
+    },
+    {
+      "id": "DotolWaterTankTrucks",
+      "name": "Dotol's Water Tank Trucks [Build 42]",
+      "source": "workshop",
+      "workshop": "3753313963"
+    },
+    {
+      "id": "DotolWaterTankTrucks_KI5_Addon",
+      "name": "Dotol's Water Tank Trucks - KI5 '82 Oshkosh M911 Addon [Build 42]",
+      "source": "workshop",
+      "workshop": "3753313963"
+    },
+    {
+      "id": "DotolWaterTankTrucks_KI5_M50A3_Addon",
+      "name": "Dotol's Water Tank Trucks - KI5 '78 AM General M50A3 Addon [Build 42]",
+      "source": "workshop",
+      "workshop": "3753313963"
+    },
+    {
+      "id": "FarmTrailer",
+      "name": "Farm Trailer",
+      "source": "workshop",
+      "workshop": "3826535986"
+    },
+    {
+      "id": "FBArmor",
+      "name": "Filibuster Rhymes' Used Armored Cars",
+      "source": "workshop",
+      "workshop": "3428748762"
+    },
+    {
+      "id": "fhqMotoriousZone",
+      "name": "fhqwhgads' Motorious Zone Vehicle Pack",
+      "source": "workshop",
+      "workshop": "2791656602"
+    },
+    {
+      "id": "fhqMotoriousZoneRealNames",
+      "name": "fhqwhgads' Motorious Zone Vehicle Pack - Real Names Addon",
+      "source": "workshop",
+      "workshop": "2791656602"
+    },
+    {
+      "id": "FoldThoseRearSeats",
+      "name": "Fold Those Rear Seats! (Vanilla Vehicles + KI5 Support)",
+      "source": "workshop",
+      "workshop": "3830233194"
+    },
+    {
+      "id": "isoContainers",
+      "name": "Containers!",
+      "source": "workshop",
+      "workshop": "2625625421"
+    },
+    {
+      "id": "JullesLiquidTankers",
+      "name": "Julles Tanker Trucks - Transport Liquids!",
+      "source": "workshop",
+      "workshop": "3833260073"
+    },
+    {
+      "id": "KI5campers",
+      "name": "Campers!",
+      "source": "workshop",
+      "workshop": "3670064951"
+    },
+    {
+      "id": "KI5trailers",
+      "name": "Trailers!",
+      "source": "workshop",
+      "workshop": "3330403100"
+    },
+    {
+      "id": "Lada2107Survivor",
+      "name": "Lada 2107 Survivor (VAZ-2107)",
+      "source": "workshop",
+      "workshop": "3808240737"
+    },
+    {
+      "id": "LV200Airliner",
+      "name": "[RKC]BOEING 737-200 / RV-HOPE",
+      "source": "workshop",
+      "workshop": "3824463369"
+    },
+    {
+      "id": "LV93BusinessJet",
+      "name": "[RKC]LV-93 Business Jet (Based on Learjet 60) - Flyable Airplane",
+      "source": "workshop",
+      "workshop": "3822736890"
+    },
+    {
+      "id": "MZInteriors",
+      "name": "Motorious Zone Interiors",
+      "source": "workshop",
+      "workshop": "3826175971"
+    },
+    {
+      "id": "ProjectALifeNPCs",
+      "name": "Project A-Life [ALIFE NPCS]",
+      "source": "workshop",
+      "workshop": "3803984183"
+    },
+    {
+      "id": "Rottten_69Min",
+      "name": "'Rottten 69Min",
+      "source": "workshop",
+      "workshop": "3667389218"
+    },
+    {
+      "id": "rSemiTruck",
+      "name": "W900 Semi-Truck",
+      "source": "workshop",
+      "workshop": "3409472393"
+    },
+    {
+      "id": "rSemiTruckhM911",
+      "name": "W900 Semi-Truck - Oshkosh compatibility patch",
+      "source": "workshop",
+      "workshop": "3409472393"
+    },
+    {
+      "id": "RVTrailerTypeB42",
+      "name": "Fifth-Wheel RV Trailer [B42]",
+      "source": "workshop",
+      "workshop": "3775310562"
+    },
+    {
+      "id": "Swatpack_by_Slobodskoy",
+      "name": "Swatpack",
+      "source": "workshop",
+      "workshop": "3774820554"
+    },
+    {
+      "id": "ViewpointInteriors",
+      "name": "Viewpoint Vehicle Interiors",
+      "source": "workshop",
+      "workshop": "3826550325"
+    },
+    {
+      "id": "ViewpointVehicleFixes",
+      "name": "Viewpoint Vehicle Interior & Window Fixes",
+      "source": "workshop",
+      "workshop": "3841545642"
+    },
+    {
+      "id": "VVA_PikamyDelight",
+      "name": "Vanilla Vehicles Animated: Pikamy's Delighter",
+      "source": "workshop",
+      "workshop": "3281755175"
+    },
+    {
+      "id": "Wingsmith",
+      "name": "[RKC]WINGSMITH Aircraft",
+      "source": "workshop",
+      "workshop": "3822736282"
+    },
+    {
+      "id": "1970WHITEFREIGHTLINERCOE",
+      "name": "1970 White Freightliner COE [B42]",
+      "source": "workshop",
+      "workshop": "3409946507"
+    },
+    {
+      "id": "AccessorySkillBonuses",
+      "name": "Accessory Skill Bonuses",
+      "source": "workshop",
+      "workshop": "3768214171"
+    },
+    {
+      "id": "SPNCC",
+      "name": "Spongie's Character Customisation",
+      "source": "workshop",
+      "workshop": "3414634809"
+    },
+    {
+      "id": "TombBody",
+      "name": "Tomb's Player Body",
+      "source": "workshop",
+      "workshop": "3429790870"
+    },
+    {
+      "id": "TombBodyCustom",
+      "name": "Tomb's Player Body - [Customisation]",
+      "source": "workshop",
+      "workshop": "3429790870"
+    },
+    {
+      "id": "AddSlopFaces",
+      "name": "Add Slop Faces",
+      "source": "workshop",
+      "workshop": "3810889791"
+    },
+    {
+      "id": "AddSlopFacesMale",
+      "name": "Add Slop Faces - Male",
+      "source": "workshop",
+      "workshop": "3810889791"
+    },
+    {
+      "id": "alicesWeaponSling",
+      "name": "Alice's Weapon Sling",
+      "source": "workshop",
+      "workshop": "3775549570"
+    },
+    {
+      "id": "alicesWeaponSlingRadialMenu",
+      "name": "Alice's Weapon Sling - Radial Menu [ADDON]",
+      "source": "workshop",
+      "workshop": "3775549570"
+    },
+    {
+      "id": "ALifeNpcMap",
+      "name": "A-Life NPCs on Map",
+      "source": "workshop",
+      "workshop": "3809068618"
+    },
+    {
+      "id": "AmmoLootDropB42",
+      "name": "Ammo Loot Drop · Zombies Drop Ammo B42",
+      "source": "workshop",
+      "workshop": "3389050623"
+    },
+    {
+      "id": "AmmoLootDropBox",
+      "name": "Ammo Loot Drop · Zombies Drop Ammo Box B42",
+      "source": "workshop",
+      "workshop": "3389050623"
+    },
+    {
+      "id": "AmmoLootDropGunsOfMarzB42",
+      "name": "Ammo Loot Drop · Zombies Drop ·:·:· Guns of Marz ·:·:· Ammo B42",
+      "source": "workshop",
+      "workshop": "3779551393"
+    },
+    {
+      "id": "AmmoLootDropGunsOfMarzB42Box",
+      "name": "Ammo Loot Drop · Zombies Drop ·:·:· Guns of Marz ·:·:· Ammo Box B42",
+      "source": "workshop",
+      "workshop": "3779551393"
+    },
+    {
+      "id": "AmmoLootDropGunsOfMarzB42Magazine",
+      "name": "Ammo Loot Drop · Zombies Drop ·:·:· Guns of Marz ·:·:· Magazines B42",
+      "source": "workshop",
+      "workshop": "3779551393"
+    },
+    {
+      "id": "AmmoLootDropGunsOfMarzB42Weapon",
+      "name": "Ammo Loot Drop · Zombies Drop ·:·:· Guns of Marz ·:·:· Weapons B42",
+      "source": "workshop",
+      "workshop": "3779551393"
+    },
+    {
+      "id": "AmmoLootDropMagazine",
+      "name": "Ammo Loot Drop · Zombies Drop Magazines B42",
+      "source": "workshop",
+      "workshop": "3389050623"
+    },
+    {
+      "id": "AmmoLootDropWeapon",
+      "name": "Ammo Loot Drop · Zombies Drop Weapons B42",
+      "source": "workshop",
+      "workshop": "3389050623"
+    },
+    {
+      "id": "AnimalCrates",
+      "name": "Animal Crates",
+      "source": "workshop",
+      "workshop": "3806526710"
+    },
+    {
+      "id": "AnimalCratesCompanionSupport",
+      "name": "Animal Crates - Companion Support",
+      "source": "workshop",
+      "workshop": "3806526710"
+    },
+    {
+      "id": "animaldungtocompostb42",
+      "name": "Animal Dung To Compost",
+      "source": "workshop",
+      "workshop": "3644005743"
+    },
+    {
+      "id": "ArcadiaSpriteConfigCompat_B42",
+      "name": "Arcadia SpriteConfig Compatibility Patch [B42] - 1.9.8 Compatibility",
+      "source": "workshop",
+      "workshop": "3782457233"
+    },
+    {
+      "id": "ARMOR_WEARING_SKILL",
+      "name": "Armor Wearing Skill",
+      "source": "workshop",
+      "workshop": "3776014508"
+    },
+    {
+      "id": "ATA_Petyarbuilt",
+      "name": "Autotsar Tuning Atelier - Petyarbuilt 379 [B42]",
+      "source": "workshop",
+      "workshop": "3403314193"
+    },
+    {
+      "id": "AuDmodBetterHeadSmashSoundsB42",
+      "name": "AuDmod Better Head Smash Sounds B42",
+      "source": "workshop",
+      "workshop": "3782609540"
+    },
+    {
+      "id": "AuDmodDismantleElectronicSoundB42",
+      "name": "AuDmod Dismantle Electronic Sound B42",
+      "source": "workshop",
+      "workshop": "3782611959"
+    },
+    {
+      "id": "AuDmodMechanicSoundB42",
+      "name": "AuDmod Mechanic Sound B42",
+      "source": "workshop",
+      "workshop": "3782604022"
+    },
+    {
+      "id": "AuDmodTransferItemsSoundsB42",
+      "name": "AuDmod Transfer Items Sounds B42",
+      "source": "workshop",
+      "workshop": "3782616391"
+    },
+    {
+      "id": "AuDmodTrueAlertSoundsB42",
+      "name": "AuDmod True Alert Sounds B42",
+      "source": "workshop",
+      "workshop": "3782615823"
+    },
+    {
+      "id": "AutoFPS60",
+      "name": "AutoFPS60",
+      "source": "workshop",
+      "workshop": "3850068016"
+    },
+    {
+      "id": "AutoKeyRing",
+      "name": "Auto Key Rings B42.20",
+      "source": "workshop",
+      "workshop": "3765689485"
+    },
+    {
+      "id": "AutomaticRefuelingB42",
+      "name": "Automatic Refueling",
+      "source": "workshop",
+      "workshop": "3632134603"
+    },
+    {
+      "id": "B42_FIX_KI5_Hood_Trunk_and_etc",
+      "name": "[Fix]B42 KI5 Vehicle repairing 42.20.x",
+      "source": "workshop",
+      "workshop": "3782893590"
+    },
+    {
+      "id": "B42CDRH",
+      "name": "B42 Comfortable Drying Rack Handling",
+      "source": "workshop",
+      "workshop": "3800366689"
+    },
+    {
+      "id": "BalaclavaSlot",
+      "name": "Balaclava Slot",
+      "source": "workshop",
+      "workshop": "3789234614"
+    },
+    {
+      "id": "BarricadeTheDoor",
+      "name": "Barricade The Door",
+      "source": "workshop",
+      "workshop": "3807705597"
+    },
+    {
+      "id": "BetterStomp",
+      "name": "BetterStomp",
+      "source": "workshop",
+      "workshop": "3727409083"
+    },
+    {
+      "id": "Bigsalt",
+      "name": "Big Size Spice",
+      "source": "workshop",
+      "workshop": "3788533156"
+    },
+    {
+      "id": "Bigsalt_Bigitem",
+      "name": "Big Size Spice : Big item Addon",
+      "source": "workshop",
+      "workshop": "3788533156"
+    },
+    {
+      "id": "Bigsalt_DriedFood",
+      "name": "Big Size Spice : Dried Food Addon",
+      "source": "workshop",
+      "workshop": "3788533156"
+    },
+    {
+      "id": "BreakBigRocks",
+      "name": "Break Big Rocks",
+      "source": "workshop",
+      "workshop": "3538602374"
+    },
+    {
+      "id": "BulletproofHelmet",
+      "name": "Military Bulletproof Helmet",
+      "source": "workshop",
+      "workshop": "3649759035"
+    },
+    {
+      "id": "CarEnterExitFix",
+      "name": "Vehicle Enter/Exit Fix",
+      "source": "workshop",
+      "workshop": "3785695033"
+    },
+    {
+      "id": "CaseinWoodGlueProductionB42",
+      "name": "Casein Wood Glue Production[B42]",
+      "source": "workshop",
+      "workshop": "3747889793"
+    },
+    {
+      "id": "CashForGas",
+      "name": "Cash For Gas",
+      "source": "workshop",
+      "workshop": "3734602170"
+    },
+    {
+      "id": "CDViewpointNameTags",
+      "name": "Companion Dogs 3D Fix [B42]",
+      "source": "workshop",
+      "workshop": "3825990309"
+    },
+    {
+      "id": "ChestRigWebbing",
+      "name": "Chest Rig Has Webbing",
+      "source": "workshop",
+      "workshop": "3784322163"
+    },
+    {
+      "id": "ChestRigWebbing_Dual_Slot",
+      "name": "Chest Rig Has Webbing - Dual Slot",
+      "source": "workshop",
+      "workshop": "3784322163"
+    },
+    {
+      "id": "CHRainWash",
+      "name": "CH Rain Wash",
+      "source": "workshop",
+      "workshop": "3781004551"
+    },
+    {
+      "id": "ChuckleberryFinnAlertSystem",
+      "name": "Mod Update and Alert System",
+      "source": "workshop",
+      "workshop": "3077900375"
+    },
+    {
+      "id": "ContainerCapacityIndicator",
+      "name": "Container Capacity Indicator",
+      "source": "workshop",
+      "workshop": "3789660055"
+    },
+    {
+      "id": "ContextMenuCleanup",
+      "name": "Context Menu Cleanup",
+      "source": "workshop",
+      "workshop": "3780688809"
+    },
+    {
+      "id": "ContextMenuIconsCore",
+      "name": "Context Menu Icons",
+      "source": "workshop",
+      "workshop": "3634921455"
+    },
+    {
+      "id": "Crawl",
+      "name": "Crawl",
+      "source": "workshop",
+      "workshop": "3389681552"
+    },
+    {
+      "id": "CrowbarScrewdriverEntry",
+      "name": "Crowbar & Screwdriver Entry",
+      "source": "workshop",
+      "workshop": "3770164353"
+    },
+    {
+      "id": "disinfectantcologne",
+      "name": "Disinfectant Cologne",
+      "source": "workshop",
+      "workshop": "2897649285"
+    },
+    {
+      "id": "DismantleAllElectronics",
+      "name": "Dismantle All Electronics",
+      "source": "workshop",
+      "workshop": "3776658529"
+    },
+    {
+      "id": "duffel_backpack",
+      "name": "Duffel & Backpack",
+      "source": "workshop",
+      "workshop": "3707195783"
+    },
+    {
+      "id": "dustinguished_bolt_cutters",
+      "name": "dustinguished bolt cutters",
+      "source": "workshop",
+      "workshop": "3671176591"
+    },
+    {
+      "id": "DynamicGearRattling",
+      "name": "Dynamic Gear Rattling",
+      "source": "workshop",
+      "workshop": "3808152720"
+    },
+    {
+      "id": "SWMG",
+      "name": "Gunworks-gang",
+      "source": "workshop",
+      "workshop": "3722064198"
+    },
+    {
+      "id": "ZombieBuddy",
+      "name": "ZombieBuddy",
+      "source": "workshop",
+      "workshop": "3619862853"
+    },
+    {
+      "id": "EscapeFromZomboidFirearms",
+      "name": "Escape From Zomboid Firearms",
+      "source": "workshop",
+      "workshop": "3824755284"
+    },
+    {
+      "id": "EFZ_HotBrass_Support",
+      "name": "[B42] EFZ - Hot Brass 物理抛壳支持",
+      "source": "workshop",
+      "workshop": "3846685630"
+    },
+    {
+      "id": "EFZGroundModels",
+      "name": "EFZ Zombie Loot Drop + Placement Fix",
+      "source": "workshop",
+      "workshop": "3825657232"
+    },
+    {
+      "id": "EFZPvadsBridge",
+      "name": "EFZ + Recoil & ADS Bridge",
+      "source": "workshop",
+      "workshop": "3827714676"
+    },
+    {
+      "id": "EinarAnimalHitboxes",
+      "name": "Animal Hitbox Fix - Viewpoint True Ballistics [B42]",
+      "source": "workshop",
+      "workshop": "3824718209"
+    },
+    {
+      "id": "errorMagnifier",
+      "name": "errorMagnifier",
+      "source": "workshop",
+      "workshop": "2896041179"
+    },
+    {
+      "id": "EvolvingTraitsWorld",
+      "name": "Evolving Traits World (ETW)",
+      "source": "workshop",
+      "workshop": "2914075159"
+    },
+    {
+      "id": "Expanded_Belt_B42",
+      "name": "Expanded Belt",
+      "source": "workshop",
+      "workshop": "3783401258"
+    },
+    {
+      "id": "FarmingQOL",
+      "name": "Farming QOL",
+      "source": "workshop",
+      "workshop": "3776415036"
+    },
+    {
+      "id": "FeedThatAnimal",
+      "name": "Feed That Animal!",
+      "source": "workshop",
+      "workshop": "3487450124"
+    },
+    {
+      "id": "FittedBarricadesViewpoint",
+      "name": "Fitted Barricades - Viewpoint 3D Patch",
+      "source": "workshop",
+      "workshop": "3845862269"
+    },
+    {
+      "id": "FittedSheetsViewpoint",
+      "name": "Fitted Sheets - Viewpoint 3D Patch",
+      "source": "workshop",
+      "workshop": "3844771339"
+    },
+    {
+      "id": "FixedLightOnBeltAF",
+      "name": "[B42] Simple Flashlight on Belt! (Angled Flashlight fix)",
+      "source": "workshop",
+      "workshop": "3625933422"
+    },
+    {
+      "id": "ForceWearLoadedBags",
+      "name": "Force Wear Loaded Bags",
+      "source": "workshop",
+      "workshop": "3770548178"
+    },
+    {
+      "id": "Fox_Butcher_Fix",
+      "name": "Fox's Fixed & Rebalanced Butchering",
+      "source": "workshop",
+      "workshop": "3783998596"
+    },
+    {
+      "id": "FurniturePushPull",
+      "name": "Furniture Push & Pull",
+      "source": "workshop",
+      "workshop": "3781319724"
+    },
+    {
+      "id": "GasMaskAttach",
+      "name": "Gas Mask Attach",
+      "source": "workshop",
+      "workshop": "3693854821"
+    },
+    {
+      "id": "GlassGreenhouse",
+      "name": "Real Greenhouse",
+      "source": "workshop",
+      "workshop": "3832261165"
+    },
+    {
+      "id": "GridZone",
+      "name": "GridZone - Town Power Grid",
+      "source": "workshop",
+      "workshop": "3688135087"
+    },
+    {
+      "id": "GunMakerB42",
+      "name": "GunMaker [B42]",
+      "source": "workshop",
+      "workshop": "3729342595"
+    },
+    {
+      "id": "HalfWeightMaterials",
+      "name": "50% Weight: Materials & Crafting Supplies [B42 SP&MP]",
+      "source": "workshop",
+      "workshop": "3776526211"
+    },
+    {
+      "id": "HorsePatch3d",
+      "name": "HorseMod + Viewpoint 3D Patch (Controls)",
+      "source": "workshop",
+      "workshop": "3813760573"
+    },
+    {
+      "id": "HotBrassViewpoint",
+      "name": "Hot Brass for Viewpoint",
+      "source": "workshop",
+      "workshop": "3819976507"
+    },
+    {
+      "id": "HydeCoUnderGroundViewpoint",
+      "name": "HydeCo. Knox Underground! Viewpoint Support",
+      "source": "workshop",
+      "workshop": "3839374873"
+    },
+    {
+      "id": "IIOITM_MoreStories",
+      "name": "It is of interest to me! - More Stories",
+      "source": "workshop",
+      "workshop": "3832823732"
+    },
+    {
+      "id": "ImmersiveBlackouts",
+      "name": "Immersive Blackouts",
+      "source": "workshop",
+      "workshop": "3607686447"
+    },
+    {
+      "id": "Viewpoint",
+      "name": "Viewpoint",
+      "source": "workshop",
+      "workshop": "3809306528"
+    },
+    {
+      "id": "ImmersiveDriving",
+      "name": "Immersive Driving",
+      "source": "workshop",
+      "workshop": "3817413313"
+    },
+    {
+      "id": "IntegralSuppressorConversionB42",
+      "name": "Integral Suppressor Conversion [B42]",
+      "source": "workshop",
+      "workshop": "3757423226"
+    },
+    {
+      "id": "InteractionsAmmoCheck",
+      "name": "Interactions - Ammo Check",
+      "source": "workshop",
+      "workshop": "3834950823"
+    },
+    {
+      "id": "InteractionsWalkieTalkies",
+      "name": "Interactions - Walkie Talkies",
+      "source": "workshop",
+      "workshop": "3840622578"
+    },
+    {
+      "id": "ItemListViewerRevamped",
+      "name": "List Viewer Revamped",
+      "source": "workshop",
+      "workshop": "3776168792"
+    },
+    {
+      "id": "Ivmakk_BoilingEggs",
+      "name": "Boiling Eggs",
+      "source": "workshop",
+      "workshop": "3555791254"
+    },
+    {
+      "id": "KafeenasCannabisViewpoint",
+      "name": "Schedule 1 Viewpoint Compatibility",
+      "source": "workshop",
+      "workshop": "3819427134"
+    },
+    {
+      "id": "KentuckyCleanup",
+      "name": "Kentucky Cleanup",
+      "source": "workshop",
+      "workshop": "3784237869"
+    },
+    {
+      "id": "KentuckyMineralTools",
+      "name": "Kentucky Mineral Tools",
+      "source": "workshop",
+      "workshop": "3783074106"
+    },
+    {
+      "id": "KentuckyWorkstationSalvage",
+      "name": "Kentucky Workstation Salvage",
+      "source": "workshop",
+      "workshop": "3783972702"
+    },
+    {
+      "id": "KeyFob",
+      "name": "KeyFob",
+      "source": "workshop",
+      "workshop": "3711841780"
+    },
+    {
+      "id": "KillCount",
+      "name": "KillCount",
+      "source": "workshop",
+      "workshop": "2553809727"
+    },
+    {
+      "id": "KINETIC_RealMotion",
+      "name": "KJ KINETIC Real Motion",
+      "source": "workshop",
+      "workshop": "3842195043"
+    },
+    {
+      "id": "KRCoreOS",
+      "name": "KR CoreOS",
+      "source": "workshop",
+      "workshop": "3714654032"
+    },
+    {
+      "id": "TchernoLib",
+      "name": "TchernoLib",
+      "source": "workshop",
+      "workshop": "3389605231"
+    },
+    {
+      "id": "LeanAndLie",
+      "name": "Lean & Lie",
+      "source": "workshop",
+      "workshop": "3652012357"
+    },
+    {
+      "id": "LGMainsWater",
+      "name": "LG Connect To Water Supply",
+      "source": "workshop",
+      "workshop": "3779251515"
+    },
+    {
+      "id": "LightNailsAndScrews",
+      "name": "Lightened Nails and Screws",
+      "source": "workshop",
+      "workshop": "3387401141"
+    },
+    {
+      "id": "LongTermPreservationExtended",
+      "name": "Long Term Preservation Extended [42.12 Legacy]",
+      "source": "workshop",
+      "workshop": "3597673472"
+    },
+    {
+      "id": "LongTermPreservationExtendedBSS",
+      "name": "Long Term Preservation Extended [Big Size Spice DLC]",
+      "source": "workshop",
+      "workshop": "3597673472"
+    },
+    {
+      "id": "LongTermPreservationExtendedHCB",
+      "name": "Long Term Preservation Extended [HydeCo. Beavers DLC]",
+      "source": "workshop",
+      "workshop": "3597673472"
+    },
+    {
+      "id": "LongTermPreservationExtendedHM",
+      "name": "Long Term Preservation Extended [Horse Mod DLC]",
+      "source": "workshop",
+      "workshop": "3597673472"
+    },
+    {
+      "id": "LongTermPreservationExtendedKW",
+      "name": "Long Term Preservation Extended [Knox Wildlife DLC]",
+      "source": "workshop",
+      "workshop": "3597673472"
+    },
+    {
+      "id": "LongTermPreservationExtendedTPT",
+      "name": "Long Term Preservation Extended [The Psychopath Trait DLC]",
+      "source": "workshop",
+      "workshop": "3597673472"
+    },
+    {
+      "id": "LT",
+      "name": "Lighter Textiles",
+      "source": "workshop",
+      "workshop": "3387547602"
+    },
+    {
+      "id": "MineLimestone",
+      "name": "Mineral Limestone",
+      "source": "workshop",
+      "workshop": "3540610462"
+    },
+    {
+      "id": "ModConfigMenu",
+      "name": "Mod Config Menu",
+      "source": "workshop",
+      "workshop": "3386620985"
+    },
+    {
+      "id": "ModernStatusHUD_Remaster",
+      "name": "Character HUD Remaster",
+      "source": "workshop",
+      "workshop": "3844160090"
+    },
+    {
+      "id": "MZInteriorsISO",
+      "name": "Motorious Zone Interiors - ISO",
+      "source": "workshop",
+      "workshop": "3826175971"
+    },
+    {
+      "id": "Neat_Building_AddonXP",
+      "name": "Neat Building – XP & Mod Display [B42.12]",
+      "source": "workshop",
+      "workshop": "3540503606"
+    },
+    {
+      "id": "Neat_Crafting",
+      "name": "Neat Crafting [B42.12]",
+      "source": "workshop",
+      "workshop": "3502080466"
+    },
+    {
+      "id": "Neat_Crafting_AddonXP",
+      "name": "Neat Crafting – XP & Mod Display [B42.12]",
+      "source": "workshop",
+      "workshop": "3540503606"
+    },
+    {
+      "id": "NellisAFBFix",
+      "name": "Nellis Air Force Base Fixes [B42]",
+      "source": "workshop",
+      "workshop": "3825208209"
+    },
+    {
+      "id": "NellisAFBFixZombiesLV",
+      "name": "Nellis Air Force Base Fixes: Louisville Zombies [B42]",
+      "source": "workshop",
+      "workshop": "3825208209"
+    },
+    {
+      "id": "NeoiBallistics",
+      "name": "NeoiBallistics",
+      "source": "workshop",
+      "workshop": "3850067607"
+    },
+    {
+      "id": "NeoiCodex",
+      "name": "NeoiCodex",
+      "source": "workshop",
+      "workshop": "3850067035"
+    },
+    {
+      "id": "NeoiHorrorView",
+      "name": "NeoiHorrorView",
+      "source": "workshop",
+      "workshop": "3850057852"
+    },
+    {
+      "id": "NeoiInterop",
+      "name": "NeoiInterop",
+      "source": "workshop",
+      "workshop": "3850066260"
+    },
+    {
+      "id": "NeoiPatchExpandedBeltHotbar",
+      "name": "NeoiPatchExpandedBeltHotbar",
+      "source": "workshop",
+      "workshop": "3850065991"
+    },
+    {
+      "id": "NeoiRealisticAudio",
+      "name": "NeoiRealisticAudio",
+      "source": "workshop",
+      "workshop": "3850064883"
+    },
+    {
+      "id": "NeoiStoppingPower",
+      "name": "NeoiStoppingPower",
+      "source": "workshop",
+      "workshop": "3850064234"
+    },
+    {
+      "id": "NeoiStormBridges",
+      "name": "NeoiStormBridges",
+      "source": "workshop",
+      "workshop": "3850057852"
+    },
+    {
+      "id": "NeoiStormFX",
+      "name": "NeoiStormFX",
+      "source": "workshop",
+      "workshop": "3850057852"
+    },
+    {
+      "id": "NoMoreSicknessInsideVehicle",
+      "name": "Reduced Sickness Inside Vehicle",
+      "source": "workshop",
+      "workshop": "3405033818"
+    },
+    {
+      "id": "notDeadYet",
+      "name": "Not Dead Yet - B42 MP",
+      "source": "workshop",
+      "workshop": "3631727340"
+    },
+    {
+      "id": "OCsPacking",
+      "name": "Hoarder's Delight - Box & Carton Bulk Packing",
+      "source": "workshop",
+      "workshop": "3626823538"
+    },
+    {
+      "id": "OGCheeseMaking",
+      "name": "OG Cheese Making",
+      "source": "workshop",
+      "workshop": "3726233497"
+    },
+    {
+      "id": "OGCookingExpanded",
+      "name": "OG Cooking Expanded",
+      "source": "workshop",
+      "workshop": "3727395976"
+    },
+    {
+      "id": "OneCleanStab",
+      "name": "One Clean Stab",
+      "source": "workshop",
+      "workshop": "3772642726"
+    },
+    {
+      "id": "PersistentPlayerCorpses",
+      "name": "Persistent Player Corpses",
+      "source": "workshop",
+      "workshop": "3658915668"
+    },
+    {
+      "id": "PFHDTrueCargo",
+      "name": "True Cargo",
+      "source": "workshop",
+      "workshop": "3806955469"
+    },
+    {
+      "id": "PhobosIndustrialPathology",
+      "name": "Phobos' Industrial Pathways: Pathology",
+      "source": "workshop",
+      "workshop": "3686101131"
+    },
+    {
+      "id": "PhobosLib",
+      "name": "Phobos Shared Library",
+      "source": "workshop",
+      "workshop": "3668598865"
+    },
+    {
+      "id": "PlayerDogTags42",
+      "name": "Player Dog Tags [42]",
+      "source": "workshop",
+      "workshop": "3677588446"
+    },
+    {
+      "id": "PopCanRecycling",
+      "name": "Pop Can Recycling",
+      "source": "workshop",
+      "workshop": "3766943917"
+    },
+    {
+      "id": "Project_Cook",
+      "name": "Project Cook [Legacy]",
+      "source": "workshop",
+      "workshop": "3490188370"
+    },
+    {
+      "id": "ProjectALifeTeamVoices",
+      "name": "Project A-life Voices",
+      "source": "workshop",
+      "workshop": "3839386402"
+    },
+    {
+      "id": "ProjectReflectionsV2",
+      "name": "Project Reflections - Experimental",
+      "source": "workshop",
+      "workshop": "3835034413"
+    },
+    {
+      "id": "PropaneRefuel",
+      "name": "Propane Refuelling at Gas Pumps",
+      "source": "workshop",
+      "workshop": "3778284920"
+    },
+    {
+      "id": "Proper_Infected_Wounds_b42",
+      "name": "Proper Infected Wounds [B42]",
+      "source": "workshop",
+      "workshop": "3410729454"
+    },
+    {
+      "id": "PRV_SafehouseExitFix",
+      "name": "[B42] Project RV Interior - Exit Fix",
+      "source": "workshop",
+      "workshop": "3677265317"
+    },
+    {
+      "id": "PushVehicle",
+      "name": "Push Vehicle",
+      "source": "workshop",
+      "workshop": "3780639614"
+    },
+    {
+      "id": "PZOPatchKeyRingKnox",
+      "name": "NeoiPatchKeyRing",
+      "source": "workshop",
+      "workshop": "3850065790"
+    },
+    {
+      "id": "PZOPatchPhobosZReVaccinStub",
+      "name": "NeoiPatchPhobosZReVaccinStub",
+      "source": "workshop",
+      "workshop": "3850065537"
+    },
+    {
+      "id": "QuailityOfLifeFeaturesMP",
+      "name": "Select Group Quality of Life Features",
+      "source": "workshop",
+      "workshop": "3784806342"
+    },
+    {
+      "id": "RadialBarricade",
+      "name": "Radial Barricade",
+      "source": "workshop",
+      "workshop": "3629305884"
+    },
+    {
+      "id": "RadioVoices",
+      "name": "Radio Voices",
+      "source": "workshop",
+      "workshop": "3828360540"
+    },
+    {
+      "id": "Railings3D",
+      "name": "Railings 3D (Viewpoint)",
+      "source": "workshop",
+      "workshop": "3825682908"
+    },
+    {
+      "id": "RainKillsFire",
+      "name": "Rain Kills Fire",
+      "source": "workshop",
+      "workshop": "3454255518"
+    },
+    {
+      "id": "ReactiveSE",
+      "name": "Reactive Sound Events",
+      "source": "workshop",
+      "workshop": "3656190498"
+    },
+    {
+      "id": "RealisticDoorImpacts",
+      "name": "Project Viewpoint - Actual Door Rattling",
+      "source": "workshop",
+      "workshop": "3820462383"
+    },
+    {
+      "id": "RealRecoil",
+      "name": "RR: Real Recoil - Body & Balance",
+      "source": "workshop",
+      "workshop": "3846002272"
+    },
+    {
+      "id": "RebalancedPropMoving",
+      "name": "42.20 FIX Rebalanced Prop Moving",
+      "source": "workshop",
+      "workshop": "3775407557"
+    },
+    {
+      "id": "RecipeTracker",
+      "name": "Recipe Tracker",
+      "source": "workshop",
+      "workshop": "3776025021"
+    },
+    {
+      "id": "RedsQuickRead",
+      "name": "Red's Quick Read",
+      "source": "workshop",
+      "workshop": "3775966318"
+    },
+    {
+      "id": "ReloadBackAgain",
+      "name": "Reload Those Weapons Again",
+      "source": "workshop",
+      "workshop": "3837229266"
+    },
+    {
+      "id": "Removechocolates",
+      "name": "Remove the foil from the chocolates",
+      "source": "workshop",
+      "workshop": "3426271308"
+    },
+    {
+      "id": "RepairAnyClothes",
+      "name": "Repair Any Clothes",
+      "source": "workshop",
+      "workshop": "2142622992"
+    },
+    {
+      "id": "ResearchLabInternProfession",
+      "name": "Zombie Virus Vaccine: Research Lab Intern Profession [B42.13-19 SP/MP]",
+      "source": "workshop",
+      "workshop": "3615135168"
+    },
+    {
+      "id": "ReverseLights",
+      "name": "Reverse Lights",
+      "source": "workshop",
+      "workshop": "3811587223"
+    },
+    {
+      "id": "RollingHillsPhysics",
+      "name": "Rolling Hills Physics",
+      "source": "workshop",
+      "workshop": "3817555882"
+    },
+    {
+      "id": "RoosterCrow",
+      "name": "Rooster Crow",
+      "source": "workshop",
+      "workshop": "3808848579"
+    },
+    {
+      "id": "RVInteriorExpansion",
+      "name": "RV Interior Expansion",
+      "source": "workshop",
+      "workshop": "3618427553"
+    },
+    {
+      "id": "RVInteriorExpansionPart2",
+      "name": "RV Interior Expansion Part 2",
+      "source": "workshop",
+      "workshop": "3622163276"
+    },
+    {
+      "id": "RVmilitaryaddon",
+      "name": "RV Military Addon",
+      "source": "workshop",
+      "workshop": "3614959302"
+    },
+    {
+      "id": "SalvageWorks",
+      "name": "Salvage Works",
+      "source": "workshop",
+      "workshop": "3732507384"
+    },
+    {
+      "id": "SandboxSettings",
+      "name": "[B42] Sandbox Options",
+      "source": "workshop",
+      "workshop": "3386906181"
+    },
+    {
+      "id": "SimpleContextMenuIcons",
+      "name": "Simple Context Menu Icons",
+      "source": "workshop",
+      "workshop": "3634921763"
+    },
+    {
+      "id": "SitReadFaster",
+      "name": "Sit Read Faster",
+      "source": "workshop",
+      "workshop": "3775513219"
+    },
+    {
+      "id": "SkillBookExpansionB42",
+      "name": "Skill Book Expansion",
+      "source": "workshop",
+      "workshop": "3557111695"
+    },
+    {
+      "id": "SkillCraftBoostB42",
+      "name": "Skill Craft Boost B42",
+      "source": "workshop",
+      "workshop": "3736950161"
+    },
+    {
+      "id": "SLBatteryPack",
+      "name": "SolarFloodlight Battery Pack",
+      "source": "workshop",
+      "workshop": "3683488496"
+    },
+    {
+      "id": "SMBStreetNames",
+      "name": "SMB Street Names",
+      "source": "workshop",
+      "workshop": "3647280706"
+    },
+    {
+      "id": "Snowman",
+      "name": "Snowman",
+      "source": "workshop",
+      "workshop": "3669451917"
+    },
+    {
+      "id": "SPNCCDetails",
+      "name": "Spongie's Character Customisation - Details Pack",
+      "source": "workshop",
+      "workshop": "3414634809"
+    },
+    {
+      "id": "SporchiTreeSeeds",
+      "name": "Sporchi's Tree Seeds!",
+      "source": "workshop",
+      "workshop": "3640289746"
+    },
+    {
+      "id": "StandardizedVehicleUpgrades3Core",
+      "name": "Standardized Vehicle Upgrades 3 - Core",
+      "source": "workshop",
+      "workshop": "3403490889"
+    },
+    {
+      "id": "StarlitLibrary",
+      "name": "Starlit Library",
+      "source": "workshop",
+      "workshop": "3378285185"
+    },
+    {
+      "id": "StaticObjectControl",
+      "name": "Static Object Control [Build 42]",
+      "source": "workshop",
+      "workshop": "3833394051"
+    },
+    {
+      "id": "Survival_Diaries",
+      "name": "Survival Diaries (Save Skills)",
+      "source": "workshop",
+      "workshop": "3637063852"
+    },
+    {
+      "id": "SurvivalDiariesB4219Fix",
+      "name": "Survival Diaries Fix - crash + skill books for modded skills",
+      "source": "workshop",
+      "workshop": "3756256121"
+    },
+    {
+      "id": "TacticalFlashlightAnimationB42",
+      "name": "Tactical Flashlight Animation [B42]",
+      "source": "workshop",
+      "workshop": "3786120850"
+    },
+    {
+      "id": "TakeABathAndShowerNew",
+      "name": "Take A Bath And Shower [SP/MP]",
+      "source": "workshop",
+      "workshop": "3592172476"
+    },
+    {
+      "id": "TakeMoreBricks",
+      "name": "Take More Bricks",
+      "source": "workshop",
+      "workshop": "3809831561"
+    },
+    {
+      "id": "TerziMasasi_TWA",
+      "name": "Tailor's Bench - Tomb's Wardrobe Alternative Patch",
+      "source": "workshop",
+      "workshop": "3843719267"
+    },
+    {
+      "id": "TerziMasasi_VGE",
+      "name": "Tailor's Bench - Vanilla Gear Expanded Patch",
+      "source": "workshop",
+      "workshop": "3844102274"
+    },
+    {
+      "id": "TerziMasasi_VOE",
+      "name": "Tailor's Bench - Vanilla Outfits Expanded Patch",
+      "source": "workshop",
+      "workshop": "3844102274"
+    },
+    {
+      "id": "TheyKnewContinued_AZBP",
+      "name": "They Knew [B42] Continued - Authentic Z Backpacks+",
+      "source": "workshop",
+      "workshop": "3813362974"
+    },
+    {
+      "id": "TheyKnewContinued_ZVV",
+      "name": "They Knew [B42] Continued - Zombie Virus Vaccine",
+      "source": "workshop",
+      "workshop": "3813362974"
+    },
+    {
+      "id": "tofmodoptionsfix",
+      "name": "TwisTonFire - modOptionsFIX",
+      "source": "workshop",
+      "workshop": "3560668866"
+    },
+    {
+      "id": "TooltipLib",
+      "name": "TooltipLib - Shared Tooltip Library",
+      "source": "workshop",
+      "workshop": "3694097672"
+    },
+    {
+      "id": "TotalWeightRebalance",
+      "name": "Total Weight Rebalance",
+      "source": "workshop",
+      "workshop": "3786993262"
+    },
+    {
+      "id": "twistcamping",
+      "name": "TwisTonFire - Camping QoL",
+      "source": "workshop",
+      "workshop": "3738162759"
+    },
+    {
+      "id": "twistdufflebag",
+      "name": "TwisTonFire - DuffleBag",
+      "source": "workshop",
+      "workshop": "3737772445"
+    },
+    {
+      "id": "twistdufflebag_authenticz",
+      "name": "TwisTonFire - DuffleBag [Authentic Z Compatibility]",
+      "source": "workshop",
+      "workshop": "3737772445"
+    },
+    {
+      "id": "twistimso",
+      "name": "TwisTonFire - Improved SoundOptions",
+      "source": "workshop",
+      "workshop": "3575778063"
+    },
+    {
+      "id": "twistonfireisboring",
+      "name": "TwisTonFire - Boredom Reworked",
+      "source": "workshop",
+      "workshop": "3650822948"
+    },
+    {
+      "id": "twistrecovery",
+      "name": "Adjustable CorpseSickness",
+      "source": "workshop",
+      "workshop": "3687841589"
+    },
+    {
+      "id": "twisttool",
+      "name": "TwisTonFire - Tool Priority",
+      "source": "workshop",
+      "workshop": "3715296334"
+    },
+    {
+      "id": "TwoWeaponsOnBack",
+      "name": "Two Weapons on Back",
+      "source": "workshop",
+      "workshop": "3778319798"
+    },
+    {
+      "id": "UnclearEatStackButton",
+      "name": "Eat Stack Button",
+      "source": "workshop",
+      "workshop": "3657973935"
+    },
+    {
+      "id": "undying_optimizer",
+      "name": "Undying Optimizer",
+      "source": "workshop",
+      "workshop": "3777958977"
+    },
+    {
+      "id": "vac_mod_b42_19",
+      "name": "Cast Gold Bar And Silver Bar",
+      "source": "workshop",
+      "workshop": "3649836203"
+    },
+    {
+      "id": "vac_transplant_crop",
+      "name": "Transplant Crop",
+      "source": "workshop",
+      "workshop": "3782193333"
+    },
+    {
+      "id": "VB_DaysGone_Counter",
+      "name": "Days Gone Counter",
+      "source": "workshop",
+      "workshop": "3733659974"
+    },
+    {
+      "id": "VehicleGroundGuard",
+      "name": "Vehicle Ground Guard",
+      "source": "workshop",
+      "workshop": "3690308807"
+    },
+    {
+      "id": "VehicleTrunkCraftingSurface",
+      "name": "Trunk Craft",
+      "source": "workshop",
+      "workshop": "3717886348"
+    },
+    {
+      "id": "ViewpointAdvancedThrowables",
+      "name": "Viewpoint - Advanced Throwables",
+      "source": "workshop",
+      "workshop": "3813194971"
+    },
+    {
+      "id": "ViewpointALife",
+      "name": "Viewpoint x A-LIFE",
+      "source": "workshop",
+      "workshop": "3822854313"
+    },
+    {
+      "id": "ViewpointBloodFX",
+      "name": "Blood FX for Viewpoint",
+      "source": "workshop",
+      "workshop": "3811472160"
+    },
+    {
+      "id": "ViewpointBodycam",
+      "name": "Viewpoint Immersive Camera Motion",
+      "source": "workshop",
+      "workshop": "3818432217"
+    },
+    {
+      "id": "ViewpointFences3D",
+      "name": "Viewpoint - 3D Fences",
+      "source": "workshop",
+      "workshop": "3814486926"
+    },
+    {
+      "id": "ViewpointFreeAim",
+      "name": "Viewpoint Free Aim",
+      "source": "workshop",
+      "workshop": "3820063546"
+    },
+    {
+      "id": "ViewpointGoMGunplayPatch",
+      "name": "Viewpoint x Guns of Marz - Gunplay Patch",
+      "source": "workshop",
+      "workshop": "3841307078"
+    },
+    {
+      "id": "GunsOfMarz",
+      "name": "Guns of Marz",
+      "source": "workshop",
+      "workshop": "3722134990"
+    },
+    {
+      "id": "ViewpointOfMarz",
+      "name": "Viewpoint of Marz",
+      "source": "workshop",
+      "workshop": "3819820321"
+    },
+    {
+      "id": "ViewpointPZOCompatibility",
+      "name": "Viewpoint PZO Shader Compatibility",
+      "source": "workshop",
+      "workshop": "3815225881"
+    },
+    {
+      "id": "ViewpointRadialCursor",
+      "name": "Project Viewpoint - Radial Cursor",
+      "source": "workshop",
+      "workshop": "3821900767"
+    },
+    {
+      "id": "ViewpointRealisticGunSmoke",
+      "name": "Viewpoint Gun FX (BETA)",
+      "source": "workshop",
+      "workshop": "3832914606"
+    },
+    {
+      "id": "ViewpointRollingHills",
+      "name": "Viewpoint Rolling Hills",
+      "source": "workshop",
+      "workshop": "3815630947"
+    },
+    {
+      "id": "ViewpointTrueBallistics",
+      "name": "Viewpoint True Ballistics",
+      "source": "workshop",
+      "workshop": "3812864848"
+    },
+    {
+      "id": "ViewpointVehicleTopSpeed",
+      "name": "Project Viewpoint: Vehicle Top Speed",
+      "source": "workshop",
+      "workshop": "3817276586"
+    },
+    {
+      "id": "VisibleHelicopterEvent",
+      "name": "Project Viewpoint - Visible Helicopter Events",
+      "source": "workshop",
+      "workshop": "3819322670"
+    },
+    {
+      "id": "VisibleVehicleCorpses",
+      "name": "Visible Vehicle Corpses [Viewpoint]",
+      "source": "workshop",
+      "workshop": "3832452920"
+    },
+    {
+      "id": "VisibleVehicleCorpsesCore",
+      "name": "Visible Vehicle Corpses [Core]",
+      "source": "workshop",
+      "workshop": "3832452920"
+    },
+    {
+      "id": "VisibleVehicleCorpsesMZ",
+      "name": "Visible Vehicle Corpses [Motorious Zone Interiors]",
+      "source": "workshop",
+      "workshop": "3832452920"
+    },
+    {
+      "id": "VisibleVehicleCorpsesVanilla",
+      "name": "Visible Vehicle Corpses [Vanilla Isometric]",
+      "source": "workshop",
+      "workshop": "3832452920"
+    },
+    {
+      "id": "VMZNEW",
+      "name": "Vehicle Military Zones",
+      "source": "workshop",
+      "workshop": "3436499337"
+    },
+    {
+      "id": "VSUIKI5",
+      "name": "Vehicle Seat UI (KI5)",
+      "source": "workshop",
+      "workshop": "3501302358"
+    },
+    {
+      "id": "VVA_cullseats",
+      "name": "Vanilla Vehicles Animated: disable passenger rendering",
+      "source": "workshop",
+      "workshop": "3281755175"
+    },
+    {
+      "id": "VVA_snapDoors",
+      "name": "Vanilla Vehicles Animated: Snappy Doors",
+      "source": "workshop",
+      "workshop": "3281755175"
+    },
+    {
+      "id": "WasherRags",
+      "name": "Wash Your Rags [B42]",
+      "source": "workshop",
+      "workshop": "3783379200"
+    },
+    {
+      "id": "WildMaker",
+      "name": "WildMaker",
+      "source": "workshop",
+      "workshop": "3747795879"
+    },
+    {
+      "id": "WireToNails42",
+      "name": "Wilderness Progression",
+      "source": "workshop",
+      "workshop": "3688039727"
+    },
+    {
+      "id": "WorkingClayPot",
+      "name": "Working Clay Pot",
+      "source": "workshop",
+      "workshop": "3809551371"
+    },
+    {
+      "id": "XCarDismantle",
+      "name": "XCarDismantle",
+      "source": "workshop",
+      "workshop": "3837227760"
+    },
+    {
+      "id": "xPhoneSoundPack",
+      "name": "xPhone Sound Pack",
+      "source": "workshop",
+      "workshop": "3676436513"
+    },
+    {
+      "id": "YAPZLib",
+      "name": "Yet Another PZ Library",
+      "source": "workshop",
+      "workshop": "3624971238"
+    },
+    {
+      "id": "YeastCultivationB42",
+      "name": "Yeast Cultivation[B42]",
+      "source": "workshop",
+      "workshop": "3747490069"
+    },
+    {
+      "id": "ZDVTBCompat",
+      "name": "Zombie Dismemberment x True Ballistics (compat add-on)",
+      "source": "workshop",
+      "workshop": "3819623420"
+    },
+    {
+      "id": "ZeroWeightKeys_B42",
+      "name": "Zero Weight Keys",
+      "source": "workshop",
+      "workshop": "3776502124"
+    },
+    {
+      "id": "ZomboidRichPresence",
+      "name": "Zomboid Rich Presence",
+      "source": "workshop",
+      "workshop": "3785376350"
+    },
+    {
+      "id": "ZVirusVaccine42BETA",
+      "name": "Zombie Virus Vaccine [B42.14-19 SP/MP]",
+      "source": "workshop",
+      "workshop": "3615135168"
+    },
+    {
+      "id": "CompanionDogs",
+      "name": "Companion Dogs [ALPHA]",
+      "source": "workshop",
+      "workshop": "3740052292"
+    },
+    {
+      "id": "CompanionCat",
+      "name": "CD: Cats",
+      "source": "workshop",
+      "workshop": "3791294616"
+    },
+    {
+      "id": "CompanionDogsDoberman",
+      "name": "CD: Doberman",
+      "source": "workshop",
+      "workshop": "3770795385"
+    },
+    {
+      "id": "CompanionDogsLabrador",
+      "name": "CD: Labrador",
+      "source": "workshop",
+      "workshop": "3779327129"
+    },
+    {
+      "id": "CompanionDogsMalinois",
+      "name": "CD: Belgian Malinois",
+      "source": "workshop",
+      "workshop": "3808688990"
+    },
+    {
+      "id": "CVI",
+      "name": "Carry Visible Items",
+      "source": "workshop",
+      "workshop": "3749026793"
+    },
+    {
+      "id": "CVLS",
+      "name": "Carry Visible Log Stacks",
+      "source": "workshop",
+      "workshop": "3719237374"
+    },
+    {
+      "id": "DetailedModelsGloves",
+      "name": "Detailed Vanilla Models - 3D Gloves (for Tomb's Player Body)",
+      "source": "workshop",
+      "workshop": "3828760645"
+    },
+    {
+      "id": "HydeCoBeavers",
+      "name": "HydeCo. Beavers!",
+      "source": "workshop",
+      "workshop": "3811677062"
+    },
+    {
+      "id": "HydeCoFrogs",
+      "name": "HydeCo. Frogs!",
+      "source": "workshop",
+      "workshop": "3811679237"
+    },
+    {
+      "id": "HydeCoSquirrels",
+      "name": "HydeCo. Squirrels!",
+      "source": "workshop",
+      "workshop": "3808150913"
+    },
+    {
+      "id": "JoesBags",
+      "name": "Joe's Bags",
+      "source": "workshop",
+      "workshop": "3841506764"
+    },
+    {
+      "id": "KnoxInventoryBeta",
+      "name": "Knox Inventory",
+      "source": "workshop",
+      "workshop": "3816775774"
+    },
+    {
+      "id": "LiveWristwatch",
+      "name": "SEVNCE's Viewpoint Wristwatch",
+      "source": "workshop",
+      "workshop": "3828228765"
+    },
+    {
+      "id": "MilitaryPonchosRELOADED",
+      "name": "Military Ponchos: RELOADED",
+      "source": "workshop",
+      "workshop": "3439247001"
+    },
+    {
+      "id": "PeixesBRExpansion",
+      "name": "Fishing Overhaul BR [B42]",
+      "source": "workshop",
+      "workshop": "3784235810"
+    },
+    {
+      "id": "PZCrossbows",
+      "name": "PZ Simple Crossbows",
+      "source": "workshop",
+      "workshop": "3758880254"
+    },
+    {
+      "id": "PZMagPouches",
+      "name": "Visible Magazine Pouches",
+      "source": "workshop",
+      "workshop": "3847259322"
+    },
+    {
+      "id": "RealisticBackpacksB42",
+      "name": "Realistic Backpacks [B42.20.2]",
+      "source": "workshop",
+      "workshop": "3783517891"
+    },
+    {
+      "id": "SVRPClassicBows",
+      "name": "[SVRP] ClassicBows",
+      "source": "workshop",
+      "workshop": "3776949545"
+    },
+    {
+      "id": "TombBodyCompat",
+      "name": "Tomb's Player Body - [Compatibility - Vanilla+]",
+      "source": "workshop",
+      "workshop": "3431734923"
+    },
+    {
+      "id": "TombWardrobeALT",
+      "name": "Tomb's Wardrobe - Alternative",
+      "source": "workshop",
+      "workshop": "3616536783"
+    },
+    {
+      "id": "VanillaGearExpanded",
+      "name": "Vanilla Gear Expanded",
+      "source": "workshop",
+      "workshop": "3401134276"
+    },
+    {
+      "id": "VanillaOutfitsExpanded",
+      "name": "Vanilla Outfits Expanded",
+      "source": "workshop",
+      "workshop": "3783094058"
+    },
+    {
+      "id": "VisibleHolsterBelt",
+      "name": "Better Holsters & Belts 3D for Viewpoint [B42] byDGV",
+      "source": "workshop",
+      "workshop": "3827336316"
+    },
+    {
+      "id": "VisibleHolsterBeltTomb",
+      "name": "Better Holsters & Belts 3D - Tomb's Body fit",
+      "source": "workshop",
+      "workshop": "3827336316"
+    },
+    {
+      "id": "1299328280/ToadTraits",
+      "name": "More Traits",
+      "source": "workshop",
+      "workshop": "1299328280"
+    },
+    {
+      "id": "AfterTheBeep",
+      "name": "After the Beep",
+      "source": "workshop",
+      "workshop": "3818840339"
+    },
+    {
+      "id": "AuDmodCanRepairDoorsB42",
+      "name": "AuDmod Can Repair Doors B42",
+      "source": "workshop",
+      "workshop": "3798211972"
+    },
+    {
+      "id": "BB4213_Achievements",
+      "name": "Braven's Achievements 42.13",
+      "source": "workshop",
+      "workshop": "3654477633"
+    },
+    {
+      "id": "BloodyWounds",
+      "name": "Bloody Wounds",
+      "source": "workshop",
+      "workshop": "3786258719"
+    },
+    {
+      "id": "CamRecorder",
+      "name": "CamRecorder",
+      "source": "workshop",
+      "workshop": "3840702720"
+    },
+    {
+      "id": "Chinook",
+      "name": "Chinook",
+      "source": "workshop",
+      "workshop": "3811987208"
+    },
+    {
+      "id": "ClothingLine",
+      "name": "Functioning Clothing line",
+      "source": "workshop",
+      "workshop": "3282215361"
+    },
+    {
+      "id": "DirtyHands",
+      "name": "Dirty Hands",
+      "source": "workshop",
+      "workshop": "3715641027"
+    },
+    {
+      "id": "ElyonLib",
+      "name": "Elyon Lib",
+      "source": "workshop",
+      "workshop": "3384377738"
+    },
+    {
+      "id": "EURY_ANIMALCARE",
+      "name": "Better Animal Care",
+      "source": "workshop",
+      "workshop": "3582024827"
+    },
+    {
+      "id": "FightZ",
+      "name": "Fists of survival",
+      "source": "workshop",
+      "workshop": "3759676725"
+    },
+    {
+      "id": "flipvehicleplustrailer",
+      "name": "[B42] FlipVehiclePlusTrailer",
+      "source": "workshop",
+      "workshop": "3430172149"
+    },
+    {
+      "id": "FunctionalAppliances2",
+      "name": "Functional Appliances 2",
+      "source": "workshop",
+      "workshop": "3042138819"
+    },
+    {
+      "id": "FunctionalGutters",
+      "name": "[B42] Functional Gutters",
+      "source": "workshop",
+      "workshop": "3439305933"
+    },
+    {
+      "id": "GunToolKitMod",
+      "name": "Gun Tool Kit",
+      "source": "workshop",
+      "workshop": "3720798548"
+    },
+    {
+      "id": "HydeCoBees",
+      "name": "HydeCoBees",
+      "source": "workshop",
+      "workshop": "3430224478"
+    },
+    {
+      "id": "HydeCoOrchard",
+      "name": "HydeCoOrchard",
+      "source": "workshop",
+      "workshop": "3815617457"
+    },
+    {
+      "id": "HydeCoUnderGround",
+      "name": "HydeCo. Knox Underground!",
+      "source": "workshop",
+      "workshop": "3811471690"
+    },
+    {
+      "id": "ItIsOfInterestToMe",
+      "name": "It is of interest to me!",
+      "source": "workshop",
+      "workshop": "3796373365"
+    },
+    {
+      "id": "Ivmakk_MilkThemAll",
+      "name": "Milk Them All",
+      "source": "workshop",
+      "workshop": "3568280195"
+    },
+    {
+      "id": "KafeenasCannabisB42",
+      "name": "Schedule 1",
+      "source": "workshop",
+      "workshop": "3819427134"
+    },
+    {
+      "id": "KeyGlowB42",
+      "name": "Key Glow - Corpse Key & Keyring Drops + Highlights",
+      "source": "workshop",
+      "workshop": "3784912695"
+    },
+    {
+      "id": "KRSolarOS",
+      "name": "KR SolarOS",
+      "source": "workshop",
+      "workshop": "3771709541"
+    },
+    {
+      "id": "LastCupCoffee",
+      "name": "Last Cup Coffee",
+      "source": "workshop",
+      "workshop": "3740865682"
+    },
+    {
+      "id": "LifestyleInstrumentsOnly",
+      "name": "Lifestyle: Instruments Only",
+      "source": "workshop",
+      "workshop": "3844093997"
+    },
+    {
+      "id": "LivestockPanelPlus",
+      "name": "Livestock Panel Plus",
+      "source": "workshop",
+      "workshop": "3783623999"
+    },
+    {
+      "id": "MeatCookingLevels",
+      "name": "Meat Cooking Levels",
+      "source": "workshop",
+      "workshop": "3761350573"
+    },
+    {
+      "id": "ModLoadOrderSorterExtension",
+      "name": "Mod Load Order Sorter Extension",
+      "source": "workshop",
+      "workshop": "3809995878"
+    },
+    {
+      "id": "ModManagerExtension",
+      "name": "Mod Manager Extension",
+      "source": "workshop",
+      "workshop": "3809991837"
+    },
+    {
+      "id": "ModManagerExtensionZB",
+      "name": "Mod Manager Extension - ZombieBuddy",
+      "source": "workshop",
+      "workshop": "3809991837"
+    },
+    {
+      "id": "MPOptimizer",
+      "name": "Project Zomboid Optimiser",
+      "source": "workshop",
+      "workshop": "3787481250"
+    },
+    {
+      "id": "N3WOMapOverhaul",
+      "name": "N3WO Map Overhaul",
+      "source": "workshop",
+      "workshop": "3785033563"
+    },
+    {
+      "id": "Neat_Building",
+      "name": "Neat Building [B42.12]",
+      "source": "workshop",
+      "workshop": "3536052310"
+    },
+    {
+      "id": "NeatCrafting_ShowAllRecipes_Addon",
+      "name": "Neat Crafting Addon - Show all recipes",
+      "source": "workshop",
+      "workshop": "3635809875"
+    },
+    {
+      "id": "NeatLockpicking",
+      "name": "Neat Lockpicking",
+      "source": "workshop",
+      "workshop": "3783535220"
+    },
+    {
+      "id": "NeatUI_CharacterInfo",
+      "name": "NeatUI Character Info",
+      "source": "workshop",
+      "workshop": "3820447225"
+    },
+    {
+      "id": "NeatUI_Mechanics",
+      "name": "NeatUI Mechanics",
+      "source": "workshop",
+      "workshop": "3832114824"
+    },
+    {
+      "id": "NeatUI_XPDrop",
+      "name": "NeatUI XP Drop",
+      "source": "workshop",
+      "workshop": "3760545452"
+    },
+    {
+      "id": "NeoiBracingStance",
+      "name": "NeoiBracingStance",
+      "source": "workshop",
+      "workshop": "3850067355"
+    },
+    {
+      "id": "NeoiRealisticRecoil",
+      "name": "NeoiRealisticRecoil",
+      "source": "workshop",
+      "workshop": "3850064581"
+    },
+    {
+      "id": "NeoiStorm",
+      "name": "NeoiStorm",
+      "source": "workshop",
+      "workshop": "3850057852"
+    },
+    {
+      "id": "OldPoint",
+      "name": "OldPoint",
+      "source": "workshop",
+      "workshop": "3815999052"
+    },
+    {
+      "id": "PalmPilots",
+      "name": "Palm Pilots",
+      "source": "workshop",
+      "workshop": "3776531193"
+    },
+    {
+      "id": "PixelStrikeIndicator",
+      "name": "Pixel Strike Indicator",
+      "source": "workshop",
+      "workshop": "3793657917"
+    },
+    {
+      "id": "PK42Psychopath",
+      "name": "The Psychopath Trait [B42.18+ SP/MP]",
+      "source": "workshop",
+      "workshop": "3736555309"
+    },
+    {
+      "id": "ProjectALifeJimmy",
+      "name": "Project A-Life - Jeem Extension",
+      "source": "workshop",
+      "workshop": "3806944055"
+    },
+    {
+      "id": "ProjectRPGExpanded",
+      "name": "Survivor PDA - RPG Skill Tree & Traders",
+      "source": "workshop",
+      "workshop": "3826426915"
+    },
+    {
+      "id": "ProjectWriting",
+      "name": "Project Writing",
+      "source": "workshop",
+      "workshop": "3796402502"
+    },
+    {
+      "id": "PropaneExchangeCabinet",
+      "name": "Propane Exchange Cabinet",
+      "source": "workshop",
+      "workshop": "3763470184"
+    },
+    {
+      "id": "PZCustomIntros",
+      "name": "PZ Custom Intros",
+      "source": "workshop",
+      "workshop": "3830292718"
+    },
+    {
+      "id": "Railroader",
+      "name": "Railroader",
+      "source": "workshop",
+      "workshop": "3774360904"
+    },
+    {
+      "id": "RealisticDash",
+      "name": "Realistic Dashboard and Gauges",
+      "source": "workshop",
+      "workshop": "3635591071"
+    },
+    {
+      "id": "RealisticVehicleMechanics",
+      "name": "Under the Hood [B42]",
+      "source": "workshop",
+      "workshop": "3780938346"
+    },
+    {
+      "id": "ReloadAllAmmo",
+      "name": "ReloadAllAmmo [SP/MP]",
+      "source": "workshop",
+      "workshop": "3774932027"
+    },
+    {
+      "id": "stanks_suicide",
+      "name": "Immersive Suicide",
+      "source": "workshop",
+      "workshop": "3426448380"
+    },
+    {
+      "id": "SurvivorQuirks",
+      "name": "Survivor Quirks",
+      "source": "workshop",
+      "workshop": "3759277273"
+    },
+    {
+      "id": "TDS_IDCards",
+      "name": "TDS - Roleplay ID Cards",
+      "source": "workshop",
+      "workshop": "3654929243"
+    },
+    {
+      "id": "TheyKnewContinued",
+      "name": "They Knew [B42] Continued",
+      "source": "workshop",
+      "workshop": "3813362974"
+    },
+    {
+      "id": "TrueSmoking",
+      "name": "True Smoking",
+      "source": "workshop",
+      "workshop": "3423984426"
+    },
+    {
+      "id": "twistbettercharacterinfo",
+      "name": "TwisTonFire - Better Character Info",
+      "source": "workshop",
+      "workshop": "3488600400"
+    },
+    {
+      "id": "twistdwimc",
+      "name": "TwisTonFire - Dude, Where Is My Car?",
+      "source": "workshop",
+      "workshop": "3576268735"
+    },
+    {
+      "id": "twistonfirebetterfishing",
+      "name": "TwisTonFire - Better Fishing",
+      "source": "workshop",
+      "workshop": "3570485296"
+    },
+    {
+      "id": "twisttrapping",
+      "name": "TwisTonFire - Better Trapping",
+      "source": "workshop",
+      "workshop": "3573232324"
+    },
+    {
+      "id": "twisttrappingvanilla",
+      "name": "TwisTonFire - Better Vanilla Trapping",
+      "source": "workshop",
+      "workshop": "3573232324"
+    },
+    {
+      "id": "UH1",
+      "name": "UH-1 Huey",
+      "source": "workshop",
+      "workshop": "3821934230"
+    },
+    {
+      "id": "VB_CommonSense",
+      "name": "Common Sense",
+      "source": "workshop",
+      "workshop": "3750253491"
+    },
+    {
+      "id": "VehicleSafety",
+      "name": "Vehicle Safety",
+      "source": "workshop",
+      "workshop": "3685035630"
+    },
+    {
+      "id": "ViewpointWorkingTVs",
+      "name": "Viewpoint - 3D Working TVs & Radios",
+      "source": "workshop",
+      "workshop": "3821610732"
+    },
+    {
+      "id": "ZombieBloodCamouflage",
+      "name": "Zombie Blood Camouflage",
+      "source": "workshop",
+      "workshop": "3775229946"
+    },
+    {
+      "id": "ZomboidDrugzz",
+      "name": "Knox Cannabis & Contraband",
+      "source": "workshop",
+      "workshop": "3747951740"
+    },
+    {
+      "id": "1299328280/ToadTraitsDisablePrepared",
+      "name": "More Traits - Disable Prepared Traits",
+      "source": "workshop",
+      "workshop": "1299328280"
+    },
+    {
+      "id": "1299328280/ToadTraitsDisableSpec",
+      "name": "More Traits - Disable Specialization Traits",
+      "source": "workshop",
+      "workshop": "1299328280"
+    },
+    {
+      "id": "AddSlopFacesNeckFixTombBodyTexNUDE",
+      "name": "Add Slop Faces - Neck Fix - Textures [NUDE]",
+      "source": "workshop",
+      "workshop": "3810889791"
+    },
+    {
+      "id": "AnimalBarns",
+      "name": "[B42] Animal Barns",
+      "source": "workshop",
+      "workshop": "3807514980"
+    },
+    {
+      "id": "B42Horticulture",
+      "name": "[B42] Horticulture",
+      "source": "workshop",
+      "workshop": "3650168851"
+    },
+    {
+      "id": "B42Survival",
+      "name": "[B42] Survival",
+      "source": "workshop",
+      "workshop": "3402516345"
+    },
+    {
+      "id": "BabyAnimalFood",
+      "name": "Baby Animal Food",
+      "source": "workshop",
+      "workshop": "3422249642"
+    },
+    {
+      "id": "BadSadsOutbreakSmokers",
+      "name": "Outbreak Smokers",
+      "source": "workshop",
+      "workshop": "3747865552"
+    },
+    {
+      "id": "UnofficialMappersCommunityTilePack",
+      "name": "CommunityTilePack",
+      "source": "workshop",
+      "workshop": "3628736763"
+    },
+    {
+      "id": "BarricadesRebuilt",
+      "name": "Barricades Rebuilt 2.3",
+      "source": "workshop",
+      "workshop": "3795855624"
+    },
+    {
+      "id": "BartenderCocktails",
+      "name": "Bartender: Cocktails & Glassware",
+      "source": "workshop",
+      "workshop": "3784734749"
+    },
+    {
+      "id": "batman_TimberChainsaw",
+      "name": "batman_Timber! Chainsaw",
+      "source": "workshop",
+      "workshop": "3810638546"
+    },
+    {
+      "id": "BetterFireExtinguishers",
+      "name": "Better Fire Extinguishers",
+      "source": "workshop",
+      "workshop": "3795847162"
+    },
+    {
+      "id": "BicycleMod",
+      "name": "[B42.12+] Bicycle!",
+      "source": "workshop",
+      "workshop": "3461415167"
+    },
+    {
+      "id": "CaffeineMakesSense",
+      "name": "Caffeine Makes Sense",
+      "source": "workshop",
+      "workshop": "3682557825"
+    },
+    {
+      "id": "CarRoofFix",
+      "name": "Vehicle Aim Roof Fix",
+      "source": "workshop",
+      "workshop": "3781616141"
+    },
+    {
+      "id": "CasualtiesUndead",
+      "name": "Casualties Undead",
+      "source": "workshop",
+      "workshop": "3805748433"
+    },
+    {
+      "id": "cctvbase",
+      "name": "Camera System Mod CCTV",
+      "source": "workshop",
+      "workshop": "3785808650"
+    },
+    {
+      "id": "CHFatTallowSoap",
+      "name": "CH Fat, Tallow & Soap",
+      "source": "workshop",
+      "workshop": "3785593707"
+    },
+    {
+      "id": "CompanionCatAdditionalBreed",
+      "name": "CD: Additional Cat Breeds",
+      "source": "workshop",
+      "workshop": "3848802715"
+    },
+    {
+      "id": "CompostFromVegetation",
+      "name": "Compost From Vegetation",
+      "source": "workshop",
+      "workshop": "3189992902"
+    },
+    {
+      "id": "CutThatTree",
+      "name": "Cut That Tree!",
+      "source": "workshop",
+      "workshop": "3739210444"
+    },
+    {
+      "id": "DCI",
+      "name": "Distinctive Carparts Icons DCI",
+      "source": "workshop",
+      "workshop": "3776959856"
+    },
+    {
+      "id": "Dry&Cure",
+      "name": "Dry & Cure",
+      "source": "workshop",
+      "workshop": "3776848101"
+    },
+    {
+      "id": "dustinguished_cleaning_wipes",
+      "name": "dustinguished cleaning wipes",
+      "source": "workshop",
+      "workshop": "3755185651"
+    },
+    {
+      "id": "EFzFWorkbench",
+      "name": "EscapeFromZomboidFirearms - Ammo Craft",
+      "source": "workshop",
+      "workshop": "3842512844"
+    },
+    {
+      "id": "EFZWeaponStand",
+      "name": "EFZF Weapon Stand",
+      "source": "workshop",
+      "workshop": "3847852361"
+    },
+    {
+      "id": "electronicdoorlock",
+      "name": "Electronic Door Lock By JustBlueb",
+      "source": "workshop",
+      "workshop": "3736613650"
+    },
+    {
+      "id": "ExtendedBurnTreatment",
+      "name": "Extended Burn Treatment",
+      "source": "workshop",
+      "workshop": "3774553126"
+    },
+    {
+      "id": "FittedBarricades",
+      "name": "Fitted Barricades",
+      "source": "workshop",
+      "workshop": "3795414660"
+    },
+    {
+      "id": "FittedSheets",
+      "name": "Fitted Sheets",
+      "source": "workshop",
+      "workshop": "3794207681"
+    },
+    {
+      "id": "FreshBoxPortions",
+      "name": "Zupperware - Food Storage Container",
+      "source": "workshop",
+      "workshop": "3782290703"
+    },
+    {
+      "id": "FunctionalCarLift",
+      "name": "Functional Car Lift",
+      "source": "workshop",
+      "workshop": "3464551542"
+    },
+    {
+      "id": "FunctionalCarWash",
+      "name": "Functional Car Wash [B42]",
+      "source": "workshop",
+      "workshop": "3749404383"
+    },
+    {
+      "id": "GasPumpIndicator",
+      "name": "Gas Pump Indicator",
+      "source": "workshop",
+      "workshop": "3755993986"
+    },
+    {
+      "id": "GetSaltFromSaltLicks",
+      "name": "Get Salt From Salt Licks",
+      "source": "workshop",
+      "workshop": "3784926561"
+    },
+    {
+      "id": "GrapplingRope",
+      "name": "Grappling Hook",
+      "source": "workshop",
+      "workshop": "3842199842"
+    },
+    {
+      "id": "GraveIntentions",
+      "name": "Grave Intentions",
+      "source": "workshop",
+      "workshop": "3775983961"
+    },
+    {
+      "id": "GRM-MyOwnWell",
+      "name": "Ogrim Mod's - My Own Well",
+      "source": "workshop",
+      "workshop": "3549290115"
+    },
+    {
+      "id": "GunsOfMarzRetextured",
+      "name": "Guns of Marz [Retextured]",
+      "source": "workshop",
+      "workshop": "3842830818"
+    },
+    {
+      "id": "GunsOfYor",
+      "name": "Guns of Yor (Guns of Marz Addon)",
+      "source": "workshop",
+      "workshop": "3836434826"
+    },
+    {
+      "id": "HandsOnInteractionsVP",
+      "name": "Hands-On Interactions (Viewpoint)",
+      "source": "workshop",
+      "workshop": "3827791363"
+    },
+    {
+      "id": "HandsOnViewpointCamera",
+      "name": "Hands-On Camera (Viewpoint addon)",
+      "source": "workshop",
+      "workshop": "3827791363"
+    },
+    {
+      "id": "HBAmmoCraft",
+      "name": "Hot Brass - Ammo Crafting",
+      "source": "workshop",
+      "workshop": "3610677934"
+    },
+    {
+      "id": "HDsGasBurner",
+      "name": "HDs Gas Burner",
+      "source": "workshop",
+      "workshop": "3834651820"
+    },
+    {
+      "id": "ImmersiveLore",
+      "name": "Immersive Lore",
+      "source": "workshop",
+      "workshop": "3000924731"
+    },
+    {
+      "id": "ImprovisedSilencers",
+      "name": "Improvised Silencers (Build 42.20 Compatibility)",
+      "source": "workshop",
+      "workshop": "3779164273"
+    },
+    {
+      "id": "Injured",
+      "name": "[Injured] [3D Bandages]",
+      "source": "workshop",
+      "workshop": "3841260770"
+    },
+    {
+      "id": "InspectYourWeapon",
+      "name": "Inspect your Weapon",
+      "source": "workshop",
+      "workshop": "3838486440"
+    },
+    {
+      "id": "InspectYourWeaponViewpoint",
+      "name": "Inspect your Weapon - Viewpoint bridge",
+      "source": "workshop",
+      "workshop": "3838486440"
+    },
+    {
+      "id": "InteractiveTailoring",
+      "name": "Interactive Tailoring",
+      "source": "workshop",
+      "workshop": "3522680786"
+    },
+    {
+      "id": "ItemCondition_KingEJ",
+      "name": "Item Condition Overlay",
+      "source": "workshop",
+      "workshop": "3641048285"
+    },
+    {
+      "id": "JoesPowerStations",
+      "name": "Joe's Power Stations",
+      "source": "workshop",
+      "workshop": "3841054247"
+    },
+    {
+      "id": "JullesPortableLadders",
+      "name": "Julles Portable Ladders",
+      "source": "workshop",
+      "workshop": "3836958908"
+    },
+    {
+      "id": "JumboStumpsDoneRight",
+      "name": "Jumbo Stumps Done Right",
+      "source": "workshop",
+      "workshop": "3795894742"
+    },
+    {
+      "id": "JumperCables",
+      "name": "Jumper Cables",
+      "source": "workshop",
+      "workshop": "3741902515"
+    },
+    {
+      "id": "KickScooterMod",
+      "name": "[B42] Kick Scooters",
+      "source": "workshop",
+      "workshop": "3453879909"
+    },
+    {
+      "id": "KnoxAntidote",
+      "name": "Knox Antidote [B42][MP][SP]",
+      "source": "workshop",
+      "workshop": "3670133839"
+    },
+    {
+      "id": "KnoxMycology",
+      "name": "Knox Mycology B42",
+      "source": "workshop",
+      "workshop": "3752459154"
+    },
+    {
+      "id": "KnoxWeatherReceiver",
+      "name": "Knox Weather Receiver",
+      "source": "workshop",
+      "workshop": "3765053321"
+    },
+    {
+      "id": "KnoxWildlife",
+      "name": "Knox Wildlife",
+      "source": "workshop",
+      "workshop": "3818096743"
+    },
+    {
+      "id": "KRSolarOSFuel",
+      "name": "KR SolarOS - Fuel - Add-on",
+      "source": "workshop",
+      "workshop": "3771716795"
+    },
+    {
+      "id": "KRSolarOSLights",
+      "name": "KR SolarOS - Lights - Add-on",
+      "source": "workshop",
+      "workshop": "3771713623"
+    },
+    {
+      "id": "LEDFlashlight",
+      "name": "LED Lantern",
+      "source": "workshop",
+      "workshop": "3627773043"
+    },
+    {
+      "id": "LevelFurniture",
+      "name": "Level Furniture (Viewpoint)",
+      "source": "workshop",
+      "workshop": "3823984682"
+    },
+    {
+      "id": "LimitedPropaneSupply",
+      "name": "LimitedPropaneSupply",
+      "source": "workshop",
+      "workshop": "3774499542"
+    },
+    {
+      "id": "LockInteriors",
+      "name": "Lock Interiors",
+      "source": "workshop",
+      "workshop": "3435709471"
+    },
+    {
+      "id": "MakeScrews",
+      "name": "Make Screws",
+      "source": "workshop",
+      "workshop": "3638921584"
+    },
+    {
+      "id": "MaskToggleUI",
+      "name": "Mask Toggle UI",
+      "source": "workshop",
+      "workshop": "3662976494"
+    },
+    {
+      "id": "MassiveMilitaryContainer",
+      "name": "Massive Military Containers",
+      "source": "workshop",
+      "workshop": "3774699319"
+    },
+    {
+      "id": "melos_tiles_for_miles_pack",
+      "name": "Melos Tiles For Miles",
+      "source": "workshop",
+      "workshop": "2879745353"
+    },
+    {
+      "id": "MetalSpearB42",
+      "name": "Metal Spear B42",
+      "source": "workshop",
+      "workshop": "3776582701"
+    },
+    {
+      "id": "MissingSkillBooks",
+      "name": "Missing Skill Books",
+      "source": "workshop",
+      "workshop": "3791392735"
+    },
+    {
+      "id": "ModLoadOrderSorterExtensionZB",
+      "name": "Mod Load Order Sorter Extension - ZombieBuddy",
+      "source": "workshop",
+      "workshop": "3809995878"
+    },
+    {
+      "id": "MoreDamagedObjects",
+      "name": "More Damaged Objects",
+      "source": "workshop",
+      "workshop": "3413150945"
+    },
+    {
+      "id": "Mulch",
+      "name": "Mulch — Corpse Disposal & Compost",
+      "source": "workshop",
+      "workshop": "3795893288"
+    },
+    {
+      "id": "MZInteriorsPetyarbuilt",
+      "name": "[JAVA] Motorious Zone Interiors - Petyarbuilt 379 Addon",
+      "source": "workshop",
+      "workshop": "3826175971"
+    },
+    {
+      "id": "MZInteriorsSteering",
+      "name": "[JAVA] Motorious Zone Interiors — Steering + Speedometer",
+      "source": "workshop",
+      "workshop": "3826175971"
+    },
+    {
+      "id": "NightVisionChucked",
+      "name": "Night Vision Chucked",
+      "source": "workshop",
+      "workshop": "2842179206"
+    },
+    {
+      "id": "OptionsSearch",
+      "name": "Options Search",
+      "source": "workshop",
+      "workshop": "3822837481"
+    },
+    {
+      "id": "OxyRefill",
+      "name": "Oxygen Refill",
+      "source": "workshop",
+      "workshop": "3686093952"
+    },
+    {
+      "id": "PAR",
+      "name": "Plysken Attachments Reborn",
+      "source": "workshop",
+      "workshop": "3749848348"
+    },
+    {
+      "id": "PhobosChemistryPathways",
+      "name": "Phobos' Industrial Pathways: Biomass",
+      "source": "workshop",
+      "workshop": "3668197831"
+    },
+    {
+      "id": "PNV",
+      "name": "Night Vision Goggles",
+      "source": "workshop",
+      "workshop": "3470491629"
+    },
+    {
+      "id": "PROJECTRVInterior42",
+      "name": "[B42]PROJECT RV Interior",
+      "source": "workshop",
+      "workshop": "3543229299"
+    },
+    {
+      "id": "ProjectRVInteriorRebase",
+      "name": "Project RV Interior Rebase",
+      "source": "workshop",
+      "workshop": "3712739345"
+    },
+    {
+      "id": "ProjectRVInteriorRebaseExpansion1",
+      "name": "Project RV Interior Rebase Expansion 1",
+      "source": "workshop",
+      "workshop": "3712739345"
+    },
+    {
+      "id": "ProjectRVInteriorRebaseExpansion2",
+      "name": "Project RV Interior Rebase Expansion 2",
+      "source": "workshop",
+      "workshop": "3712739345"
+    },
+    {
+      "id": "ProjectRVInteriorRebaseMilitaryExpansion1",
+      "name": "Project RV Interior Rebase Military Expansion 1",
+      "source": "workshop",
+      "workshop": "3712739345"
+    },
+    {
+      "id": "ProjectViewpointADS",
+      "name": "Project Viewpoint: Recoil & ADS (Viewpoint add-on)",
+      "source": "workshop",
+      "workshop": "3812612054"
+    },
+    {
+      "id": "ProjectViewpointStars",
+      "name": "Project Viewpoint: Kentucky Nights (Beta)",
+      "source": "workshop",
+      "workshop": "3821241473"
+    },
+    {
+      "id": "PVADSViewpointFix",
+      "name": "PVADS Viewpoint 0.1.7 Fix",
+      "source": "workshop",
+      "workshop": "3841449867"
+    },
+    {
+      "id": "PZMagReload",
+      "name": "Visible Magazine Reloads",
+      "source": "workshop",
+      "workshop": "3841515530"
+    },
+    {
+      "id": "PZVoxelStudioViewpoint",
+      "name": "6301 3D models for Viewpoint [sour_kisel]",
+      "source": "workshop",
+      "workshop": "3810302175"
+    },
+    {
+      "id": "RCMilitaryTentsMod",
+      "name": "[B42] Military Tents",
+      "source": "workshop",
+      "workshop": "3718884098"
+    },
+    {
+      "id": "RealLimbs",
+      "name": "Project Real Limbs",
+      "source": "workshop",
+      "workshop": "3827957976"
+    },
+    {
+      "id": "RealVending",
+      "name": "Real Vending",
+      "source": "workshop",
+      "workshop": "3806072658"
+    },
+    {
+      "id": "RedbullSlobodskoy",
+      "name": "[B 42]Red Bull",
+      "source": "workshop",
+      "workshop": "3645178092"
+    },
+    {
+      "id": "RoadHeadlightsLocal",
+      "name": "Viewpoint Road Lights [B42]",
+      "source": "workshop",
+      "workshop": "3825697513"
+    },
+    {
+      "id": "ServingPlates42",
+      "name": "Serving plates",
+      "source": "workshop",
+      "workshop": "3399320470"
+    },
+    {
+      "id": "SimpleSuppressors",
+      "name": "Simple Suppressors",
+      "source": "workshop",
+      "workshop": "3782565181"
+    },
+    {
+      "id": "Siowar_distiller",
+      "name": "FuelCraft",
+      "source": "workshop",
+      "workshop": "3757968563"
+    },
+    {
+      "id": "SkateboardMod",
+      "name": "[B42.12+] Skateboards!",
+      "source": "workshop",
+      "workshop": "3456675747"
+    },
+    {
+      "id": "SkillRecoveryJournal",
+      "name": "Skill Recovery Journal",
+      "source": "workshop",
+      "workshop": "2503622437"
+    },
+    {
+      "id": "SmartTextureLeakFix",
+      "name": "Character Texture VRAM Leak Fix [ZombieBuddy]",
+      "source": "workshop",
+      "workshop": "3821525282"
+    },
+    {
+      "id": "SnackTime89",
+      "name": "SnackTime89 - B42",
+      "source": "workshop",
+      "workshop": "3589560764"
+    },
+    {
+      "id": "SolarFloodlight",
+      "name": "Solar Floodlight",
+      "source": "workshop",
+      "workshop": "3680577450"
+    },
+    {
+      "id": "StackableChairs",
+      "name": "Stackable Chairs",
+      "source": "workshop",
+      "workshop": "3728477819"
+    },
+    {
+      "id": "StandardizedVehicleUpgrades3V",
+      "name": "Standardized Vehicle Upgrades 3 - Vanilla",
+      "source": "workshop",
+      "workshop": "3304582091"
+    },
+    {
+      "id": "SubmarineZR1Alternative",
+      "name": "Submarine ZR-1 - Alternative",
+      "source": "workshop",
+      "workshop": "3835240946"
+    },
+    {
+      "id": "SuporteFuzis",
+      "name": "Weapon Racks",
+      "source": "workshop",
+      "workshop": "3835057498"
+    },
+    {
+      "id": "SurvivorBriefing",
+      "name": "Survivor Briefing",
+      "source": "workshop",
+      "workshop": "3808944882"
+    },
+    {
+      "id": "TaintedWaterIsBad",
+      "name": "Tainted Water is Bad",
+      "source": "workshop",
+      "workshop": "3748011029"
+    },
+    {
+      "id": "TedFoodExpansion",
+      "name": "Ted Food Expansion",
+      "source": "workshop",
+      "workshop": "3717223708"
+    },
+    {
+      "id": "TerziMasasi",
+      "name": "Tailor's Bench",
+      "source": "workshop",
+      "workshop": "3841859057"
+    },
+    {
+      "id": "TienCoolers",
+      "name": "Tien's Coolers",
+      "source": "workshop",
+      "workshop": "3794455791"
+    },
+    {
+      "id": "Tuna_GunRacks",
+      "name": "3D Gun Racks",
+      "source": "workshop",
+      "workshop": "3784677588"
+    },
+    {
+      "id": "Tuna_EquipmentRacks",
+      "name": "3D Equipment Lockers",
+      "source": "workshop",
+      "workshop": "3793403177"
+    },
+    {
+      "id": "UH1Viewpoint",
+      "name": "UH-1 Huey - Viewpoint Support",
+      "source": "workshop",
+      "workshop": "3821934230"
+    },
+    {
+      "id": "UnifiedCarts",
+      "name": "Unified Carts",
+      "source": "workshop",
+      "workshop": "3841311674"
+    },
+    {
+      "id": "UsefulPallets",
+      "name": "Useful Pallets",
+      "source": "workshop",
+      "workshop": "3813053718"
+    },
+    {
+      "id": "VanillaVehiclesAnimated",
+      "name": "Vanilla Vehicles Animated",
+      "source": "workshop",
+      "workshop": "3281755175"
+    },
+    {
+      "id": "VanillaVehiclesAnimated_SVU",
+      "name": "Vanilla Vehicles Animated - Standard Vehicle Upgrades Patch",
+      "source": "workshop",
+      "workshop": "3281755175"
+    },
+    {
+      "id": "ViewpointDeathCam",
+      "name": "Death Cam for Viewpoint",
+      "source": "workshop",
+      "workshop": "3816588758"
+    },
+    {
+      "id": "ViewpointEmissiveEyes",
+      "name": "Emissive Eyes for Viewpoint",
+      "source": "workshop",
+      "workshop": "3821252123"
+    },
+    {
+      "id": "ViewpointHorseSolid",
+      "name": "Project Viewpoint - Solid Horses",
+      "source": "workshop",
+      "workshop": "3820421584"
+    },
+    {
+      "id": "ViewpointImmersiveMap",
+      "name": "Viewpoint Immersive Map",
+      "source": "workshop",
+      "workshop": "3815544725"
+    },
+    {
+      "id": "ViewpointImmersiveWeathers",
+      "name": "Vehicle Handling & Crash Physics",
+      "source": "workshop",
+      "workshop": "3822754688"
+    },
+    {
+      "id": "ViewpointVanillaSteering",
+      "name": "Project Viewpoint - Vanilla Steering",
+      "source": "workshop",
+      "workshop": "3835182791"
+    },
+    {
+      "id": "ViewpointVehicleInteriorFix",
+      "name": "Viewpoint - Vehicle Interior Fix (KI5 & Vanilla)",
+      "source": "workshop",
+      "workshop": "3828075703"
+    },
+    {
+      "id": "ViewpointVisibleLoot",
+      "name": "Viewpoint - Visible Loot",
+      "source": "workshop",
+      "workshop": "3818189653"
+    },
+    {
+      "id": "VisibleVehicleCouplingB42",
+      "name": "Visible Vehicle Coupling (VVC)",
+      "source": "workshop",
+      "workshop": "3807182783"
+    },
+    {
+      "id": "VLS-ISO-VP",
+      "name": "VLS: Visible Laser Sights (VPC)",
+      "source": "workshop",
+      "workshop": "3837617201"
+    },
+    {
+      "id": "VP3DBase",
+      "name": "Viewpoint 3D Basebuilding",
+      "source": "workshop",
+      "workshop": "3848691055"
+    },
+    {
+      "id": "VRAMSteady",
+      "name": "VRAM Steady",
+      "source": "workshop",
+      "workshop": "3819844505"
+    },
+    {
+      "id": "VVA_transparentWindows",
+      "name": "Vanilla Vehicles Animated: window transparency BETA",
+      "source": "workshop",
+      "workshop": "3281755175"
+    },
+    {
+      "id": "VVCViewpoint",
+      "name": "Visible Vehicle Coupling - Viewpoint Addon",
+      "source": "workshop",
+      "workshop": "3824354252"
+    },
+    {
+      "id": "waterpipes",
+      "name": "Water Pipes",
+      "source": "workshop",
+      "workshop": "3739595559"
+    },
+    {
+      "id": "waterpipesviewpoint",
+      "name": "Water Pipes - Viewpoint",
+      "source": "workshop",
+      "workshop": "3739595559"
+    },
+    {
+      "id": "Werkzeuggurtel",
+      "name": "Tool Belt",
+      "source": "workshop",
+      "workshop": "3842499052"
+    },
+    {
+      "id": "xPhone",
+      "name": "xPhone",
+      "source": "workshop",
+      "workshop": "3675737813"
+    },
+    {
+      "id": "ZGlassCutter",
+      "name": "Glass Cutter",
+      "source": "workshop",
+      "workshop": "3671173479"
+    },
+    {
+      "id": "ZombiMZInteriorsBridge",
+      "name": "Viewpoint Interiors - Motorious Zone Bridge",
+      "source": "workshop",
+      "workshop": "3832217878"
+    },
+    {
+      "id": "ZomboTester",
+      "name": "ZomboTester",
+      "source": "workshop",
+      "workshop": "3708434811"
+    }
+  ],
+  "workshop": {
+    "ModLoadOrderSorter_b42": "3423660713",
+    "ModManager": "3567084868",
+    "ATakeABathAndShowerDepthMap": "3592172476",
+    "NeoiUltimateFPS": "3850063946",
+    "CarryingCapacityTweakB42": "3634740886",
+    "HBVCEFb42": "3610677934",
+    "Horse": "3661336777",
+    "HorseUtilityAddon": "3784003967",
+    "LIF": "3473144811",
+    "LivingBooksFramework": "3768770868",
+    "MoodleFramework": "3396446795",
+    "NeatUI_Framework": "3508537032",
+    "RCStructureFramework": "3718883428",
+    "restore_utilities": "3409422147",
+    "restore_utilities_AiwRL": "3409422147",
+    "UnifiedCarryWeightFramework": "3682045254",
+    "ETO_P": "3119788162",
+    "TombBodyTexNUDE": "3429790870",
+    "AuthenticZBackpacks+": "2335368829",
+    "bigbearlake42": "3816175183",
+    "Constown42": "3480990544",
+    "MountCrowCityVanilla": "3500846812",
+    "NellisAFB": "3783433804",
+    "OtrB42": "3820936959",
+    "PIE42": "3507117617",
+    "RaccoonCityB42": "3388468313",
+    "RavenCreekB42": "3484263516",
+    "SZ_Bunker_3": "3733167464",
+    "SZ_Checkpoint1": "3733167464",
+    "SZ_Checkpoint5": "3733167464",
+    "SZ_Checkpoint8": "3733167464",
+    "SZ_Louisville_Military_Complex": "3733167464",
+    "SZ_MarchRidge_ResearchFacility": "3733167464",
+    "SZ_Muldraugh_Traindepot_EVAC": "3733167464",
+    "SZ_MuldraughCrossroads_Checkpoint": "3733167464",
+    "SZ_North_Checkpoint": "3733167464",
+    "SZ_Riverside_Checkpoint_1": "3733167464",
+    "SZ_Riverside_Checkpoint_2": "3733167464",
+    "SZ_The_Mall": "3733167464",
+    "SZ_Westpoint_Bridge_Checkpoint": "3733167464",
+    "VilaZMap": "3524981481",
+    "damnlib": "3171167894",
+    "04dodgeRam": "3846879111",
+    "67gt500": "3026723485",
+    "68firebird": "3258343790",
+    "70barracuda": "2913633066",
+    "70dodge": "2873290424",
+    "70roadRunner": "3642935062",
+    "74amgeneralM151A2": "2785549133",
+    "74amgeneralM151A2extra": "2785549133",
+    "77firebird": "3346905070",
+    "78amgeneralM35A2": "2799152995",
+    "78amgeneralM35A2extra": "2799152995",
+    "78amgeneralM49A2C": "2799152995",
+    "78amgeneralM50A3": "2799152995",
+    "78amgeneralM62": "2799152995",
+    "78lamboCountach": "3726526329",
+    "80manKat1": "3248388837",
+    "82jeepJ10": "2886832257",
+    "82jeepJ10t": "2886832257",
+    "82oshkoshM911": "2618213077",
+    "82porsche911": "3379334330",
+    "83amgeneralM923": "2811383142",
+    "83amgeneralM923extra": "2811383142",
+    "83gmcGseriesVans": "3799732653",
+    "83gmcVanduraATeam": "3799732653",
+    "86chevyCUCV": "3428008364",
+    "86fordE150": "2870394916",
+    "86fordE150dnd": "2870394916",
+    "86fordE150expanded": "2870394916",
+    "86fordE150mm": "2870394916",
+    "86fordE150pd": "2870394916",
+    "86oshkoshP19A": "2566953935",
+    "87fordB700": "3110911330",
+    "87fordF700ArmoredPartsCompatibility": "3774304190",
+    "89fordBronco": "2886833398",
+    "90fordF350ambulance": "2952802178",
+    "91range": "2409333430",
+    "92amgeneralM998": "2642541073",
+    "92amgeneralM998extra": "2642541073",
+    "92fordCVPI": "2962175696",
+    "92nissanGTR": "2846036306",
+    "93mustangSSP": "3001592312",
+    "[B42] 815Tatra": "3404869345",
+    "tsarslib": "3402491515",
+    "[B42] Tatrapan": "3402789975",
+    "AMGeneralTankerFunctionality": "3790021065",
+    "ATT_Hauler": "3412003257",
+    "autotsartrailers": "3402493701",
+    "B42FRUsedCarsAnimAlpha": "3683878228",
+    "CarFixVVA": "3841545642",
+    "damnlibGlass": "3171167894",
+    "DotolWaterTankTrucks": "3753313963",
+    "DotolWaterTankTrucks_KI5_Addon": "3753313963",
+    "DotolWaterTankTrucks_KI5_M50A3_Addon": "3753313963",
+    "FarmTrailer": "3826535986",
+    "FBArmor": "3428748762",
+    "fhqMotoriousZone": "2791656602",
+    "fhqMotoriousZoneRealNames": "2791656602",
+    "FoldThoseRearSeats": "3830233194",
+    "isoContainers": "2625625421",
+    "JullesLiquidTankers": "3833260073",
+    "KI5campers": "3670064951",
+    "KI5trailers": "3330403100",
+    "Lada2107Survivor": "3808240737",
+    "LV200Airliner": "3824463369",
+    "LV93BusinessJet": "3822736890",
+    "MZInteriors": "3826175971",
+    "ProjectALifeNPCs": "3803984183",
+    "Rottten_69Min": "3667389218",
+    "rSemiTruck": "3409472393",
+    "rSemiTruckhM911": "3409472393",
+    "RVTrailerTypeB42": "3775310562",
+    "Swatpack_by_Slobodskoy": "3774820554",
+    "ViewpointInteriors": "3826550325",
+    "ViewpointVehicleFixes": "3841545642",
+    "VVA_PikamyDelight": "3281755175",
+    "Wingsmith": "3822736282",
+    "1970WHITEFREIGHTLINERCOE": "3409946507",
+    "AccessorySkillBonuses": "3768214171",
+    "SPNCC": "3414634809",
+    "TombBody": "3429790870",
+    "TombBodyCustom": "3429790870",
+    "AddSlopFaces": "3810889791",
+    "AddSlopFacesMale": "3810889791",
+    "alicesWeaponSling": "3775549570",
+    "alicesWeaponSlingRadialMenu": "3775549570",
+    "ALifeNpcMap": "3809068618",
+    "AmmoLootDropB42": "3389050623",
+    "AmmoLootDropBox": "3389050623",
+    "AmmoLootDropGunsOfMarzB42": "3779551393",
+    "AmmoLootDropGunsOfMarzB42Box": "3779551393",
+    "AmmoLootDropGunsOfMarzB42Magazine": "3779551393",
+    "AmmoLootDropGunsOfMarzB42Weapon": "3779551393",
+    "AmmoLootDropMagazine": "3389050623",
+    "AmmoLootDropWeapon": "3389050623",
+    "AnimalCrates": "3806526710",
+    "AnimalCratesCompanionSupport": "3806526710",
+    "animaldungtocompostb42": "3644005743",
+    "ArcadiaSpriteConfigCompat_B42": "3782457233",
+    "ARMOR_WEARING_SKILL": "3776014508",
+    "ATA_Petyarbuilt": "3403314193",
+    "AuDmodBetterHeadSmashSoundsB42": "3782609540",
+    "AuDmodDismantleElectronicSoundB42": "3782611959",
+    "AuDmodMechanicSoundB42": "3782604022",
+    "AuDmodTransferItemsSoundsB42": "3782616391",
+    "AuDmodTrueAlertSoundsB42": "3782615823",
+    "AutoFPS60": "3850068016",
+    "AutoKeyRing": "3765689485",
+    "AutomaticRefuelingB42": "3632134603",
+    "B42_FIX_KI5_Hood_Trunk_and_etc": "3782893590",
+    "B42CDRH": "3800366689",
+    "BalaclavaSlot": "3789234614",
+    "BarricadeTheDoor": "3807705597",
+    "BetterStomp": "3727409083",
+    "Bigsalt": "3788533156",
+    "Bigsalt_Bigitem": "3788533156",
+    "Bigsalt_DriedFood": "3788533156",
+    "BreakBigRocks": "3538602374",
+    "BulletproofHelmet": "3649759035",
+    "CarEnterExitFix": "3785695033",
+    "CaseinWoodGlueProductionB42": "3747889793",
+    "CashForGas": "3734602170",
+    "CDViewpointNameTags": "3825990309",
+    "ChestRigWebbing": "3784322163",
+    "ChestRigWebbing_Dual_Slot": "3784322163",
+    "CHRainWash": "3781004551",
+    "ChuckleberryFinnAlertSystem": "3077900375",
+    "ContainerCapacityIndicator": "3789660055",
+    "ContextMenuCleanup": "3780688809",
+    "ContextMenuIconsCore": "3634921455",
+    "Crawl": "3389681552",
+    "CrowbarScrewdriverEntry": "3770164353",
+    "disinfectantcologne": "2897649285",
+    "DismantleAllElectronics": "3776658529",
+    "duffel_backpack": "3707195783",
+    "dustinguished_bolt_cutters": "3671176591",
+    "DynamicGearRattling": "3808152720",
+    "SWMG": "3722064198",
+    "ZombieBuddy": "3619862853",
+    "EscapeFromZomboidFirearms": "3824755284",
+    "EFZ_HotBrass_Support": "3846685630",
+    "EFZGroundModels": "3825657232",
+    "EFZPvadsBridge": "3827714676",
+    "EinarAnimalHitboxes": "3824718209",
+    "errorMagnifier": "2896041179",
+    "EvolvingTraitsWorld": "2914075159",
+    "Expanded_Belt_B42": "3783401258",
+    "FarmingQOL": "3776415036",
+    "FeedThatAnimal": "3487450124",
+    "FittedBarricadesViewpoint": "3845862269",
+    "FittedSheetsViewpoint": "3844771339",
+    "FixedLightOnBeltAF": "3625933422",
+    "ForceWearLoadedBags": "3770548178",
+    "Fox_Butcher_Fix": "3783998596",
+    "FurniturePushPull": "3781319724",
+    "GasMaskAttach": "3693854821",
+    "GlassGreenhouse": "3832261165",
+    "GridZone": "3688135087",
+    "GunMakerB42": "3729342595",
+    "HalfWeightMaterials": "3776526211",
+    "HorsePatch3d": "3813760573",
+    "HotBrassViewpoint": "3819976507",
+    "HydeCoUnderGroundViewpoint": "3839374873",
+    "IIOITM_MoreStories": "3832823732",
+    "ImmersiveBlackouts": "3607686447",
+    "Viewpoint": "3809306528",
+    "ImmersiveDriving": "3817413313",
+    "IntegralSuppressorConversionB42": "3757423226",
+    "InteractionsAmmoCheck": "3834950823",
+    "InteractionsWalkieTalkies": "3840622578",
+    "ItemListViewerRevamped": "3776168792",
+    "Ivmakk_BoilingEggs": "3555791254",
+    "KafeenasCannabisViewpoint": "3819427134",
+    "KentuckyCleanup": "3784237869",
+    "KentuckyMineralTools": "3783074106",
+    "KentuckyWorkstationSalvage": "3783972702",
+    "KeyFob": "3711841780",
+    "KillCount": "2553809727",
+    "KINETIC_RealMotion": "3842195043",
+    "KRCoreOS": "3714654032",
+    "TchernoLib": "3389605231",
+    "LeanAndLie": "3652012357",
+    "LGMainsWater": "3779251515",
+    "LightNailsAndScrews": "3387401141",
+    "LongTermPreservationExtended": "3597673472",
+    "LongTermPreservationExtendedBSS": "3597673472",
+    "LongTermPreservationExtendedHCB": "3597673472",
+    "LongTermPreservationExtendedHM": "3597673472",
+    "LongTermPreservationExtendedKW": "3597673472",
+    "LongTermPreservationExtendedTPT": "3597673472",
+    "LT": "3387547602",
+    "MineLimestone": "3540610462",
+    "ModConfigMenu": "3386620985",
+    "ModernStatusHUD_Remaster": "3844160090",
+    "MZInteriorsISO": "3826175971",
+    "Neat_Building_AddonXP": "3540503606",
+    "Neat_Crafting": "3502080466",
+    "Neat_Crafting_AddonXP": "3540503606",
+    "NellisAFBFix": "3825208209",
+    "NellisAFBFixZombiesLV": "3825208209",
+    "NeoiBallistics": "3850067607",
+    "NeoiCodex": "3850067035",
+    "NeoiHorrorView": "3850057852",
+    "NeoiInterop": "3850066260",
+    "NeoiPatchExpandedBeltHotbar": "3850065991",
+    "NeoiRealisticAudio": "3850064883",
+    "NeoiStoppingPower": "3850064234",
+    "NeoiStormBridges": "3850057852",
+    "NeoiStormFX": "3850057852",
+    "NoMoreSicknessInsideVehicle": "3405033818",
+    "notDeadYet": "3631727340",
+    "OCsPacking": "3626823538",
+    "OGCheeseMaking": "3726233497",
+    "OGCookingExpanded": "3727395976",
+    "OneCleanStab": "3772642726",
+    "PersistentPlayerCorpses": "3658915668",
+    "PFHDTrueCargo": "3806955469",
+    "PhobosIndustrialPathology": "3686101131",
+    "PhobosLib": "3668598865",
+    "PlayerDogTags42": "3677588446",
+    "PopCanRecycling": "3766943917",
+    "Project_Cook": "3490188370",
+    "ProjectALifeTeamVoices": "3839386402",
+    "ProjectReflectionsV2": "3835034413",
+    "PropaneRefuel": "3778284920",
+    "Proper_Infected_Wounds_b42": "3410729454",
+    "PRV_SafehouseExitFix": "3677265317",
+    "PushVehicle": "3780639614",
+    "PZOPatchKeyRingKnox": "3850065790",
+    "PZOPatchPhobosZReVaccinStub": "3850065537",
+    "QuailityOfLifeFeaturesMP": "3784806342",
+    "RadialBarricade": "3629305884",
+    "RadioVoices": "3828360540",
+    "Railings3D": "3825682908",
+    "RainKillsFire": "3454255518",
+    "ReactiveSE": "3656190498",
+    "RealisticDoorImpacts": "3820462383",
+    "RealRecoil": "3846002272",
+    "RebalancedPropMoving": "3775407557",
+    "RecipeTracker": "3776025021",
+    "RedsQuickRead": "3775966318",
+    "ReloadBackAgain": "3837229266",
+    "Removechocolates": "3426271308",
+    "RepairAnyClothes": "2142622992",
+    "ResearchLabInternProfession": "3615135168",
+    "ReverseLights": "3811587223",
+    "RollingHillsPhysics": "3817555882",
+    "RoosterCrow": "3808848579",
+    "RVInteriorExpansion": "3618427553",
+    "RVInteriorExpansionPart2": "3622163276",
+    "RVmilitaryaddon": "3614959302",
+    "SalvageWorks": "3732507384",
+    "SandboxSettings": "3386906181",
+    "SimpleContextMenuIcons": "3634921763",
+    "SitReadFaster": "3775513219",
+    "SkillBookExpansionB42": "3557111695",
+    "SkillCraftBoostB42": "3736950161",
+    "SLBatteryPack": "3683488496",
+    "SMBStreetNames": "3647280706",
+    "Snowman": "3669451917",
+    "SPNCCDetails": "3414634809",
+    "SporchiTreeSeeds": "3640289746",
+    "StandardizedVehicleUpgrades3Core": "3403490889",
+    "StarlitLibrary": "3378285185",
+    "StaticObjectControl": "3833394051",
+    "Survival_Diaries": "3637063852",
+    "SurvivalDiariesB4219Fix": "3756256121",
+    "TacticalFlashlightAnimationB42": "3786120850",
+    "TakeABathAndShowerNew": "3592172476",
+    "TakeMoreBricks": "3809831561",
+    "TerziMasasi_TWA": "3843719267",
+    "TerziMasasi_VGE": "3844102274",
+    "TerziMasasi_VOE": "3844102274",
+    "TheyKnewContinued_AZBP": "3813362974",
+    "TheyKnewContinued_ZVV": "3813362974",
+    "tofmodoptionsfix": "3560668866",
+    "TooltipLib": "3694097672",
+    "TotalWeightRebalance": "3786993262",
+    "twistcamping": "3738162759",
+    "twistdufflebag": "3737772445",
+    "twistdufflebag_authenticz": "3737772445",
+    "twistimso": "3575778063",
+    "twistonfireisboring": "3650822948",
+    "twistrecovery": "3687841589",
+    "twisttool": "3715296334",
+    "TwoWeaponsOnBack": "3778319798",
+    "UnclearEatStackButton": "3657973935",
+    "undying_optimizer": "3777958977",
+    "vac_mod_b42_19": "3649836203",
+    "vac_transplant_crop": "3782193333",
+    "VB_DaysGone_Counter": "3733659974",
+    "VehicleGroundGuard": "3690308807",
+    "VehicleTrunkCraftingSurface": "3717886348",
+    "ViewpointAdvancedThrowables": "3813194971",
+    "ViewpointALife": "3822854313",
+    "ViewpointBloodFX": "3811472160",
+    "ViewpointBodycam": "3818432217",
+    "ViewpointFences3D": "3814486926",
+    "ViewpointFreeAim": "3820063546",
+    "ViewpointGoMGunplayPatch": "3841307078",
+    "GunsOfMarz": "3722134990",
+    "ViewpointOfMarz": "3819820321",
+    "ViewpointPZOCompatibility": "3815225881",
+    "ViewpointRadialCursor": "3821900767",
+    "ViewpointRealisticGunSmoke": "3832914606",
+    "ViewpointRollingHills": "3815630947",
+    "ViewpointTrueBallistics": "3812864848",
+    "ViewpointVehicleTopSpeed": "3817276586",
+    "VisibleHelicopterEvent": "3819322670",
+    "VisibleVehicleCorpses": "3832452920",
+    "VisibleVehicleCorpsesCore": "3832452920",
+    "VisibleVehicleCorpsesMZ": "3832452920",
+    "VisibleVehicleCorpsesVanilla": "3832452920",
+    "VMZNEW": "3436499337",
+    "VSUIKI5": "3501302358",
+    "VVA_cullseats": "3281755175",
+    "VVA_snapDoors": "3281755175",
+    "WasherRags": "3783379200",
+    "WildMaker": "3747795879",
+    "WireToNails42": "3688039727",
+    "WorkingClayPot": "3809551371",
+    "XCarDismantle": "3837227760",
+    "xPhoneSoundPack": "3676436513",
+    "YAPZLib": "3624971238",
+    "YeastCultivationB42": "3747490069",
+    "ZDVTBCompat": "3819623420",
+    "ZeroWeightKeys_B42": "3776502124",
+    "ZomboidRichPresence": "3785376350",
+    "ZVirusVaccine42BETA": "3615135168",
+    "CompanionDogs": "3740052292",
+    "CompanionCat": "3791294616",
+    "CompanionDogsDoberman": "3770795385",
+    "CompanionDogsLabrador": "3779327129",
+    "CompanionDogsMalinois": "3808688990",
+    "CVI": "3749026793",
+    "CVLS": "3719237374",
+    "DetailedModelsGloves": "3828760645",
+    "HydeCoBeavers": "3811677062",
+    "HydeCoFrogs": "3811679237",
+    "HydeCoSquirrels": "3808150913",
+    "JoesBags": "3841506764",
+    "KnoxInventoryBeta": "3816775774",
+    "LiveWristwatch": "3828228765",
+    "MilitaryPonchosRELOADED": "3439247001",
+    "PeixesBRExpansion": "3784235810",
+    "PZCrossbows": "3758880254",
+    "PZMagPouches": "3847259322",
+    "RealisticBackpacksB42": "3783517891",
+    "SVRPClassicBows": "3776949545",
+    "TombBodyCompat": "3431734923",
+    "TombWardrobeALT": "3616536783",
+    "VanillaGearExpanded": "3401134276",
+    "VanillaOutfitsExpanded": "3783094058",
+    "VisibleHolsterBelt": "3827336316",
+    "VisibleHolsterBeltTomb": "3827336316",
+    "1299328280/ToadTraits": "1299328280",
+    "AfterTheBeep": "3818840339",
+    "AuDmodCanRepairDoorsB42": "3798211972",
+    "BB4213_Achievements": "3654477633",
+    "BloodyWounds": "3786258719",
+    "CamRecorder": "3840702720",
+    "Chinook": "3811987208",
+    "ClothingLine": "3282215361",
+    "DirtyHands": "3715641027",
+    "ElyonLib": "3384377738",
+    "EURY_ANIMALCARE": "3582024827",
+    "FightZ": "3759676725",
+    "flipvehicleplustrailer": "3430172149",
+    "FunctionalAppliances2": "3042138819",
+    "FunctionalGutters": "3439305933",
+    "GunToolKitMod": "3720798548",
+    "HydeCoBees": "3430224478",
+    "HydeCoOrchard": "3815617457",
+    "HydeCoUnderGround": "3811471690",
+    "ItIsOfInterestToMe": "3796373365",
+    "Ivmakk_MilkThemAll": "3568280195",
+    "KafeenasCannabisB42": "3819427134",
+    "KeyGlowB42": "3784912695",
+    "KRSolarOS": "3771709541",
+    "LastCupCoffee": "3740865682",
+    "LifestyleInstrumentsOnly": "3844093997",
+    "LivestockPanelPlus": "3783623999",
+    "MeatCookingLevels": "3761350573",
+    "ModLoadOrderSorterExtension": "3809995878",
+    "ModManagerExtension": "3809991837",
+    "ModManagerExtensionZB": "3809991837",
+    "MPOptimizer": "3787481250",
+    "N3WOMapOverhaul": "3785033563",
+    "Neat_Building": "3536052310",
+    "NeatCrafting_ShowAllRecipes_Addon": "3635809875",
+    "NeatLockpicking": "3783535220",
+    "NeatUI_CharacterInfo": "3820447225",
+    "NeatUI_Mechanics": "3832114824",
+    "NeatUI_XPDrop": "3760545452",
+    "NeoiBracingStance": "3850067355",
+    "NeoiRealisticRecoil": "3850064581",
+    "NeoiStorm": "3850057852",
+    "OldPoint": "3815999052",
+    "PalmPilots": "3776531193",
+    "PixelStrikeIndicator": "3793657917",
+    "PK42Psychopath": "3736555309",
+    "ProjectALifeJimmy": "3806944055",
+    "ProjectRPGExpanded": "3826426915",
+    "ProjectWriting": "3796402502",
+    "PropaneExchangeCabinet": "3763470184",
+    "PZCustomIntros": "3830292718",
+    "Railroader": "3774360904",
+    "RealisticDash": "3635591071",
+    "RealisticVehicleMechanics": "3780938346",
+    "ReloadAllAmmo": "3774932027",
+    "stanks_suicide": "3426448380",
+    "SurvivorQuirks": "3759277273",
+    "TDS_IDCards": "3654929243",
+    "TheyKnewContinued": "3813362974",
+    "TrueSmoking": "3423984426",
+    "twistbettercharacterinfo": "3488600400",
+    "twistdwimc": "3576268735",
+    "twistonfirebetterfishing": "3570485296",
+    "twisttrapping": "3573232324",
+    "twisttrappingvanilla": "3573232324",
+    "UH1": "3821934230",
+    "VB_CommonSense": "3750253491",
+    "VehicleSafety": "3685035630",
+    "ViewpointWorkingTVs": "3821610732",
+    "ZombieBloodCamouflage": "3775229946",
+    "ZomboidDrugzz": "3747951740",
+    "1299328280/ToadTraitsDisablePrepared": "1299328280",
+    "1299328280/ToadTraitsDisableSpec": "1299328280",
+    "AddSlopFacesNeckFixTombBodyTexNUDE": "3810889791",
+    "AnimalBarns": "3807514980",
+    "B42Horticulture": "3650168851",
+    "B42Survival": "3402516345",
+    "BabyAnimalFood": "3422249642",
+    "BadSadsOutbreakSmokers": "3747865552",
+    "UnofficialMappersCommunityTilePack": "3628736763",
+    "BarricadesRebuilt": "3795855624",
+    "BartenderCocktails": "3784734749",
+    "batman_TimberChainsaw": "3810638546",
+    "BetterFireExtinguishers": "3795847162",
+    "BicycleMod": "3461415167",
+    "CaffeineMakesSense": "3682557825",
+    "CarRoofFix": "3781616141",
+    "CasualtiesUndead": "3805748433",
+    "cctvbase": "3785808650",
+    "CHFatTallowSoap": "3785593707",
+    "CompanionCatAdditionalBreed": "3848802715",
+    "CompostFromVegetation": "3189992902",
+    "CutThatTree": "3739210444",
+    "DCI": "3776959856",
+    "Dry&Cure": "3776848101",
+    "dustinguished_cleaning_wipes": "3755185651",
+    "EFzFWorkbench": "3842512844",
+    "EFZWeaponStand": "3847852361",
+    "electronicdoorlock": "3736613650",
+    "ExtendedBurnTreatment": "3774553126",
+    "FittedBarricades": "3795414660",
+    "FittedSheets": "3794207681",
+    "FreshBoxPortions": "3782290703",
+    "FunctionalCarLift": "3464551542",
+    "FunctionalCarWash": "3749404383",
+    "GasPumpIndicator": "3755993986",
+    "GetSaltFromSaltLicks": "3784926561",
+    "GrapplingRope": "3842199842",
+    "GraveIntentions": "3775983961",
+    "GRM-MyOwnWell": "3549290115",
+    "GunsOfMarzRetextured": "3842830818",
+    "GunsOfYor": "3836434826",
+    "HandsOnInteractionsVP": "3827791363",
+    "HandsOnViewpointCamera": "3827791363",
+    "HBAmmoCraft": "3610677934",
+    "HDsGasBurner": "3834651820",
+    "ImmersiveLore": "3000924731",
+    "ImprovisedSilencers": "3779164273",
+    "Injured": "3841260770",
+    "InspectYourWeapon": "3838486440",
+    "InspectYourWeaponViewpoint": "3838486440",
+    "InteractiveTailoring": "3522680786",
+    "ItemCondition_KingEJ": "3641048285",
+    "JoesPowerStations": "3841054247",
+    "JullesPortableLadders": "3836958908",
+    "JumboStumpsDoneRight": "3795894742",
+    "JumperCables": "3741902515",
+    "KickScooterMod": "3453879909",
+    "KnoxAntidote": "3670133839",
+    "KnoxMycology": "3752459154",
+    "KnoxWeatherReceiver": "3765053321",
+    "KnoxWildlife": "3818096743",
+    "KRSolarOSFuel": "3771716795",
+    "KRSolarOSLights": "3771713623",
+    "LEDFlashlight": "3627773043",
+    "LevelFurniture": "3823984682",
+    "LimitedPropaneSupply": "3774499542",
+    "LockInteriors": "3435709471",
+    "MakeScrews": "3638921584",
+    "MaskToggleUI": "3662976494",
+    "MassiveMilitaryContainer": "3774699319",
+    "melos_tiles_for_miles_pack": "2879745353",
+    "MetalSpearB42": "3776582701",
+    "MissingSkillBooks": "3791392735",
+    "ModLoadOrderSorterExtensionZB": "3809995878",
+    "MoreDamagedObjects": "3413150945",
+    "Mulch": "3795893288",
+    "MZInteriorsPetyarbuilt": "3826175971",
+    "MZInteriorsSteering": "3826175971",
+    "NightVisionChucked": "2842179206",
+    "OptionsSearch": "3822837481",
+    "OxyRefill": "3686093952",
+    "PAR": "3749848348",
+    "PhobosChemistryPathways": "3668197831",
+    "PNV": "3470491629",
+    "PROJECTRVInterior42": "3543229299",
+    "ProjectRVInteriorRebase": "3712739345",
+    "ProjectRVInteriorRebaseExpansion1": "3712739345",
+    "ProjectRVInteriorRebaseExpansion2": "3712739345",
+    "ProjectRVInteriorRebaseMilitaryExpansion1": "3712739345",
+    "ProjectViewpointADS": "3812612054",
+    "ProjectViewpointStars": "3821241473",
+    "PVADSViewpointFix": "3841449867",
+    "PZMagReload": "3841515530",
+    "PZVoxelStudioViewpoint": "3810302175",
+    "RCMilitaryTentsMod": "3718884098",
+    "RealLimbs": "3827957976",
+    "RealVending": "3806072658",
+    "RedbullSlobodskoy": "3645178092",
+    "RoadHeadlightsLocal": "3825697513",
+    "ServingPlates42": "3399320470",
+    "SimpleSuppressors": "3782565181",
+    "Siowar_distiller": "3757968563",
+    "SkateboardMod": "3456675747",
+    "SkillRecoveryJournal": "2503622437",
+    "SmartTextureLeakFix": "3821525282",
+    "SnackTime89": "3589560764",
+    "SolarFloodlight": "3680577450",
+    "StackableChairs": "3728477819",
+    "StandardizedVehicleUpgrades3V": "3304582091",
+    "SubmarineZR1Alternative": "3835240946",
+    "SuporteFuzis": "3835057498",
+    "SurvivorBriefing": "3808944882",
+    "TaintedWaterIsBad": "3748011029",
+    "TedFoodExpansion": "3717223708",
+    "TerziMasasi": "3841859057",
+    "TienCoolers": "3794455791",
+    "Tuna_GunRacks": "3784677588",
+    "Tuna_EquipmentRacks": "3793403177",
+    "UH1Viewpoint": "3821934230",
+    "UnifiedCarts": "3841311674",
+    "UsefulPallets": "3813053718",
+    "VanillaVehiclesAnimated": "3281755175",
+    "VanillaVehiclesAnimated_SVU": "3281755175",
+    "ViewpointDeathCam": "3816588758",
+    "ViewpointEmissiveEyes": "3821252123",
+    "ViewpointHorseSolid": "3820421584",
+    "ViewpointImmersiveMap": "3815544725",
+    "ViewpointImmersiveWeathers": "3822754688",
+    "ViewpointVanillaSteering": "3835182791",
+    "ViewpointVehicleInteriorFix": "3828075703",
+    "ViewpointVisibleLoot": "3818189653",
+    "VisibleVehicleCouplingB42": "3807182783",
+    "VLS-ISO-VP": "3837617201",
+    "VP3DBase": "3848691055",
+    "VRAMSteady": "3819844505",
+    "VVA_transparentWindows": "3281755175",
+    "VVCViewpoint": "3824354252",
+    "waterpipes": "3739595559",
+    "waterpipesviewpoint": "3739595559",
+    "Werkzeuggurtel": "3842499052",
+    "xPhone": "3675737813",
+    "ZGlassCutter": "3671173479",
+    "ZombiMZInteriorsBridge": "3832217878",
+    "ZomboTester": "3708434811"
+  },
+  "workshop_item_count": 521,
+  "workshop_items": [
+    "1299328280",
+    "2142622992",
+    "2335368829",
+    "2409333430",
+    "2503622437",
+    "2553809727",
+    "2566953935",
+    "2618213077",
+    "2625625421",
+    "2642541073",
+    "2785549133",
+    "2791656602",
+    "2799152995",
+    "2811383142",
+    "2842179206",
+    "2846036306",
+    "2870394916",
+    "2873290424",
+    "2879745353",
+    "2886832257",
+    "2886833398",
+    "2896041179",
+    "2897649285",
+    "2913633066",
+    "2914075159",
+    "2952802178",
+    "2962175696",
+    "3000924731",
+    "3001592312",
+    "3026723485",
+    "3042138819",
+    "3077900375",
+    "3110911330",
+    "3119788162",
+    "3171167894",
+    "3189992902",
+    "3248388837",
+    "3258343790",
+    "3281755175",
+    "3282215361",
+    "3304582091",
+    "3330403100",
+    "3346905070",
+    "3378285185",
+    "3379334330",
+    "3384377738",
+    "3386620985",
+    "3386906181",
+    "3387401141",
+    "3387547602",
+    "3388468313",
+    "3389050623",
+    "3389605231",
+    "3389681552",
+    "3396446795",
+    "3399320470",
+    "3401134276",
+    "3402491515",
+    "3402493701",
+    "3402516345",
+    "3402789975",
+    "3403314193",
+    "3403490889",
+    "3404869345",
+    "3405033818",
+    "3409422147",
+    "3409472393",
+    "3409946507",
+    "3410729454",
+    "3412003257",
+    "3413150945",
+    "3414634809",
+    "3422249642",
+    "3423660713",
+    "3423984426",
+    "3426271308",
+    "3426448380",
+    "3428008364",
+    "3428748762",
+    "3429790870",
+    "3430172149",
+    "3430224478",
+    "3431734923",
+    "3435709471",
+    "3436499337",
+    "3439247001",
+    "3439305933",
+    "3453879909",
+    "3454255518",
+    "3456675747",
+    "3461415167",
+    "3464551542",
+    "3470491629",
+    "3473144811",
+    "3480990544",
+    "3484263516",
+    "3487450124",
+    "3488600400",
+    "3490188370",
+    "3500846812",
+    "3501302358",
+    "3502080466",
+    "3507117617",
+    "3508537032",
+    "3522680786",
+    "3524981481",
+    "3536052310",
+    "3538602374",
+    "3540503606",
+    "3540610462",
+    "3543229299",
+    "3549290115",
+    "3555791254",
+    "3557111695",
+    "3560668866",
+    "3567084868",
+    "3568280195",
+    "3570485296",
+    "3573232324",
+    "3575778063",
+    "3576268735",
+    "3582024827",
+    "3589560764",
+    "3592172476",
+    "3597673472",
+    "3607686447",
+    "3610677934",
+    "3614959302",
+    "3615135168",
+    "3616536783",
+    "3618427553",
+    "3619862853",
+    "3622163276",
+    "3624971238",
+    "3625933422",
+    "3626823538",
+    "3627773043",
+    "3628736763",
+    "3629305884",
+    "3631727340",
+    "3632134603",
+    "3634740886",
+    "3634921455",
+    "3634921763",
+    "3635591071",
+    "3635809875",
+    "3637063852",
+    "3638921584",
+    "3640289746",
+    "3641048285",
+    "3642935062",
+    "3644005743",
+    "3645178092",
+    "3647280706",
+    "3649759035",
+    "3649836203",
+    "3650168851",
+    "3650822948",
+    "3652012357",
+    "3654477633",
+    "3654929243",
+    "3656190498",
+    "3657973935",
+    "3658915668",
+    "3661336777",
+    "3662976494",
+    "3667389218",
+    "3668197831",
+    "3668598865",
+    "3669451917",
+    "3670064951",
+    "3670133839",
+    "3671173479",
+    "3671176591",
+    "3675737813",
+    "3676436513",
+    "3677265317",
+    "3677588446",
+    "3680577450",
+    "3682045254",
+    "3682557825",
+    "3683488496",
+    "3683878228",
+    "3685035630",
+    "3686093952",
+    "3686101131",
+    "3687841589",
+    "3688039727",
+    "3688135087",
+    "3690308807",
+    "3693854821",
+    "3694097672",
+    "3707195783",
+    "3708434811",
+    "3711841780",
+    "3712739345",
+    "3714654032",
+    "3715296334",
+    "3715641027",
+    "3717223708",
+    "3717886348",
+    "3718883428",
+    "3718884098",
+    "3719237374",
+    "3720798548",
+    "3722064198",
+    "3722134990",
+    "3726233497",
+    "3726526329",
+    "3727395976",
+    "3727409083",
+    "3728477819",
+    "3729342595",
+    "3732507384",
+    "3733167464",
+    "3733659974",
+    "3734602170",
+    "3736555309",
+    "3736613650",
+    "3736950161",
+    "3737772445",
+    "3738162759",
+    "3739210444",
+    "3739595559",
+    "3740052292",
+    "3740865682",
+    "3741902515",
+    "3747490069",
+    "3747795879",
+    "3747865552",
+    "3747889793",
+    "3747951740",
+    "3748011029",
+    "3749026793",
+    "3749404383",
+    "3749848348",
+    "3750253491",
+    "3752459154",
+    "3753313963",
+    "3755185651",
+    "3755993986",
+    "3756256121",
+    "3757423226",
+    "3757968563",
+    "3758880254",
+    "3759277273",
+    "3759676725",
+    "3760545452",
+    "3761350573",
+    "3763470184",
+    "3765053321",
+    "3765689485",
+    "3766943917",
+    "3768214171",
+    "3768770868",
+    "3770164353",
+    "3770548178",
+    "3770795385",
+    "3771709541",
+    "3771713623",
+    "3771716795",
+    "3772642726",
+    "3774304190",
+    "3774360904",
+    "3774499542",
+    "3774553126",
+    "3774699319",
+    "3774820554",
+    "3774932027",
+    "3775229946",
+    "3775310562",
+    "3775407557",
+    "3775513219",
+    "3775549570",
+    "3775966318",
+    "3775983961",
+    "3776014508",
+    "3776025021",
+    "3776168792",
+    "3776415036",
+    "3776502124",
+    "3776526211",
+    "3776531193",
+    "3776582701",
+    "3776658529",
+    "3776848101",
+    "3776949545",
+    "3776959856",
+    "3777958977",
+    "3778284920",
+    "3778319798",
+    "3779164273",
+    "3779251515",
+    "3779327129",
+    "3779551393",
+    "3780639614",
+    "3780688809",
+    "3780938346",
+    "3781004551",
+    "3781319724",
+    "3781616141",
+    "3782193333",
+    "3782290703",
+    "3782457233",
+    "3782565181",
+    "3782604022",
+    "3782609540",
+    "3782611959",
+    "3782615823",
+    "3782616391",
+    "3782893590",
+    "3783074106",
+    "3783094058",
+    "3783379200",
+    "3783401258",
+    "3783433804",
+    "3783517891",
+    "3783535220",
+    "3783623999",
+    "3783972702",
+    "3783998596",
+    "3784003967",
+    "3784235810",
+    "3784237869",
+    "3784322163",
+    "3784677588",
+    "3784734749",
+    "3784806342",
+    "3784912695",
+    "3784926561",
+    "3785033563",
+    "3785376350",
+    "3785593707",
+    "3785695033",
+    "3785808650",
+    "3786120850",
+    "3786258719",
+    "3786993262",
+    "3787481250",
+    "3788533156",
+    "3789234614",
+    "3789660055",
+    "3790021065",
+    "3791294616",
+    "3791392735",
+    "3793403177",
+    "3793657917",
+    "3794207681",
+    "3794455791",
+    "3795414660",
+    "3795847162",
+    "3795855624",
+    "3795893288",
+    "3795894742",
+    "3796373365",
+    "3796402502",
+    "3798211972",
+    "3799732653",
+    "3800366689",
+    "3803984183",
+    "3805748433",
+    "3806072658",
+    "3806526710",
+    "3806944055",
+    "3806955469",
+    "3807182783",
+    "3807514980",
+    "3807705597",
+    "3808150913",
+    "3808152720",
+    "3808240737",
+    "3808688990",
+    "3808848579",
+    "3808944882",
+    "3809068618",
+    "3809306528",
+    "3809551371",
+    "3809831561",
+    "3809991837",
+    "3809995878",
+    "3810302175",
+    "3810638546",
+    "3810889791",
+    "3811471690",
+    "3811472160",
+    "3811587223",
+    "3811677062",
+    "3811679237",
+    "3811987208",
+    "3812612054",
+    "3812864848",
+    "3813053718",
+    "3813194971",
+    "3813362974",
+    "3813760573",
+    "3814486926",
+    "3815225881",
+    "3815544725",
+    "3815617457",
+    "3815630947",
+    "3815999052",
+    "3816175183",
+    "3816588758",
+    "3816775774",
+    "3817276586",
+    "3817413313",
+    "3817555882",
+    "3818096743",
+    "3818189653",
+    "3818432217",
+    "3818840339",
+    "3819322670",
+    "3819427134",
+    "3819623420",
+    "3819820321",
+    "3819844505",
+    "3819976507",
+    "3820063546",
+    "3820421584",
+    "3820447225",
+    "3820462383",
+    "3820936959",
+    "3821241473",
+    "3821252123",
+    "3821525282",
+    "3821610732",
+    "3821900767",
+    "3821934230",
+    "3822736282",
+    "3822736890",
+    "3822754688",
+    "3822837481",
+    "3822854313",
+    "3823984682",
+    "3824354252",
+    "3824463369",
+    "3824718209",
+    "3824755284",
+    "3825208209",
+    "3825657232",
+    "3825682908",
+    "3825697513",
+    "3825990309",
+    "3826175971",
+    "3826426915",
+    "3826535986",
+    "3826550325",
+    "3827336316",
+    "3827714676",
+    "3827791363",
+    "3827957976",
+    "3828075703",
+    "3828228765",
+    "3828360540",
+    "3828760645",
+    "3830233194",
+    "3830292718",
+    "3832114824",
+    "3832217878",
+    "3832261165",
+    "3832452920",
+    "3832823732",
+    "3832914606",
+    "3833260073",
+    "3833394051",
+    "3834651820",
+    "3834950823",
+    "3835034413",
+    "3835057498",
+    "3835182791",
+    "3835240946",
+    "3836434826",
+    "3836958908",
+    "3837227760",
+    "3837229266",
+    "3837617201",
+    "3838486440",
+    "3839374873",
+    "3839386402",
+    "3840622578",
+    "3840702720",
+    "3841054247",
+    "3841260770",
+    "3841307078",
+    "3841311674",
+    "3841449867",
+    "3841506764",
+    "3841515530",
+    "3841545642",
+    "3841859057",
+    "3842195043",
+    "3842199842",
+    "3842499052",
+    "3842512844",
+    "3842830818",
+    "3843719267",
+    "3844093997",
+    "3844102274",
+    "3844160090",
+    "3844771339",
+    "3845862269",
+    "3846002272",
+    "3846685630",
+    "3846879111",
+    "3847259322",
+    "3847852361",
+    "3848691055",
+    "3848802715",
+    "3850057852",
+    "3850063946",
+    "3850064234",
+    "3850064581",
+    "3850064883",
+    "3850065537",
+    "3850065790",
+    "3850065991",
+    "3850066260",
+    "3850067035",
+    "3850067355",
+    "3850067607",
+    "3850068016"
+  ],
+  "local_mods": [],
+  "targets": {
+    "global": "Zomboid/mods/default.txt",
+    "save": "Zomboid/Saves/<Mode>/<SaveName>/mods.txt"
+  },
+  "file_format": {
+    "encoding": "ASCII",
+    "line_endings": "CRLF",
+    "header": "VERSION = 1,",
+    "blocks": [
+      "mods",
+      "maps"
+    ],
+    "note": "A ket cel ugyanazt a tartalmat kapja; a maps blokk ures."
+  },
+  "sort_order": {
+    "algorithm": "ModLoadOrderSorter_b42 (MLOS) logika",
+    "steps": [
+      "ModManager / ModManagerServer / modoptions elore",
+      "loadFirst=on (sorting_rules.txt: NeoiUltimateFPS)",
+      "kategoria: coreRequirement, tweaks, resource, map, vehicle, code, clothes, ui, other, translation",
+      "loadLast=on hatulra",
+      "abc a mod id szerint",
+      "topologikus rendezes a require= / loadAfter= / loadBefore= fuggosegek szerint"
+    ],
+    "violations": 0,
+    "cycles": 0
+  },
+  "ambiguous_workshop_ids": [],
+  "unresolved": []
+}

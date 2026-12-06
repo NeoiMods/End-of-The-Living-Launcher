@@ -622,16 +622,16 @@
 
     // ---- 0.9.0 ----
     '0.9.0 – Blackout Protocol egyjátékos mód': '0.9.0 – Blackout Protocol single-player mode',
-    'A launcher új gombbal bővült: a SINGLE-PLAYER gombbal átvált a Blackout Protocol – New Era egyjátékos modpackra (709 item, közel 709 mod). A háttér, a feliratok és a modlista is átvált, a MULTIPLAYER gombbal pedig minden visszaáll az End of The Living szerverre. A játék egyik módban sem indul el magától: a JÁTÉK INDÍTÁSA gombra kell kattintani, és a Project Zomboid a főmenübe indul.':
-      'The launcher gained a new button: SINGLE-PLAYER switches to the Blackout Protocol – New Era single-player modpack (709 items, nearly 709 mods). The background, the titles and the mod list switch too, and MULTIPLAYER restores the End of The Living server. The game never starts by itself in either mode: press LAUNCH GAME and Project Zomboid opens on the main menu.',
+    'A launcher új gombbal bővült: a SINGLE-PLAYER gombbal átvált a Blackout Protocol – New Era egyjátékos modpackra (702 item, közel 702 mod). A háttér, a feliratok és a modlista is átvált, a MULTIPLAYER gombbal pedig minden visszaáll az End of The Living szerverre. A játék egyik módban sem indul el magától: a JÁTÉK INDÍTÁSA gombra kell kattintani, és a Project Zomboid a főmenübe indul.':
+      'The launcher gained a new button: SINGLE-PLAYER switches to the Blackout Protocol – New Era single-player modpack (702 items, nearly 702 mods). The background, the titles and the mod list switch too, and MULTIPLAYER restores the End of The Living server. The game never starts by itself in either mode: press LAUNCH GAME and Project Zomboid opens on the main menu.',
     'Új SINGLE-PLAYER / MULTIPLAYER gomb a JÁTÉK INDÍTÁSA fölött – a módváltás nem indítja el a játékot.':
       'New SINGLE-PLAYER / MULTIPLAYER button above LAUNCH GAME – switching modes does not start the game.',
     'Blackout Protocol – New Era: a 3814595736-os Steam kollekció telepítése ugyanazzal a mechanikával, mint a szerver modpack (feliratkozás, letöltés, engedélyezés).':
       'Blackout Protocol – New Era: the 3814595736 Steam collection installs with the same mechanism as the server modpack (subscribe, download, enable).',
-    'Az első belépésnél figyelmeztetés a méretről (709 item, 709 mod, hosszú letöltés) „Ne mutasd többet” lehetőséggel.':
-      'A size warning on first entry (709 items, 709 mods, long download) with a “Do not show again” option.',
-    'A launcher bemásolja a modpackhoz tartozó config fájlt a játékba, amint az felkerül a repóba (Master/blackout/index.json).':
-      'The launcher copies the modpack config into the game as soon as it is uploaded to the repo (Master/blackout/index.json).',
+    'Az első belépésnél figyelmeztetés a méretről (702 item, 702 mod, hosszú letöltés) „Ne mutasd többet” lehetőséggel.':
+      'A size warning on first entry (702 items, 702 mods, long download) with a “Do not show again” option.',
+    'A launcher bemásolja a modpackhoz tartozó config fájlt a játékba, amint az felkerül a repóba (Master/index.json).':
+      'The launcher copies the modpack config into the game as soon as it is uploaded to the repo (Master/index.json).',
     'Új háttér és Blackout feliratok egyjátékos módban; visszaváltáskor minden az End of The Living kinézetre áll vissza.':
       'A new background and Blackout titles in single-player mode; switching back restores the End of The Living look.',
 
