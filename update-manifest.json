@@ -1,6 +1,6 @@
 {
-  "version": "0.9.58",
-  "sha": "05bc1cd11a9bacf4785cf3622024902709b6a67c",
+  "version": "0.9.59",
+  "sha": "bb06c6ccefaf510b1c799fcff0e3099ca152a6bb",
   "files": [
     {
       "path": "assets/bg-blackout.jpg",
@@ -30,7 +30,7 @@
     {
       "path": "assets/blackout/configs/Zomboid/Lua/pz_modlist_settings.cfg",
       "size": 10830,
-      "sha256": "d7065091a313905182af92cc42873951316477c2123ee67a05c642404e58c27f"
+      "sha256": "3346b172bff8c80e01e186a65886460607743a871da3e051ef37aab66e547476"
     },
     {
       "path": "assets/blackout/configs/Zomboid/Lua/saved_builds.txt",
@@ -44,8 +44,8 @@
     },
     {
       "path": "assets/blackout/configs/Zomboid/mods/default.txt",
-      "size": 17561,
-      "sha256": "4c3fa62d335b53d1a6ff266431fabb3c109c335104be53996d1915a4bdb6d458"
+      "size": 17550,
+      "sha256": "e0d83137b31d9e7b9a45b2fca214bcd2260492d4b21927904db62b991f5e155d"
     },
     {
       "path": "assets/blackout/configs/game/ProjectZomboid64.bat",
@@ -79,18 +79,18 @@
     },
     {
       "path": "assets/blackout/modlist.json",
-      "size": 140118,
-      "sha256": "dcc8ae2383753d49acaed693498e3fca589bb328e98fb10ba9026424e6c8fce5"
+      "size": 140205,
+      "sha256": "304b6221a4b0487fd8e3fc480f859edc2b45b7cbacf33142027760a057c1cf9d"
     },
     {
       "path": "assets/blackout/mods - for Zomboid-mods-default.txt",
-      "size": 17561,
-      "sha256": "4c3fa62d335b53d1a6ff266431fabb3c109c335104be53996d1915a4bdb6d458"
+      "size": 17550,
+      "sha256": "e0d83137b31d9e7b9a45b2fca214bcd2260492d4b21927904db62b991f5e155d"
     },
     {
       "path": "assets/blackout/mods.txt",
-      "size": 17561,
-      "sha256": "4c3fa62d335b53d1a6ff266431fabb3c109c335104be53996d1915a4bdb6d458"
+      "size": 17550,
+      "sha256": "e0d83137b31d9e7b9a45b2fca214bcd2260492d4b21927904db62b991f5e155d"
     },
     {
       "path": "assets/blackout/workshop_ids.txt",
@@ -155,7 +155,7 @@
     {
       "path": "package.json",
       "size": 865,
-      "sha256": "841df6f0030fa5b32ca16f1aa4cb8a8ed7ecbe8b57766abee85e4f1d89407a07"
+      "sha256": "1a5f90a810890cc127d42881d4a69edba1b0486ebe92464e4a08f971d2ddc97f"
     },
     {
       "path": "preload.js",
