@@ -568,36 +568,13 @@ function applyConfig({
   const stamp = new Date().toISOString().replace(/[^0-9]/g, '').slice(0, 14);
   const backupDir = path.join(zomboidDir, `eotl-backup-${stamp}`);
 
-  // Feladatok: fájlok (egyesítéssel) és egész mappák (local_mods/*).
+  // Feladatok: fájlok (egyesítéssel).
   const jobs = [];
-  const localModsRoot = path.join(PACK_ROOT, 'local_mods');
   for (const item of mapItems) {
     const source = String((item && item.source) || '');
     const target = String((item && item.target) || '');
     if (!source || !target) continue;
     if (/^steam:/i.test(target) || /^n\/a$/i.test(String(item.merge || ''))) continue;
-
-    if (source.endsWith('/*')) {
-      let names = [];
-      try {
-        names = fs
-          .readdirSync(localModsRoot, { withFileTypes: true })
-          .filter((d) => d.isDirectory())
-          .map((d) => d.name);
-      } catch {
-        names = [];
-      }
-      for (const name of names) {
-        jobs.push({
-          kind: 'tree',
-          source: path.join(localModsRoot, name),
-          target: path.join(zomboidDir, 'mods', name),
-          merge: 'replace',
-          label: name,
-        });
-      }
-      continue;
-    }
 
     jobs.push({ kind: 'file', source, target, merge: String(item.merge || 'replace'), label: source });
   }
