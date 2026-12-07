@@ -1,6 +1,6 @@
 {
-  "version": "0.9.60",
-  "sha": "d402d85217e0220d8c9434e6a9e13656269d8e1a",
+  "version": "0.9.61",
+  "sha": "7106c040e184458e0fa83439638a4572448cb6ae",
   "files": [
     {
       "path": "assets/bg-blackout.jpg",
@@ -19,8 +19,8 @@
     },
     {
       "path": "assets/blackout/README.txt",
-      "size": 4210,
-      "sha256": "d11bd00ee519a21c40c100ed4153c68653238019fd1d1c5cbc219e0928ecb493"
+      "size": 4712,
+      "sha256": "bdb0414d1e5311d091aeedf647314730fb0a4b6c3e565a9ddd4595fb35fc8176"
     },
     {
       "path": "assets/blackout/configs/Zomboid/Lua/keysB42.ini",
@@ -28,9 +28,24 @@
       "sha256": "e1a3e1087323592ce11e5da31221a2c8b9216f7760c3f7d2434dd9df20ccfecb"
     },
     {
+      "path": "assets/blackout/configs/Zomboid/Lua/knox_presets/Neoi-suggested.txt",
+      "size": 62770,
+      "sha256": "f7a9ce802de1dbfb91515bb6424d8b6f049bc1a56de1021f0731c0920bfa1d42"
+    },
+    {
+      "path": "assets/blackout/configs/Zomboid/Lua/knox_presets/index.txt",
+      "size": 208,
+      "sha256": "c63b4ea08c72dfe6bfc6da2ec588913e6dae9989782ed67a229c7a41a9d6f866"
+    },
+    {
+      "path": "assets/blackout/configs/Zomboid/Lua/knox_settings.txt",
+      "size": 251,
+      "sha256": "39239b3d2389bfcc6eccf7c87c0a17699084e3286a5be72e8105e79e6f25a5a6"
+    },
+    {
       "path": "assets/blackout/configs/Zomboid/Lua/pz_modlist_settings.cfg",
-      "size": 10830,
-      "sha256": "3346b172bff8c80e01e186a65886460607743a871da3e051ef37aab66e547476"
+      "size": 20141,
+      "sha256": "a9dab322ad840a5e5173634cfecdd4380886aea1f98e1d4ccf2ce44e0eb5783e"
     },
     {
       "path": "assets/blackout/configs/Zomboid/Lua/saved_builds.txt",
@@ -44,8 +59,8 @@
     },
     {
       "path": "assets/blackout/configs/Zomboid/mods/default.txt",
-      "size": 17550,
-      "sha256": "e0d83137b31d9e7b9a45b2fca214bcd2260492d4b21927904db62b991f5e155d"
+      "size": 17889,
+      "sha256": "6d0fe23ad4c20bfefe62dced3e8d7afd1e5297ab6d4586975d2690e6efa84007"
     },
     {
       "path": "assets/blackout/configs/game/ProjectZomboid64.bat",
@@ -59,13 +74,13 @@
     },
     {
       "path": "assets/blackout/configs/zombie_buddy/mod_approvals.json",
-      "size": 18058,
-      "sha256": "bac0bd534f2a396b9f94b87e0f97ddee5f8b2534eee4b8dbeec8802e601090e3"
+      "size": 18808,
+      "sha256": "7d42f0563690447a47d8dea1cb927ce368ea4608f24e27733148d2c4c05fbd9e"
     },
     {
       "path": "assets/blackout/install-map.json",
-      "size": 2696,
-      "sha256": "85b5c7db4c20a0ccab4a91b98a870690700c4fc40c4fd69db0d5b1832fa23f42"
+      "size": 3576,
+      "sha256": "351e6edf9170f6d8be5a39b36e508ae074770ec9b2ac28587829acbedfae4264"
     },
     {
       "path": "assets/blackout/lang/language.en.txt",
@@ -79,23 +94,23 @@
     },
     {
       "path": "assets/blackout/modlist.json",
-      "size": 140188,
-      "sha256": "e1fa94e8808eec47d01570b64a795c29720f3eb9d7d0a76881230f0510d52d57"
+      "size": 142994,
+      "sha256": "84eff9413f41ea4ce935698c2a86abc53d9bf620e3809435023613e3310f8850"
     },
     {
       "path": "assets/blackout/mods - for Zomboid-mods-default.txt",
-      "size": 17550,
-      "sha256": "e0d83137b31d9e7b9a45b2fca214bcd2260492d4b21927904db62b991f5e155d"
+      "size": 17889,
+      "sha256": "6d0fe23ad4c20bfefe62dced3e8d7afd1e5297ab6d4586975d2690e6efa84007"
     },
     {
       "path": "assets/blackout/mods.txt",
-      "size": 17550,
-      "sha256": "e0d83137b31d9e7b9a45b2fca214bcd2260492d4b21927904db62b991f5e155d"
+      "size": 17889,
+      "sha256": "6d0fe23ad4c20bfefe62dced3e8d7afd1e5297ab6d4586975d2690e6efa84007"
     },
     {
       "path": "assets/blackout/workshop_ids.txt",
-      "size": 5731,
-      "sha256": "62e4ff367a179c3b89ea5a7b3ba909095b97267f8196be8af8366ffd2c8e8df2"
+      "size": 5808,
+      "sha256": "afd863b3ebda125c9ad4eaf0247b907d5115c05f9b5317fbf5f0bd861b446fd1"
     },
     {
       "path": "assets/icon.ico",
@@ -155,7 +170,7 @@
     {
       "path": "package.json",
       "size": 865,
-      "sha256": "c12d8dfc7c9171048123ee2ea010f18c471be67749b8e1a553b289bcac4d69fe"
+      "sha256": "9fd0953f33ef01d6f2dfb324a99f072c392d564daa7cbbc9de8c508f2046491b"
     },
     {
       "path": "preload.js",
@@ -179,8 +194,8 @@
     },
     {
       "path": "src/blackout.js",
-      "size": 29406,
-      "sha256": "b71935dcedb723a83ec57bb8be27cca324b052855e11483e5762c20f9e1509ef"
+      "size": 31799,
+      "sha256": "32df9b58877b8bb57e455e44c3a2dc465bd5b27adb494ed455448ff7d13cac3e"
     },
     {
       "path": "src/collection.js",
