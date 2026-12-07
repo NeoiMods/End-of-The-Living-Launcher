@@ -1,6 +1,6 @@
 {
-  "version": "0.9.63",
-  "sha": "8371fd6ebe7861e4d4f0201e5280252084fd0218",
+  "version": "0.9.64",
+  "sha": "ce6ab7ba98425d6b27cbeb0163acc1e9e9f42989",
   "files": [
     {
       "path": "assets/bg-blackout.jpg",
@@ -124,13 +124,13 @@
     },
     {
       "path": "i18n-logs.js",
-      "size": 74467,
-      "sha256": "12ae2c1d8486818871835943bd3e87af989c1f775c5c43f02d135aed54acf30c"
+      "size": 81318,
+      "sha256": "9927dba3c2a9d6c14491f738a5419e4bcfd6433308f839b08769e6bdc7f16775"
     },
     {
       "path": "i18n.js",
-      "size": 40410,
-      "sha256": "e5cbe496463cccde3925afea53ab349e8580c0c257344e2e6e34a2de0f1a8789"
+      "size": 41003,
+      "sha256": "2b4eb576513fdb1a65f0c4f4b977564815f10fff7f9113f2f1cb35052dd944ab"
     },
     {
       "path": "index.html",
@@ -139,8 +139,8 @@
     },
     {
       "path": "main.js",
-      "size": 51481,
-      "sha256": "a11a0e27e357072c68230903bc13e87d8638862a022b72e35ac89a33f275098a"
+      "size": 51697,
+      "sha256": "52f7495f765378651288a4911a0f554c74ee2cf00878ad78f23946f80db6eb9f"
     },
     {
       "path": "news-blackout.json",
@@ -155,7 +155,7 @@
     {
       "path": "package.json",
       "size": 865,
-      "sha256": "f115c196e6f8b35bc33d1a2e7e1707b817312d185fbeffa85d5679a093ee01d3"
+      "sha256": "f52822d2c27a4c9d52d0da15847dc137d402b2daa3ef74980edc0a0037fb81ca"
     },
     {
       "path": "preload.js",
@@ -164,8 +164,8 @@
     },
     {
       "path": "renderer.js",
-      "size": 80305,
-      "sha256": "e0e891a181b0e11276073aa3fbff572552cb46ed2095e060243e715c4df0a386"
+      "size": 80807,
+      "sha256": "c3bfd1cc60a5d3c14e40abee87815dde545602a74bea89f40713069dc0f3696e"
     },
     {
       "path": "src/a2s.js",
@@ -179,8 +179,8 @@
     },
     {
       "path": "src/blackout.js",
-      "size": 29640,
-      "sha256": "6ffd58ee1b5c5a36619dea110d56b0b8b394aac1a0a54991118282f395ace7b4"
+      "size": 29715,
+      "sha256": "a5eab2f999f41af2b3f751ce027874df42e8f9905be154ef6a53d7e60693e85a"
     },
     {
       "path": "src/collection.js",
@@ -224,8 +224,8 @@
     },
     {
       "path": "src/launch.js",
-      "size": 29084,
-      "sha256": "30de967ebccee50865ab68f29232326cb56031814ffcbd427020510957aec206"
+      "size": 29083,
+      "sha256": "fc84a035a47c46466fd66cd1ce70e6f0e545f73979e08ad7feb3c3fa21a030cf"
     },
     {
       "path": "src/logfile.js",
@@ -244,7 +244,7 @@
     },
     {
       "path": "src/mods.js",
-      "size": 33369,
+      "size": 33387,
       "sha256": "1e3b5fe57535aff85ebfd156a656472f00f34854c13ce4a0c6251020d9f2cf83"
     },
     {

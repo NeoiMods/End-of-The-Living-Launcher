@@ -1149,7 +1149,15 @@ ipcMain.handle('blackout:install', async () => {
   }
 });
 
-// Csak a config fájl(ok) újrapróbálása (a modok már letöltve vannak).
+// A játék nyelve: a launcher nyelve (uiLang), kivéve ha a játékos külön
+// játék-nyelvet állított be (gameLang). Alapból angol, mint a launcher.
+function gameLanguage() {
+  const c = cfg || {};
+  if (c.gameLang === 'en' || c.gameLang === 'hu') return c.gameLang;
+  return c.uiLang === 'hu' ? 'hu' : 'en';
+}
+
+// Csak a config fájl(ok) újrapróbálása (a modok már le vannak töltve).
 ipcMain.handle('blackout:config', async () => {
   if (busy) return { ok: false, error: 'Már fut egy művelet.' };
   busy = true;
@@ -1159,8 +1167,8 @@ ipcMain.handle('blackout:config', async () => {
       userDataDir: app.getPath('userData'),
       onLog: log,
       onProgress: progress,
-      // A játék nyelve külön beállítás (gameLang) – a launcher nyelve nem írja át.
-      lang: (cfg && cfg.gameLang) || 'hu',
+      // A játék nyelve a launcher nyelvét követi (gameLang csak felülírás).
+      lang: gameLanguage(),
     });
     if (res.copied) {
       cfg = { ...cfg, blackout: { ...(cfg.blackout || {}), configAt: Date.now() } };
@@ -1231,9 +1239,9 @@ ipcMain.handle('game:launch', async (event, mode) => {
         progress(null);
       }
     }
-    // A játék nyelve NEM követi a launcher nyelvét: a launcher alapból angol,
-    // a játék marad a játékos nyelvén (gameLang, alapból magyar).
-    if (blackoutMode) blackout.applyLanguageVariant(zomboidDir(), (cfg && cfg.gameLang) || 'hu');
+    // A játék a launcher nyelvén indul: angol launcher → angol játék,
+    // magyar launcher → magyar játék (gameLang csak kézi felülírás).
+    blackout.applyLanguageVariant(zomboidDir(), gameLanguage());
     // Ha a NIGHTLY Viewpoint bent van, az alap Project Viewpoint nem maradhat
     // a gépen (a Steam visszatöltheti, ezért minden indításnál ellenőrizzük).
     mods.removeBaseViewpoint({ log });

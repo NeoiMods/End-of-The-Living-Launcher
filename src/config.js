@@ -51,12 +51,23 @@ const DEFAULT_CONFIG = {
   packsFolder: 'Master',
   // Opcionális, csak olvasható token privát repóhoz (GitHub contents API).
   githubToken: '',
+  // A launcher nyelve (en/hu). A játék nyelve ezt követi, ha a gameLang üres.
+  uiLang: 'en',
+  // A játék nyelve az options.ini-ben. Üresen a launcher nyelvét (uiLang) kapja:
+  // angol launcher → angol játék, magyar launcher → magyar játék.
+  gameLang: '',
   // Discord webhook a crash logokhoz (a szerver crash csatornája).
   // Be van építve, hogy minden játékosnál működjön; ha a csatornán új webhook
   // készül, csak ezt az egy sort kell lecserélni.
   discordWebhook:
-    'https://discord.com/api/webhooks/1568001484719792218/Xbl4WiUCB-kIi8lLOHdA4SDEq3eVLS9fBh69OypT66EMB9bXPd08M3npjCJ7VcuP9Q6A',
+    'https://discord.com/api/webhooks/1579637524404637827/7TuXnfZ0C95yB7TelkufVEm5Uq5dTQfA760pbq2kO0kkC10_wlV-xWuVJO_B1h3LiyfX',
 };
+
+// Korábbi beépített webhookok: ha egy már telepített launcher configjában
+// ezek maradtak, a logok a friss szerverre menjenek (nem a régire).
+const LEGACY_DISCORD_WEBHOOKS = new Set([
+  'https://discord.com/api/webhooks/1568001484719792218/Xbl4WiUCB-kIi8lLOHdA4SDEq3eVLS9fBh69OypT66EMB9bXPd08M3npjCJ7VcuP9Q6A',
+]);
 
 // Ezek az elemek időközben bekerültek a kollekcióba, ezért a régi
 // configokból is kivesszük őket (nem kell külön letöltetni/engedélyezni).
@@ -149,9 +160,16 @@ function loadConfig(dir) {
           : {},
       configAt: Number(raw.blackout && raw.blackout.configAt) || 0,
     },
+    uiLang: raw.uiLang === 'hu' ? 'hu' : 'en',
+    // Csak a két ismert nyelv érvényes; minden más esetben a launcher nyelve dönt.
+    gameLang: raw.gameLang === 'en' || raw.gameLang === 'hu' ? raw.gameLang : '',
     // A beépített webhookot csak akkor írja felül, ha valaki sajátot adott meg
-    // (a korábbi mentett config.json üres értéke ne kapcsolja ki).
-    discordWebhook: String(raw.discordWebhook || DEFAULT_CONFIG.discordWebhook || '').trim(),
+    // (a korábbi mentett config.json üres értéke ne kapcsolja ki). A régi
+    // beépített webhookot a friss váltja le, hogy a logok a jó szerverre menjenek.
+    discordWebhook:
+      !String(raw.discordWebhook || '').trim() || LEGACY_DISCORD_WEBHOOKS.has(String(raw.discordWebhook).trim())
+        ? DEFAULT_CONFIG.discordWebhook
+        : String(raw.discordWebhook).trim(),
   };
 
   // A régi kollekcióról automatikusan az újra váltunk (a beállításból is).
