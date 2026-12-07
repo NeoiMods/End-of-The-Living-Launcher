@@ -1,0 +1,15 @@
+module.dashboard=0
+module.devices=1
+module.fluids=1
+module.generator=1
+module.hotbar=0
+module.inventory=1
+module.menu=1
+module.menus=0
+module.newgame=1
+module.rmenu=1
+module.stove=1
+module.tooltips=1
+news.roadSeen=25.10|Beta 8
+search=1
+search.time=50

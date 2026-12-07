@@ -570,6 +570,30 @@
       "workshop_id": 3824755284,
       "jar_hash": "7a5e15ce33bd7945aeb39f3eebcacfe45e97558e73b4aab63bf7d4c07d246bc2",
       "decision": true
+    },
+    {
+      "id": "KINETIC_RealMotion",
+      "workshop_id": 3842195043,
+      "jar_hash": "8902ee94fad739d47d10bb57fa6792f93b733ce30c30ea792e7824a9f62c72d8",
+      "decision": true
+    },
+    {
+      "id": "BridgeFlashlightBeam",
+      "workshop_id": 3800989007,
+      "jar_hash": "f206ae308ffa90c246cbc3ecf471b0f5eb700da43031fe92222738fcaaf60286",
+      "decision": true
+    },
+    {
+      "id": "BridgeViewpointFix",
+      "workshop_id": 3800989007,
+      "jar_hash": "4bf39b294156f3798994826dc552bec29c2fd5f442c8fbc875e96ac5a0d24107",
+      "decision": true
+    },
+    {
+      "id": "VLS-ISO-VP",
+      "workshop_id": 3837617201,
+      "jar_hash": "6de22378cd3309058298cd3db3a776029431b4d6082a07c04a54702eb55f6402",
+      "decision": true
     }
   ]
 }

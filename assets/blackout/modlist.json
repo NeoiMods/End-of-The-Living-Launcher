@@ -1,12 +1,12 @@
 {
   "pack": "Blackout Protocol",
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "game": {
     "title": "Project Zomboid",
     "build": "42",
     "app_id": 108600
   },
-  "mod_count": 611,
+  "mod_count": 624,
   "load_order": [
     "ModLoadOrderSorter_b42",
     "ModManager",
@@ -618,7 +618,20 @@
     "xPhoneSoundPack",
     "ZGlassCutter",
     "ZombiMZInteriorsBridge",
-    "ZomboTester"
+    "ZomboTester",
+    "TombFit",
+    "FH",
+    "Bridge",
+    "BridgeFlashlightBeam",
+    "BridgeViewpointFix",
+    "VisibleLootRealGlass",
+    "TTRPHairstyles",
+    "BoteBR",
+    "FrotaBRRVAddon",
+    "CovoBR",
+    "LGExtendedElectricity",
+    "LGRealisticPowerUsage",
+    "LGExtendedPlumbing"
   ],
   "mods": [
     {
@@ -4286,6 +4299,84 @@
       "name": "ZomboTester",
       "source": "workshop",
       "workshop": "3708434811"
+    },
+    {
+      "id": "TombFit",
+      "name": "TombFit - Gear & Hair Compatibility",
+      "source": "workshop",
+      "workshop": "3809968144"
+    },
+    {
+      "id": "FH",
+      "name": "Fluffy Hair",
+      "source": "workshop",
+      "workshop": "2447729538"
+    },
+    {
+      "id": "Bridge",
+      "name": "Stay With Me",
+      "source": "workshop",
+      "workshop": "3800989007"
+    },
+    {
+      "id": "BridgeFlashlightBeam",
+      "name": "Stay With Me - Flashlight Beam Replacements (Optional)",
+      "source": "workshop",
+      "workshop": "3800989007"
+    },
+    {
+      "id": "BridgeViewpointFix",
+      "name": "Stay With Me - Viewpoint Compatibility/Texture Fix Patch",
+      "source": "workshop",
+      "workshop": "3800989007"
+    },
+    {
+      "id": "VisibleLootRealGlass",
+      "name": "Visible Loot - Real Glass",
+      "source": "workshop",
+      "workshop": "3818189653"
+    },
+    {
+      "id": "TTRPHairstyles",
+      "name": "TTRP Hairstyles",
+      "source": "workshop",
+      "workshop": "3774898489"
+    },
+    {
+      "id": "BoteBR",
+      "name": "Pilotable Rowboat / Bote a Remo BR [B42]",
+      "source": "workshop",
+      "workshop": "3777121241"
+    },
+    {
+      "id": "FrotaBRRVAddon",
+      "name": "FrotaBR - RV Interior Addon [B42]",
+      "source": "workshop",
+      "workshop": "3777121241"
+    },
+    {
+      "id": "CovoBR",
+      "name": "Covo BR - Pesca de Caranguejo e Lagosta [B42]",
+      "source": "workshop",
+      "workshop": "3777121241"
+    },
+    {
+      "id": "LGExtendedElectricity",
+      "name": "LG Extended Electricity",
+      "source": "workshop",
+      "workshop": "3779562002"
+    },
+    {
+      "id": "LGRealisticPowerUsage",
+      "name": "LG Realistic Power Usage",
+      "source": "workshop",
+      "workshop": "3779562002"
+    },
+    {
+      "id": "LGExtendedPlumbing",
+      "name": "LG Extended Plumbing",
+      "source": "workshop",
+      "workshop": "3779561845"
     }
   ],
   "workshop": {
@@ -4899,14 +4990,28 @@
     "xPhone": "3675737813",
     "ZGlassCutter": "3671173479",
     "ZombiMZInteriorsBridge": "3832217878",
-    "ZomboTester": "3708434811"
+    "ZomboTester": "3708434811",
+    "TombFit": "3809968144",
+    "FH": "2447729538",
+    "Bridge": "3800989007",
+    "BridgeFlashlightBeam": "3800989007",
+    "BridgeViewpointFix": "3800989007",
+    "VisibleLootRealGlass": "3818189653",
+    "TTRPHairstyles": "3774898489",
+    "BoteBR": "3777121241",
+    "FrotaBRRVAddon": "3777121241",
+    "CovoBR": "3777121241",
+    "LGExtendedElectricity": "3779562002",
+    "LGRealisticPowerUsage": "3779562002",
+    "LGExtendedPlumbing": "3779561845"
   },
-  "workshop_item_count": 521,
+  "workshop_item_count": 528,
   "workshop_items": [
     "1299328280",
     "2142622992",
     "2335368829",
     "2409333430",
+    "2447729538",
     "2503622437",
     "2553809727",
     "2566953935",
@@ -5171,6 +5276,7 @@
     "3774553126",
     "3774699319",
     "3774820554",
+    "3774898489",
     "3774932027",
     "3775229946",
     "3775310562",
@@ -5191,6 +5297,7 @@
     "3776848101",
     "3776949545",
     "3776959856",
+    "3777121241",
     "3777958977",
     "3778284920",
     "3778319798",
@@ -5198,6 +5305,8 @@
     "3779251515",
     "3779327129",
     "3779551393",
+    "3779561845",
+    "3779562002",
     "3780639614",
     "3780688809",
     "3780938346",
@@ -5262,6 +5371,7 @@
     "3798211972",
     "3799732653",
     "3800366689",
+    "3800989007",
     "3803984183",
     "3805748433",
     "3806072658",
@@ -5281,6 +5391,7 @@
     "3809306528",
     "3809551371",
     "3809831561",
+    "3809968144",
     "3809991837",
     "3809995878",
     "3810302175",

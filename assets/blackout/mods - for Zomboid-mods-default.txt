@@ -613,4 +613,21 @@ mods
     mod = ZGlassCutter,
     mod = ZombiMZInteriorsBridge,
     mod = ZomboTester,
+    mod = TombFit,
+    mod = FH,
+    mod = Bridge,
+    mod = BridgeFlashlightBeam,
+    mod = BridgeViewpointFix,
+    mod = VisibleLootRealGlass,
+    mod = TTRPHairstyles,
+    mod = BoteBR,
+    mod = FrotaBRRVAddon,
+    mod = CovoBR,
+    mod = LGExtendedElectricity,
+    mod = LGRealisticPowerUsage,
+    mod = LGExtendedPlumbing,
+}
+
+maps
+{
 }

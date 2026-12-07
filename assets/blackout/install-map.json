@@ -1,22 +1,43 @@
 {
   "format": 1,
   "pack": "Blackout Protocol",
-  "generated": "2026-12-06",
-  "mod_count": 611,
+  "generated": "2026-12-07",
+  "mod_count": 624,
   "items": [
     {
       "source": "mods.txt",
       "target": "%USERPROFILE%\\Zomboid\\mods\\default.txt",
       "merge": "replace",
       "backup": true,
-      "note": "611 mod, rendezett betöltési sorrendben"
+      "note": "624 mod, rendezett betoltesi sorrendben"
     },
     {
       "source": "configs/Zomboid/Lua/pz_modlist_settings.cfg",
       "target": "%USERPROFILE%\\Zomboid\\Lua\\pz_modlist_settings.cfg",
       "merge": "preset-line",
       "backup": true,
-      "note": "Mod Manager preset 'Blackout REWORK' = ugyanaz a 611 mod, ugyanaz a sorrend"
+      "note": "Mod Manager preset 'Blackout REWORK' = ugyanaz a 624 mod, ugyanaz a sorrend"
+    },
+    {
+      "source": "configs/Zomboid/Lua/knox_settings.txt",
+      "target": "%USERPROFILE%\\Zomboid\\Lua\\knox_settings.txt",
+      "merge": "replace",
+      "backup": true,
+      "note": "Knox Inventory modul-kapcsolok (dashboard/hotbar/menus off, a tobbi on)"
+    },
+    {
+      "source": "configs/Zomboid/Lua/knox_presets/Neoi-suggested.txt",
+      "target": "%USERPROFILE%\\Zomboid\\Lua\\knox_presets\\Neoi-suggested.txt",
+      "merge": "replace",
+      "backup": true,
+      "note": "a 1300 teteles Neoi-suggested Knox preset (ugyanaz, mint a pakk keszitojeneel)"
+    },
+    {
+      "source": "configs/Zomboid/Lua/knox_presets/index.txt",
+      "target": "%USERPROFILE%\\Zomboid\\Lua\\knox_presets\\index.txt",
+      "merge": "knox-index",
+      "backup": true,
+      "note": "a Neoi-suggested preset legyen az elso, aktiv preset; a jatekos tobbi presetje megmarad"
     },
     {
       "source": "configs/Zomboid/Sandbox Presets/Neoi-Suggested.cfg",
@@ -63,7 +84,7 @@
       "source": "workshop_ids.txt",
       "target": "steam://url/CommunityFilePage/<id> loop",
       "merge": "n/a",
-      "note": "521 workshop elem, amire fel kell iratkozni"
+      "note": "528 workshop elem, amire fel kell iratkozni"
     }
   ],
   "excluded_on_purpose": [
