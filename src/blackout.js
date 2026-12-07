@@ -283,7 +283,7 @@ async function install({
     cfg,
     onLog,
     onProgress,
-    lang: (cfg && cfg.uiLang) || 'hu',
+    lang: (cfg && cfg.gameLang) || 'hu',
   });
 
   return {
@@ -395,7 +395,8 @@ function syncModList(zomboidDir, ids, onLog) {
 
 // A mellékelt config csomag bemásolása a játék Zomboid mappájába, majd a
 // modok engedélyezése a profil szerint.
-// Az options.ini `language=` sorát a launcher választott nyelvére állítja.
+// Az options.ini `language=` sorát a játék nyelvére (gameLang) állítja – a launcher
+// saját nyelve (uiLang) ettől független, alapból angol.
 // A config csomag többi részéhez nem nyúl.
 function applyLanguageVariant(zomboidDir, lang) {
   const file = path.join(zomboidDir, 'options.ini');

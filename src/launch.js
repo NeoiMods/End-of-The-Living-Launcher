@@ -596,7 +596,7 @@ async function launchGame({ gameDir, cfg, onLog, zgc = true, userDataDir = '' })
   if (gc.length > 1) {
     onLog(
       `⚠ A ProjectZomboid64.json több garbage collector-t tartalmaz (${gc.join(', ')}) – ` +
-        'a játék nem indulna el. Írdható fájl esetén a launcher kijavítja; ha nem, indítsd rendszergazdaként.'
+        'a játék nem indulna el. Írható fájl esetén a launcher kijavítja; ha nem, indítsd rendszergazdaként.'
     );
   }
 

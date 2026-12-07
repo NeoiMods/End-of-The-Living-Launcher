@@ -466,11 +466,17 @@
       }
     }
       re += '$';
-      return { re: new RegExp(re), en, order };
+      // A konkré tabb sablon (több szó szerinti szöveg) előre kerül: különben egy
+      // laza „…{s}” sablon elkapja a hosszabb sort, és a vége magyarul marad.
+      return { re: new RegExp(re), en, order, spec: hu.replace(/\{n\}|\{s\}/g, '').length };
     });
   }
 
-  let compiled = compile(TPL);
+  function compileSorted(list) {
+    return compile(list).sort((a, b) => b.spec - a.spec);
+  }
+
+  let compiled = compileSorted(TPL);
 
   function translate(text) {
     const raw = String(text);
@@ -486,15 +492,19 @@
       const out = t.en.replace(/\{(n|s)\}/g, (_m, kind) => {
         const value = m[++i];
         if (value === undefined) return '';
-        // A beágyazott szöveget (pl. „ • telepítő kész”, profilnév) is lefordítjuk.
-        return kind === 's' ? translate(value) : value;
+        if (kind === 'n') return value;
+        // A beágyazott szöveget (pl. „ • telepítő kész”, profilnév) is lefordítjuk,
+        // de a körülötte lévő szóközök megmaradnak (különben összeragad a szó).
+        const pad = /^(\s*)([\s\S]*?)(\s*)$/.exec(value);
+        if (!pad) return translate(value);
+        return pad[1] + translate(pad[2]) + pad[3];
       });
       return out;
     }
     return raw;
   }
 
-  let lang = 'hu';
+  let lang = 'en';
   try {
     const saved = localStorage.getItem('eotl.lang');
     if (saved === 'en' || saved === 'hu') lang = saved;
@@ -626,7 +636,7 @@
     addTemplates(extra) {
       const added = (extra || []).filter(Boolean);
       if (!added.length) return;
-      compiled = compiled.concat(compile(added));
+      compiled = compiled.concat(compileSorted(added)).sort((a, b) => b.spec - a.spec);
       if (lang === 'en') applyLanguage();
     },
     setLanguage,

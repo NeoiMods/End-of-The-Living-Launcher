@@ -586,9 +586,21 @@ function setWarnHidden(value) {
   }
 }
 
+// A natív confirm/alert ablakok szövege nem megy át a DOM-fordítón, ezért itt
+// fordítjuk le őket ugyanazzal a szótárral (angol alapból, magyar csak váltva).
+(function translateNativeDialogs() {
+  const i18n = window.eotlI18n;
+  if (!i18n) return;
+  const tr = (msg) => i18n.translate(String(msg));
+  const confirm0 = window.confirm.bind(window);
+  window.confirm = (msg) => confirm0(tr(msg));
+  const alert0 = window.alert.bind(window);
+  window.alert = (msg) => alert0(tr(msg));
+})();
+
 function syncLangButtons() {
   const i18n = window.eotlI18n;
-  const lang = i18n ? i18n.lang : 'hu';
+  const lang = i18n ? i18n.lang : 'en';
   const hu = $('#btnLangHu');
   const en = $('#btnLangEn');
   if (hu) hu.classList.toggle('is-active', lang === 'hu');
