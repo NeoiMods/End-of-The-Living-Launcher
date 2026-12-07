@@ -13,9 +13,8 @@
 //     töröljük (mentés készül róla), hogy csak egy pakk-preset maradjon,
 //   * a mod lista (mods/default.txt) a pakk 624 modos sorrendjére áll – így a
 //     játékba belépve azonnal a pakk modjai aktívak,
-//   * a billentyűk (keysB42.ini), a Knox Inventory beállításai
-//     (Lua/knox_settings.txt) és a 1300 tételes Neoi-suggested preset
-//     (Lua/knox_presets) a pakk szerintiek: a preset-indexbe első, aktív
+//   * a billentyűk (keysB42.ini) a pakk szerintiek (a Knox Inventory
+//     beállításait és presetjét nem szállítjuk: a mod a workshopról jön),
 //     sorként kerül be, a játékos többi presetje megmarad,
 //   * a ZombieBuddy jóváhagyások (.zombie_buddy/mod_approvals.json) és a
 //     játék indítója (ProjectZomboid64.bat/.json) felülíródnak (mentés készül
@@ -71,17 +70,9 @@ const CONFIG_SENTINELS = [
   'Lua/pz_modlist_settings.cfg',
   'Lua/keysB42.ini',
   'Lua/saved_builds.txt',
-  'Lua/knox_settings.txt',
-  'Lua/knox_presets/Neoi-suggested.txt',
-  'Lua/knox_presets/index.txt',
   'Sandbox Presets/Neoi-Suggested.cfg',
 ];
 
-// A Knox Inventory sajat presetje: ezt a fajlt szallitjuk, es ezt tesszuk a
-// preset-indexbe elso, aktiv sorkent. A Knoxban egy hatokorbol az ELSO „on”
-// nyer, ezert a tobbi preset sorat nem kell kikapcsolni (a tab- es mod-szintu
-// presetet amugy is felulirja a pakk sajatja).
-const KNOX_PRESET_FILE = 'Neoi-suggested.txt';
 
 // Helyi mod nincs a csomagban: a PZO patch modok (PZOPatchPhobosZReVaccinStub,
 // PZOPatchKeyRingKnox) a Steam workshopról jönnek, ezért a Zomboid/mods alatt
@@ -501,54 +492,6 @@ function mergePresetLine(dest, srcBuf, stats = null) {
   return Buffer.from(next, 'utf8');
 }
 
-// A Knox Inventory preset-indexe (Lua/knox_presets/index.txt): a pakk presetje
-// legyen az első, aktív sor, de a játékos többi presetje és a megjegyzések
-// maradjanak. Az `edit =` sor is a pakk presetjére mutat, hogy az editor ne
-// írja át a szállított fájlt (a saját presetjét a játékos maga választja).
-function mergeKnoxIndex(dest, srcBuf) {
-  const srcLines = srcBuf.toString('utf8').split(/\r?\n/);
-  const wanted =
-    srcLines.find((l) => /^\s*preset\s*=/i.test(l)) || `preset = ${KNOX_PRESET_FILE} on`;
-  const editLine =
-    srcLines.find((l) => /^\s*edit\s*=/i.test(l)) || `edit = ${KNOX_PRESET_FILE}`;
-
-  let text = '';
-  try {
-    text = fs.readFileSync(dest, 'utf8');
-  } catch {
-    return srcBuf;
-  }
-  if (!text.trim()) return srcBuf;
-
-  const nl = text.includes('\r\n') ? '\r\n' : '\n';
-  const comments = [];
-  const rest = [];
-  for (const raw of text.split(/\r?\n/)) {
-    const line = raw.replace(/\r$/, '');
-    if (!line.trim()) continue;
-    if (/^\s*#/.test(line)) {
-      comments.push(line);
-      continue;
-    }
-    if (/^\s*preset\s*=/i.test(line)) {
-      const file = line
-        .split('=')
-        .slice(1)
-        .join('=')
-        .replace(/\s+on\s*$/i, '')
-        .trim();
-      if (file.toLowerCase() === KNOX_PRESET_FILE.toLowerCase()) continue;
-      rest.push(line);
-      continue;
-    }
-    if (/^\s*edit\s*=/i.test(line)) continue;
-    rest.push(line);
-  }
-
-  const next = [...comments, wanted, editLine, ...rest].join(nl) + nl;
-  return Buffer.from(next, 'utf8');
-}
-
 // Nevek szerinti egyesítés (trait presetek): a játékos saját buildjei
 // változatlanul maradnak, a pakk presetjei csak akkor kerülnek be, ha még
 // nincs ilyen nevű build.
@@ -757,8 +700,6 @@ function applyConfig({
       } else if (job.merge === 'append-missing') {
         next = mergeAppendMissing(dest, buf);
         merged.push(path.basename(dest));
-      } else if (job.merge === 'knox-index') {
-        next = mergeKnoxIndex(dest, buf);
         merged.push(path.basename(dest));
       }
     } catch (err) {
@@ -870,6 +811,4 @@ module.exports = {
   installMap,
   mergePresetLine,
   mergeAppendMissing,
-  mergeKnoxIndex,
-  KNOX_PRESET_FILE,
 };

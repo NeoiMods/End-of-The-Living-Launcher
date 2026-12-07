@@ -1,6 +1,6 @@
 {
-  "version": "0.9.61",
-  "sha": "7106c040e184458e0fa83439638a4572448cb6ae",
+  "version": "0.9.62",
+  "sha": "36acfdb62d52bbf428c14df735bdc541a64fa301",
   "files": [
     {
       "path": "assets/bg-blackout.jpg",
@@ -28,24 +28,9 @@
       "sha256": "e1a3e1087323592ce11e5da31221a2c8b9216f7760c3f7d2434dd9df20ccfecb"
     },
     {
-      "path": "assets/blackout/configs/Zomboid/Lua/knox_presets/Neoi-suggested.txt",
-      "size": 62770,
-      "sha256": "f7a9ce802de1dbfb91515bb6424d8b6f049bc1a56de1021f0731c0920bfa1d42"
-    },
-    {
-      "path": "assets/blackout/configs/Zomboid/Lua/knox_presets/index.txt",
-      "size": 208,
-      "sha256": "c63b4ea08c72dfe6bfc6da2ec588913e6dae9989782ed67a229c7a41a9d6f866"
-    },
-    {
-      "path": "assets/blackout/configs/Zomboid/Lua/knox_settings.txt",
-      "size": 251,
-      "sha256": "39239b3d2389bfcc6eccf7c87c0a17699084e3286a5be72e8105e79e6f25a5a6"
-    },
-    {
       "path": "assets/blackout/configs/Zomboid/Lua/pz_modlist_settings.cfg",
-      "size": 20141,
-      "sha256": "a9dab322ad840a5e5173634cfecdd4380886aea1f98e1d4ccf2ce44e0eb5783e"
+      "size": 20136,
+      "sha256": "0afbb634df52b455d5d3b0c388dc519887696a48fe7275f65dbd139d09347752"
     },
     {
       "path": "assets/blackout/configs/Zomboid/Lua/saved_builds.txt",

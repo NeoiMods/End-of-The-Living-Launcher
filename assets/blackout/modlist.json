@@ -6,7 +6,7 @@
     "build": "42",
     "app_id": 108600
   },
-  "mod_count": 624,
+  "mod_count": 626,
   "load_order": [
     "ModLoadOrderSorter_b42",
     "ModManager",
@@ -631,7 +631,9 @@
     "CovoBR",
     "LGExtendedElectricity",
     "LGRealisticPowerUsage",
-    "LGExtendedPlumbing"
+    "LGExtendedPlumbing",
+    "NeoiTranslatePatch",
+    "NeoiKnoxPreset"
   ],
   "mods": [
     {
@@ -4377,6 +4379,18 @@
       "name": "LG Extended Plumbing",
       "source": "workshop",
       "workshop": "3779561845"
+    },
+    {
+      "id": "NeoiTranslatePatch",
+      "name": "Neoi - Translate (English)",
+      "source": "workshop",
+      "workshop": "3850065205"
+    },
+    {
+      "id": "NeoiKnoxPreset",
+      "name": "Neoi - Knox Preset (Neoi-suggested)",
+      "source": "workshop",
+      "workshop": "3852558322"
     }
   ],
   "workshop": {
@@ -5003,9 +5017,11 @@
     "CovoBR": "3777121241",
     "LGExtendedElectricity": "3779562002",
     "LGRealisticPowerUsage": "3779562002",
-    "LGExtendedPlumbing": "3779561845"
+    "LGExtendedPlumbing": "3779561845",
+    "NeoiTranslatePatch": "3850065205",
+    "NeoiKnoxPreset": "3852558322"
   },
-  "workshop_item_count": 528,
+  "workshop_item_count": 530,
   "workshop_items": [
     "1299328280",
     "2142622992",
@@ -5527,6 +5543,7 @@
     "3850064234",
     "3850064581",
     "3850064883",
+    "3850065205",
     "3850065537",
     "3850065790",
     "3850065991",
@@ -5534,7 +5551,8 @@
     "3850067035",
     "3850067355",
     "3850067607",
-    "3850068016"
+    "3850068016",
+    "3852558322"
   ],
   "local_mods": [],
   "targets": {

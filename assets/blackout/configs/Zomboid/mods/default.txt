@@ -626,6 +626,8 @@ mods
     mod = LGExtendedElectricity,
     mod = LGRealisticPowerUsage,
     mod = LGExtendedPlumbing,
+    mod = NeoiTranslatePatch,
+    mod = NeoiKnoxPreset,
 }
 
 maps
